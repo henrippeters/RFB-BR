@@ -4,12 +4,13 @@ import gzip
 import hashlib
 import json
 import urllib.error
+import urllib.request
 from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
-from atualizar_textos import AttachmentOnly, fetch_document
+from atualizar_textos import BASE, AttachmentOnly, fetch_document
 
 OUT = Path("auditoria/temporal")
 DAY = dt.datetime.now(ZoneInfo("America/Sao_Paulo")).date().isoformat()
@@ -21,6 +22,17 @@ def preferred(ident):
     except AttachmentOnly as exc:
         url, raw, doc, _ = exc.payload
         status = "ficha_com_anexos"
+    except urllib.error.HTTPError as exc:
+        body = exc.read()
+        try:
+            message = json.loads(body).get("message")
+        except (ValueError, AttributeError):
+            message = None
+        status = "sem_resposta_util"
+        if exc.code == 406 and isinstance(message, str) and "consulte a visão original" in message.casefold():
+            status = "sijut_indica_original"
+        return ident, dict(resultado=status, detalhe=message or str(exc), http=exc.code,
+                           sha256_resposta_http=hashlib.sha256(body).hexdigest())
     except (OSError, ValueError) as exc:
         return ident, dict(resultado="sem_resposta_util", detalhe=str(exc),
                            http=getattr(exc, "code", None))
@@ -34,6 +46,37 @@ def preferred(ident):
                        arquivo=str(arquivo), sha256=sha)
 
 
+def conferir_ficha(ident, rec, row):
+    # Uma ficha com ementa permite comparar o cadastro mesmo sem o corpo da decisão.
+    url = f"{BASE}/{ident}/visao/original"
+    try:
+        with urllib.request.urlopen(url, timeout=30) as response:
+            raw = response.read()
+        doc = json.loads(raw)
+        if str(doc["idAto"]) != ident or not doc.get("internet") or not doc.get("publicado"):
+            raise ValueError("Ficha pública divergente")
+        inicio = doc.get("dataVigenciaInicio")
+        if inicio:
+            dt.date.fromisoformat(inicio)
+    except (OSError, KeyError, ValueError) as exc:
+        rec["falha_reconsulta"] = str(exc)
+        return None
+    sha = hashlib.sha256(raw).hexdigest()
+    path = OUT / "fichas" / (sha + ".json.gz")
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_bytes(gzip.compress(raw, mtime=0))
+    flag = doc.get("vigente")
+    rec["reconsulta"] = dict(fonte=url, arquivo=str(path), sha256=sha, consulta=DAY,
+                             inicio=inicio, marcador=flag, publicacao=doc.get("dataPublicacao"),
+                             historico=doc.get("historico"), visao=doc.get("visao"))
+    idx = str(row.get("vigente"))
+    if idx not in {"0", "1"} or not isinstance(flag, bool) or not inicio:
+        return "dados_cadastrais_incompletos"
+    if flag != (idx == "1"):
+        return "marcador_divergente_entre_coletas"
+    return "cadastro_reconciliado_em_reconsulta"
+
+
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
     state = json.loads(Path("coleta-textos.json").read_bytes())
@@ -45,6 +88,9 @@ def main():
     flags = Counter()
     exceptions = {}
     by_year = {}
+    divergencias = []
+    fichas_dou = {item["id"]: item for item in json.loads(
+        Path("auditoria/dou/conferencia-25.json").read_bytes())["fichas"]}
     for path in sorted(Path("indice").glob("*.jsonl")):
         lines = []
         for line in path.read_text(encoding="utf8").splitlines():
@@ -72,7 +118,7 @@ def main():
                 start = doc.get("dataVigenciaInicio")
                 hist = doc.get("historico") or []
                 flag = doc.get("vigente")
-                status = "marcador_e_inicio_disponiveis" if isinstance(flag, bool) and start else "dados_cadastrais_incompletos"
+                status = "marcador_e_inicio_disponiveis" if isinstance(flag, bool) and start and str(row.get("vigente")) in {"0", "1"} else "dados_cadastrais_incompletos"
                 if start:
                     dt.date.fromisoformat(start)
                 idx = str(row.get("vigente"))
@@ -81,12 +127,24 @@ def main():
                 rec.update(sha256=digest, arquivo=str(raw_path), visao_solicitada=meta.get("visao") or meta.get("visao_anexos"),
                            visao_retornada=doc.get("visao"), inicio=start, vigente_na_ficha=flag,
                            publicacao_ficha=doc.get("dataPublicacao"), historico=hist)
+            if status != "marcador_e_inicio_disponiveis":
+                rec["situacao_antes_da_reconsulta"] = status
+                status = conferir_ficha(ident, rec, row) or status
             rec["cobertura_cadastral"] = status
+            if status not in {"marcador_e_inicio_disponiveis", "cadastro_reconciliado_em_reconsulta"}:
+                dou = fichas_dou.get(int(ident), {})
+                divergencias.append(dict(id=int(ident), situacao=status, indice=row.get("vigente"),
+                                         ficha=rec.get("reconsulta", {}).get("marcador", rec.get("vigente_na_ficha")), fonte=rec["fonte_indice"],
+                                         evidencia_dou=dou.get("situacao"), consulta=DAY))
             counts[status] += 1
             flags[str(rec["indice_vigente"])] += 1
-            if meta.get("visao") == "original" and meta.get("visao_preferida") == "vigente":
+            if digest and meta.get("visao") == "original" and meta.get("visao_preferida") == "vigente":
                 exceptions[ident] = dict(id=int(ident), data_consulta=DAY, sha256_original=digest,
                                          inicio=rec.get("inicio"), marcador=rec.get("vigente_na_ficha"),
+                                         arquivo_original=rec["arquivo"], fonte_original=meta.get("fonte"),
+                                         visao_arquivada=doc.get("visao"), exclusiva=doc.get("ehVisaoExclusiva"),
+                                         integro_sijut=doc.get("integro"), eventos=len(hist),
+                                         cobertura_cadastral=status,
                                          fonte_preferida=f"https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/{ident}/visao/vigente")
             lines.append(json.dumps(rec, ensure_ascii=False, separators=(",", ":")))
         by_year[path.stem] = len(lines)
@@ -95,11 +153,19 @@ def main():
         raise ValueError("Cobertura incompleta")
     with ThreadPoolExecutor(max_workers=3) as pool:
         for ident, res in pool.map(preferred, sorted(exceptions, key=int)):
-            exceptions[ident].update(res)
+            item = exceptions[ident]
+            item.update(res)
+            if res["resultado"] == "sijut_indica_original" and item["exclusiva"] is True:
+                item["resultado"] = "original_exclusivo_confirmado"
+    (OUT / "pendencias-cadastrais.json").write_text(
+        json.dumps(divergencias, ensure_ascii=False, indent=2) + "\n", encoding="utf8")
     (OUT / "excecoes.jsonl").write_text("".join(json.dumps(item, ensure_ascii=False) + "\n" for item in exceptions.values()), encoding="utf8")
     resumo = dict(data_corte=DAY, total=len(seen), por_arquivo=by_year, cobertura_cadastral=counts,
                   marcador_do_indice=flags, excecoes=len(exceptions),
                   resultados_reconsulta=Counter(i["resultado"] for i in exceptions.values()),
+                  visoes_arquivadas=Counter(i["visao_arquivada"] for i in exceptions.values()),
+                  com_historico=sum(i["eventos"] > 0 for i in exceptions.values()),
+                  integridade_sijut=Counter(str(i["integro_sijut"]) for i in exceptions.values()),
                   respostas_http=Counter(str(i["http"]) for i in exceptions.values() if i.get("http")),
                   alcance="Metadados das respostas arquivadas e do índice consultado no corte. Efeitos por dispositivo e redações históricas exigem conferência própria.")
     (OUT / "cobertura.json").write_text(json.dumps(resumo, ensure_ascii=False, indent=2) + "\n", encoding="utf8")
