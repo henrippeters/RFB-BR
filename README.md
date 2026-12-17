@@ -27,3 +27,14 @@ O [índice da coleta de 2 de dezembro de 2026](edicoes/2026-12-02.zip) contém 1
 ## Inteiro teor e anexos
 
 A pasta [textos](textos/) recebe gradualmente a resposta JSON oficial compactada e uma representação dos segmentos em Markdown. O [relatório por ato](coleta-textos.json) identifica a visão solicitada, a última consulta bem-sucedida, o hash SHA-256 da resposta e eventuais falhas. Anexos referenciados no JSON devem ser conferidos no portal. Para o imposto de renda, comece pela [IN RFB 1.500/2014](textos/2014/57670.md) e pela [IN RFB 1.700/2017](textos/2017/81268.md). A rotina dá prioridade a renda e reforma do consumo, percorre os demais identificadores e revisita textos antigos após o primeiro ciclo.
+
+## Conferência diária e pesquisa por data
+
+Use o [corte do índice](cobertura.json) para verificar a data da consulta e o total do SIJUT. Compare com o [corte dos textos](cobertura-textos.json) e a [auditoria temporal](auditoria/temporal/cobertura.json). Os processos publicam em momentos diferentes. A reconciliação do índice mede identificadores únicos. A conferência documental verifica o conteúdo dos arquivos.
+
+- Os arquivos anuais em [auditoria/temporal](auditoria/temporal/) registram o marcador do índice, a ficha arquivada, o histórico disponível e as reconsultas por ID. A data de início da ficha pode referir-se a evento posterior à publicação.
+- Em [excecoes.jsonl](auditoria/temporal/excecoes.jsonl), `original_exclusivo_confirmado` exige a orientação expressa do SIJUT para consultar o original e a marca de visão exclusiva na ficha conferida por SHA-256. Uma resposta 406 com outra mensagem continua pendente. A visão exclusiva identifica a edição disponível. Para avaliar a regra em uma data, confira alterações, revogações, transição e efeitos de cada dispositivo.
+- As [divergências cadastrais](auditoria/temporal/pendencias-cadastrais.json) preservam os valores conflitantes. O [confronto de 17/12/2026](auditoria/temporal/revogacoes-2026-12-17.json) registra fontes, hashes, dispositivos e seis referências incertas. Verifique a continuidade da força normativa nos casos de revogação formal.
+- O [lote do DOU](auditoria/dou/conferencia-25.json) distingue publicações resumidas, edições históricas aguardadas e inteiros teores conferidos. Uma página com ementa conta para a cobertura de PDF e mantém aberta a busca da decisão integral.
+
+Para reproduzir a conferência de um índice reconciliado no dia, execute `python conferir_acervo.py` e `python conferir_temporal.py` na raiz do repositório. O primeiro valida os arquivos locais. O segundo consulta o SIJUT e grava as evidências no diretório temporal.
