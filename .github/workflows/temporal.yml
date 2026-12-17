@@ -23,6 +23,21 @@ jobs:
         run: |
           gh auth setup-git
           git clone --depth 1 --branch main "https://github.com/$GITHUB_REPOSITORY.git" .
+      - name: Validar integridade e registrar o corte auditado
+        run: |
+          mkdir -p auditoria/temporal
+          python3 - <<'PY'
+          import json
+          from conferir_acervo import verificar
+          import subprocess
+          from pathlib import Path
+
+          report = verificar()
+          if report["erros"]:
+              raise ValueError(report["erros"][:10])
+          report["commit"] = subprocess.check_output(["git", "rev-parse", "HEAD"], text=True).strip()
+          Path("auditoria/temporal/integridade.json").write_text(json.dumps(report, indent=2) + "\n")
+          PY
       - run: python3 conferir_temporal.py
       - name: Publicar relatório e evidências
         run: |
