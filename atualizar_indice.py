@@ -2,6 +2,7 @@
 import datetime
 import json
 import time
+import urllib.error
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
@@ -14,6 +15,9 @@ def search(page=1, start=None, end=None, size=1000):
     filters = dict(tipoPesquisa="formulario", tipoData="dataPublicacao",
                    apenasAtosVigentes=False, apenasAtosInternos=False, publicado=True,
                    internet=True, ordenacaoColuna="publicacao", ordenacaoDirecao="desc",
+                   termo="", dataInicio="", dataFim="", anoAto="", numeroAto="",
+                   orgaosSelecionados="", tiposAtosSelecionados="", refino={},
+                   skipAggregations=False,
                    paginacaoPaginaAtual=page, paginacaoQuantidadePorPagina=size)
     if start:
         filters.update(dataInicio=start, dataFim=end)
@@ -23,6 +27,13 @@ def search(page=1, start=None, end=None, size=1000):
         try:
             with urllib.request.urlopen(request, timeout=60) as response:
                 return json.load(response)
+        except urllib.error.HTTPError as exc:
+            if exc.code == 400:
+                detail = exc.read(512).decode("utf8", errors="replace")
+                raise ValueError(f"SIJUT HTTP 400, página {page}, {start} a {end}: {detail}") from exc
+            if exc.code not in {408, 429, 500, 502, 503, 504} or attempt == 3:
+                raise
+            time.sleep(2 ** attempt)
         except OSError:
             if attempt == 3:
                 raise
