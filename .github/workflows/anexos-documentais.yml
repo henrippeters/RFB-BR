@@ -1,0 +1,62 @@
+name: Conferir anexos documentais da Receita
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - .github/workflows/anexos-documentais.yml
+      - auditoria/2026-12-17/anexos.json
+permissions:
+  contents: write
+concurrency:
+  group: anexos-documentais-rfb
+  cancel-in-progress: false
+jobs:
+  anexos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Abrir o manifesto e os anexos
+        run: |
+          gh auth setup-git
+          git clone --filter=blob:none --sparse --depth 1 --branch main "https://github.com/$GITHUB_REPOSITORY.git" .
+          git sparse-checkout set auditoria/2026-12-17 auditoria/anexos-sijut
+      - name: Comparar arquivos com o manifesto SHA-256
+        run: |
+          python3 - <<'PY'
+          import hashlib
+          import json
+          import urllib.request
+          from pathlib import Path
+
+          manifest = json.loads(Path("auditoria/2026-12-17/anexos.json").read_bytes())
+          for item in manifest:
+              act = int(item["id"])
+              number = int(item["idArquivoBinario"])
+              path = Path(item["arquivo"])
+              url = f"https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/{act}/anexo/{number}"
+              expected = Path("auditoria/anexos-sijut") / str(act) / str(number)
+              if path.with_suffix("") != expected or path.suffix not in {".html", ".pdf", ".docx"} or url != item["fonte"]:
+                  raise ValueError(f"Referência inesperada para {act}/{number}")
+              if path.exists():
+                  data = path.read_bytes()
+              else:
+                  with urllib.request.urlopen(url, timeout=45) as response:
+                      data = response.read()
+              if len(data) != item["bytes"] or hashlib.sha256(data).hexdigest() != item["sha256"]:
+                  raise ValueError(f"Anexo divergente para {act}/{number}")
+              path.parent.mkdir(parents=True, exist_ok=True)
+              path.write_bytes(data)
+              print(act, number, item["sha256"])
+          PY
+      - name: Publicar lote conferido
+        run: |
+          git config user.name github-actions[bot]
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add auditoria/anexos-sijut
+          if ! git diff --cached --quiet; then
+            git commit -m "Arquivar anexos SIJUT conferidos por SHA-256"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
