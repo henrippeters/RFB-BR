@@ -8,7 +8,18 @@
       "pagina_pdf": "auditoria/dou/2019-09-20-s1-p35.pdf",
       "sha256": "67b78e6b85e0d3ea447e1fb71078c1e31fb84801b0fed52e194b579eb289755c",
       "fonte": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=35&data=20%2F09%2F2019&captchafield=firstAccess",
-      "situacao": "publicacao_resumida_decisao_integral_pendente"
+      "situacao": "publicacao_resumida_decisao_integral_pendente",
+      "reconsulta_sijut": {
+        "consulta": "2026-12-17",
+        "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/103654/visao/original",
+        "idAto": 103654,
+        "dataPublicacao": "2019-09-20",
+        "dataVigenciaInicio": "2019-09-20",
+        "vigente": true,
+        "visao": "conjunta",
+        "sha256": "8deab3fdd947f7f62df7a2f1a3ecd6f04aef4483e2c21036d191e095f8f38a2e",
+        "corpo_ou_anexo": false
+      }
     },
     {
       "id": 103655,
@@ -17,61 +28,171 @@
       "pagina_pdf": "auditoria/dou/2019-09-20-s1-p35.pdf",
       "sha256": "67b78e6b85e0d3ea447e1fb71078c1e31fb84801b0fed52e194b579eb289755c",
       "fonte": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=35&data=20%2F09%2F2019&captchafield=firstAccess",
-      "situacao": "publicacao_resumida_decisao_integral_pendente"
+      "situacao": "publicacao_resumida_decisao_integral_pendente",
+      "reconsulta_sijut": {
+        "consulta": "2026-12-17",
+        "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/103655/visao/original",
+        "idAto": 103655,
+        "dataPublicacao": "2019-09-20",
+        "dataVigenciaInicio": "2019-09-20",
+        "vigente": true,
+        "visao": "conjunta",
+        "sha256": "d320bd68228d9c7aa925c18fefa560f97bd8cda5ca1ef730e59a386cceefcd95",
+        "corpo_ou_anexo": false
+      }
     },
     {
       "id": 109177,
       "ato": "Instrução Normativa SRF nº 10, de 20 de fevereiro de 1979",
       "publicacao": "Publicado(a) no DOU de 23/02/1979, página 0",
-      "situacao": "edicao_historica_pendente"
+      "situacao": "edicao_historica_pendente",
+      "reconsulta_sijut": {
+        "consulta": "2026-12-17",
+        "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/109177/visao/original",
+        "idAto": 109177,
+        "dataPublicacao": "1979-02-23",
+        "dataVigenciaInicio": "2020-05-08",
+        "vigente": false,
+        "visao": "exclusiva",
+        "sha256": "b07d331b59d94f4ea97b8e59639222f22cfecd2f1a04e05d5f10e8aeb7653a7f",
+        "corpo_ou_anexo": false
+      }
     },
     {
       "id": 109178,
       "ato": "Instrução Normativa SRF nº 11, de 20 de fevereiro de 1979",
       "publicacao": "Publicado(a) no DOU de 23/02/1979, página 0",
-      "situacao": "edicao_historica_pendente"
+      "situacao": "edicao_historica_pendente",
+      "reconsulta_sijut": {
+        "consulta": "2026-12-17",
+        "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/109178/visao/original",
+        "idAto": 109178,
+        "dataPublicacao": "1979-02-23",
+        "dataVigenciaInicio": "2020-05-08",
+        "vigente": false,
+        "visao": "exclusiva",
+        "sha256": "c6278efd36960346ff2df095c07fc836fce8d716dc5d97885baf61d22a8ab078",
+        "corpo_ou_anexo": false
+      }
     },
     {
       "id": 109232,
       "ato": "Instrução Normativa SRF nº 26, de 19 de abril de 1979",
       "publicacao": "Publicado(a) no DOU de 18/07/1979, página 0",
-      "situacao": "edicao_historica_pendente"
+      "situacao": "edicao_historica_pendente",
+      "reconsulta_sijut": {
+        "consulta": "2026-12-17",
+        "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/109232/visao/original",
+        "idAto": 109232,
+        "dataPublicacao": "1979-07-18",
+        "dataVigenciaInicio": "2020-05-11",
+        "vigente": false,
+        "visao": "exclusiva",
+        "sha256": "5edb5a0388b477fe267e172b39218d03a7674d5eb5be4175926e089f93ad4fc0",
+        "corpo_ou_anexo": false
+      }
     },
     {
       "id": 109534,
       "ato": "Instrução Normativa SRF nº 75, de 4 de dezembro de 1979",
       "publicacao": "Publicado(a) no DOU de 31/12/1979, página 0",
-      "situacao": "edicao_historica_pendente"
+      "situacao": "edicao_historica_pendente",
+      "reconsulta_sijut": {
+        "consulta": "2026-12-17",
+        "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/109534/visao/original",
+        "idAto": 109534,
+        "dataPublicacao": "1979-12-31",
+        "dataVigenciaInicio": "2020-05-19",
+        "vigente": false,
+        "visao": "exclusiva",
+        "sha256": "7fd579cb9821c63939ca95cb976faed8e2f1a4dab066643d2eab0b20eaa11305",
+        "corpo_ou_anexo": false
+      }
     },
     {
       "id": 111359,
       "ato": "Instrução Normativa SRF nº 40, de 9 de agosto de 1978",
       "publicacao": "Publicado(a) no DOU de 09/08/1978, seção 1, página 0",
-      "situacao": "edicao_historica_pendente"
+      "situacao": "edicao_historica_pendente",
+      "reconsulta_sijut": {
+        "consulta": "2026-12-17",
+        "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/111359/visao/original",
+        "idAto": 111359,
+        "dataPublicacao": "1978-08-09",
+        "dataVigenciaInicio": "2020-07-30",
+        "vigente": false,
+        "visao": "exclusiva",
+        "sha256": "328cd5c887f46bd038e7953655810e776b83e6155615cd6498174e8f8cd7f6d0",
+        "corpo_ou_anexo": false
+      }
     },
     {
       "id": 111369,
       "ato": "Instrução Normativa SRF nº 54, de 14 de novembro de 1978",
       "publicacao": "Publicado(a) no DOU de 20/11/1978, seção 1, página 0",
-      "situacao": "edicao_historica_pendente"
+      "situacao": "edicao_historica_pendente",
+      "reconsulta_sijut": {
+        "consulta": "2026-12-17",
+        "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/111369/visao/original",
+        "idAto": 111369,
+        "dataPublicacao": "1978-11-20",
+        "dataVigenciaInicio": "2020-07-30",
+        "vigente": false,
+        "visao": "exclusiva",
+        "sha256": "d65695f16e1e176ae2fdabd3c7d3aa2d86cfaadeb1cca351f4379aa406e44357",
+        "corpo_ou_anexo": false
+      }
     },
     {
       "id": 111370,
       "ato": "Instrução Normativa SRF nº 55, de 14 de novembro de 1978",
       "publicacao": "Publicado(a) no DOU de 20/11/1978, seção 1, página 0",
-      "situacao": "edicao_historica_pendente"
+      "situacao": "edicao_historica_pendente",
+      "reconsulta_sijut": {
+        "consulta": "2026-12-17",
+        "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/111370/visao/original",
+        "idAto": 111370,
+        "dataPublicacao": "1978-11-20",
+        "dataVigenciaInicio": "2020-07-30",
+        "vigente": false,
+        "visao": "exclusiva",
+        "sha256": "c0ca2653503188ddb13824f54c0b03a940ee96468c7a7c17d081a717c957fceb",
+        "corpo_ou_anexo": false
+      }
     },
     {
       "id": 111372,
       "ato": "Instrução Normativa SRF nº 58, de 23 de novembro de 1978",
       "publicacao": "Publicado(a) no DOU de 28/11/1978, seção 1, página 0",
-      "situacao": "edicao_historica_pendente"
+      "situacao": "edicao_historica_pendente",
+      "reconsulta_sijut": {
+        "consulta": "2026-12-17",
+        "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/111372/visao/original",
+        "idAto": 111372,
+        "dataPublicacao": "1978-11-28",
+        "dataVigenciaInicio": "2020-07-30",
+        "vigente": false,
+        "visao": "exclusiva",
+        "sha256": "c13ec262bb9b539d1f45ba9bbab1e1700dc9e7f299b4593a26581482f7bd2f44",
+        "corpo_ou_anexo": false
+      }
     },
     {
       "id": 111376,
       "ato": "Instrução Normativa SRF nº 68, de 19 de dezembro de 1978",
       "publicacao": "Publicado(a) no DOU de 10/01/1979, seção 1, página 0",
-      "situacao": "edicao_historica_pendente"
+      "situacao": "edicao_historica_pendente",
+      "reconsulta_sijut": {
+        "consulta": "2026-12-17",
+        "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/111376/visao/original",
+        "idAto": 111376,
+        "dataPublicacao": "1979-01-10",
+        "dataVigenciaInicio": "2020-07-30",
+        "vigente": false,
+        "visao": "exclusiva",
+        "sha256": "6275ca9b6b9084182dd06a9b7b37a0d3fc782a5009f4c86586d584b55f425603",
+        "corpo_ou_anexo": false
+      }
     },
     {
       "id": 12812,
@@ -136,7 +257,24 @@
       "sha256": "173856d2e7a1980715cba56a0d2e8f28478536d1cde15d18cfb172e7b5f81fc4",
       "fonte": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=1&pagina=32&data=02%2F05%2F2016&captchafield=firstAccess",
       "situacao": "publicacao_resumida_decisao_integral_pendente",
-      "inteiro_teor_localizado": "https://normas.receita.fazenda.gov.br/sijut2consulta/anexoOutros.action?idArquivoBinario=39802"
+      "inteiro_teor_localizado": "https://normas.receita.fazenda.gov.br/sijut2consulta/anexoOutros.action?idArquivoBinario=39802",
+      "reconsulta_sijut": {
+        "consulta": "2026-12-17",
+        "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/73349/visao/original",
+        "idAto": 73349,
+        "dataPublicacao": "2016-05-02",
+        "dataVigenciaInicio": "2016-05-02",
+        "vigente": true,
+        "visao": "conjunta",
+        "sha256": "470d0d8964b3de9d9523e1a74d80c0e4d9b7f3f87f554cf88bbb8c528e218438",
+        "corpo_ou_anexo": false
+      },
+      "integra_localizada": {
+        "fonte": "https://normas.receita.fazenda.gov.br/sijut2consulta/anexoOutros.action?idArquivoBinario=39802",
+        "consulta": "2026-12-17",
+        "resultado": "PDF oficial indexado com relatório, fundamentos, conclusão e ordem de intimação. Identificação conferida e cinco parágrafos da ementa coincidentes com o DOU de 02/05/2016, p. 33, após retirar espaços e hifens de quebra de linha (1.298 caracteres).",
+        "pendencia": "O endereço antigo devolveu HTML no download direto. Falta arquivar o binário e conferir seu SHA-256."
+      }
     },
     {
       "id": 86015,
@@ -145,7 +283,18 @@
       "pagina_pdf": "auditoria/dou/2017-09-08-s1-p684.pdf",
       "sha256": "3d5bd944e92a6bf76686930589f7f36cb0431a263b111bb3280359a79e1bd7eb",
       "fonte": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=1&pagina=684&data=08%2F09%2F2017&captchafield=firstAccess",
-      "situacao": "publicacao_resumida_decisao_integral_pendente"
+      "situacao": "publicacao_resumida_decisao_integral_pendente",
+      "reconsulta_sijut": {
+        "consulta": "2026-12-17",
+        "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/86015/visao/original",
+        "idAto": 86015,
+        "dataPublicacao": "2017-09-08",
+        "dataVigenciaInicio": "2017-09-08",
+        "vigente": true,
+        "visao": "conjunta",
+        "sha256": "68a4517f187a333331d6d526a95464118ba261254fc184f15f224c7bbde1f94d",
+        "corpo_ou_anexo": false
+      }
     },
     {
       "id": 86016,
@@ -154,7 +303,18 @@
       "pagina_pdf": "auditoria/dou/2017-09-08-s1-p685.pdf",
       "sha256": "7bb6b80a54fba75f0e53b1806409c03b77389d63886db7c2281a9c49e797f7b2",
       "fonte": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=1&pagina=685&data=08%2F09%2F2017&captchafield=firstAccess",
-      "situacao": "publicacao_resumida_decisao_integral_pendente"
+      "situacao": "publicacao_resumida_decisao_integral_pendente",
+      "reconsulta_sijut": {
+        "consulta": "2026-12-17",
+        "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/86016/visao/original",
+        "idAto": 86016,
+        "dataPublicacao": "2017-09-08",
+        "dataVigenciaInicio": "2017-09-08",
+        "vigente": true,
+        "visao": "conjunta",
+        "sha256": "651d407171e88bd514160c825e7a446e45fa9da0fd2b6178391662c731ab301c",
+        "corpo_ou_anexo": false
+      }
     },
     {
       "id": 86018,
@@ -163,7 +323,18 @@
       "pagina_pdf": "auditoria/dou/2017-09-08-s1-p685.pdf",
       "sha256": "7bb6b80a54fba75f0e53b1806409c03b77389d63886db7c2281a9c49e797f7b2",
       "fonte": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=1&pagina=685&data=08%2F09%2F2017&captchafield=firstAccess",
-      "situacao": "publicacao_resumida_decisao_integral_pendente"
+      "situacao": "publicacao_resumida_decisao_integral_pendente",
+      "reconsulta_sijut": {
+        "consulta": "2026-12-17",
+        "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/86018/visao/original",
+        "idAto": 86018,
+        "dataPublicacao": "2017-09-08",
+        "dataVigenciaInicio": "2017-09-08",
+        "vigente": true,
+        "visao": "conjunta",
+        "sha256": "79b12517e5c08fc73c9bb6d5bb587e86e3545c55cc58305372461baf99c78ce6",
+        "corpo_ou_anexo": false
+      }
     },
     {
       "id": 86019,
@@ -172,7 +343,18 @@
       "pagina_pdf": "auditoria/dou/2017-09-08-s1-p685.pdf",
       "sha256": "7bb6b80a54fba75f0e53b1806409c03b77389d63886db7c2281a9c49e797f7b2",
       "fonte": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=1&pagina=685&data=08%2F09%2F2017&captchafield=firstAccess",
-      "situacao": "publicacao_resumida_decisao_integral_pendente"
+      "situacao": "publicacao_resumida_decisao_integral_pendente",
+      "reconsulta_sijut": {
+        "consulta": "2026-12-17",
+        "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/86019/visao/original",
+        "idAto": 86019,
+        "dataPublicacao": "2017-09-08",
+        "dataVigenciaInicio": "2017-09-08",
+        "vigente": true,
+        "visao": "conjunta",
+        "sha256": "9fc898fb7af94cbd381b7090d09389b2451ec57b022e8c7b9bdf79132eeca359",
+        "corpo_ou_anexo": false
+      }
     },
     {
       "id": 86020,
@@ -181,7 +363,18 @@
       "pagina_pdf": "auditoria/dou/2017-09-08-s1-p685.pdf",
       "sha256": "7bb6b80a54fba75f0e53b1806409c03b77389d63886db7c2281a9c49e797f7b2",
       "fonte": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=1&pagina=685&data=08%2F09%2F2017&captchafield=firstAccess",
-      "situacao": "publicacao_resumida_decisao_integral_pendente"
+      "situacao": "publicacao_resumida_decisao_integral_pendente",
+      "reconsulta_sijut": {
+        "consulta": "2026-12-17",
+        "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/86020/visao/original",
+        "idAto": 86020,
+        "dataPublicacao": "2017-09-08",
+        "dataVigenciaInicio": "2017-09-08",
+        "vigente": true,
+        "visao": "conjunta",
+        "sha256": "7bcef0ec76a2e37965a784c5c76059a93bb85d4e58efc413a47130cebc07df80",
+        "corpo_ou_anexo": false
+      }
     },
     {
       "id": 86021,
@@ -190,7 +383,18 @@
       "pagina_pdf": "auditoria/dou/2017-09-08-s1-p685.pdf",
       "sha256": "7bb6b80a54fba75f0e53b1806409c03b77389d63886db7c2281a9c49e797f7b2",
       "fonte": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=1&pagina=685&data=08%2F09%2F2017&captchafield=firstAccess",
-      "situacao": "publicacao_resumida_decisao_integral_pendente"
+      "situacao": "publicacao_resumida_decisao_integral_pendente",
+      "reconsulta_sijut": {
+        "consulta": "2026-12-17",
+        "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/86021/visao/original",
+        "idAto": 86021,
+        "dataPublicacao": "2017-09-08",
+        "dataVigenciaInicio": "2017-09-08",
+        "vigente": true,
+        "visao": "conjunta",
+        "sha256": "cdcd0898c5872b0ae9f111dc298d891aef4ca50dfffd31d286f2a955dd589275",
+        "corpo_ou_anexo": false
+      }
     },
     {
       "id": 86024,
@@ -199,7 +403,18 @@
       "pagina_pdf": "auditoria/dou/2017-09-08-s1-p685.pdf",
       "sha256": "7bb6b80a54fba75f0e53b1806409c03b77389d63886db7c2281a9c49e797f7b2",
       "fonte": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=1&pagina=685&data=08%2F09%2F2017&captchafield=firstAccess",
-      "situacao": "publicacao_resumida_decisao_integral_pendente"
+      "situacao": "publicacao_resumida_decisao_integral_pendente",
+      "reconsulta_sijut": {
+        "consulta": "2026-12-17",
+        "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/86024/visao/original",
+        "idAto": 86024,
+        "dataPublicacao": "2017-09-08",
+        "dataVigenciaInicio": "2017-09-08",
+        "vigente": true,
+        "visao": "conjunta",
+        "sha256": "c2183559da938c0b1b012400a58370e167c83cc99cc31854423253410e5ed880",
+        "corpo_ou_anexo": false
+      }
     },
     {
       "id": 86025,
@@ -208,7 +423,18 @@
       "pagina_pdf": "auditoria/dou/2017-09-08-s1-p685.pdf",
       "sha256": "7bb6b80a54fba75f0e53b1806409c03b77389d63886db7c2281a9c49e797f7b2",
       "fonte": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=1&pagina=685&data=08%2F09%2F2017&captchafield=firstAccess",
-      "situacao": "publicacao_resumida_decisao_integral_pendente"
+      "situacao": "publicacao_resumida_decisao_integral_pendente",
+      "reconsulta_sijut": {
+        "consulta": "2026-12-17",
+        "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/86025/visao/original",
+        "idAto": 86025,
+        "dataPublicacao": "2017-09-08",
+        "dataVigenciaInicio": "2017-09-08",
+        "vigente": true,
+        "visao": "conjunta",
+        "sha256": "842f41d6fe19d546a8e3af4475091cc1346805631802531737d768dce9df48f2",
+        "corpo_ou_anexo": false
+      }
     },
     {
       "id": 86373,
@@ -217,7 +443,18 @@
       "pagina_pdf": "auditoria/dou/2017-09-21-s1-p60.pdf",
       "sha256": "082a908c5b74104c83426f78fe96ebf44d1c9937f2ee41c830c84cf3c1c4e3ae",
       "fonte": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=1&pagina=60&data=21%2F09%2F2017&captchafield=firstAccess",
-      "situacao": "publicacao_resumida_decisao_integral_pendente"
+      "situacao": "publicacao_resumida_decisao_integral_pendente",
+      "reconsulta_sijut": {
+        "consulta": "2026-12-17",
+        "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/86373/visao/original",
+        "idAto": 86373,
+        "dataPublicacao": "2017-09-21",
+        "dataVigenciaInicio": "2017-09-21",
+        "vigente": true,
+        "visao": "conjunta",
+        "sha256": "efcad742b4b38957d2a21158a09922540e9a4eddde37b3ce7586e5eaed526eef",
+        "corpo_ou_anexo": false
+      }
     },
     {
       "id": 95958,
@@ -226,7 +463,18 @@
       "pagina_pdf": "auditoria/dou/2018-10-24-s1-p18.pdf",
       "sha256": "3cbb86818ff872466a8061e28f7477277586c87077454321919973ff36833a37",
       "fonte": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=18&data=24%2F10%2F2018&captchafield=firstAccess",
-      "situacao": "publicacao_resumida_decisao_integral_pendente"
+      "situacao": "publicacao_resumida_decisao_integral_pendente",
+      "reconsulta_sijut": {
+        "consulta": "2026-12-17",
+        "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/95958/visao/original",
+        "idAto": 95958,
+        "dataPublicacao": "2018-10-24",
+        "dataVigenciaInicio": "2018-10-24",
+        "vigente": true,
+        "visao": "conjunta",
+        "sha256": "4c3c49e8335e22fbe027be55e9c271d34c51ed930c943e0e9a8faa660fffa81d",
+        "corpo_ou_anexo": false
+      }
     }
   ],
   "confronto_coana_46": {
@@ -255,5 +503,6 @@
       111376
     ],
     "resposta": "aguardando_fac_similes"
-  }
+  },
+  "alcance_reconsulta": "Datas e marcadores do cadastro. A data de início da ficha pode se referir a evento posterior à publicação. A avaliação de efeitos históricos exige o ato e suas alterações."
 }
