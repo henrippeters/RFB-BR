@@ -50,7 +50,7 @@ jobs:
           lote=0
           while (( SECONDS - inicio < 10800 )); do
             lote=$((lote + 1))
-            if (( lote > 2 )) && ! jq -e '(.sem_resposta_arquivada - (.sem_segmentos_com_pdf_oficial_arquivado // 0) - (.sem_segmentos_apenas_com_html_arquivado // 0)) > .ultima_tentativa_com_erro or (.recuperacoes_pendentes_v2 // 0) > 0' cobertura-textos.json >/dev/null; then break; fi
+            if (( lote > 2 )) && ! jq -e '(.sem_resposta_arquivada - (.sem_segmentos_com_pdf_oficial_arquivado // 0) - (.sem_segmentos_apenas_com_html_arquivado // 0) - (.sem_segmentos_apenas_com_doc_arquivado // 0)) > .ultima_tentativa_com_erro or (.recuperacoes_pendentes_v2 // 0) > 0' cobertura-textos.json >/dev/null; then break; fi
             status=0
             python3 atualizar_textos.py --limite "$LOTE" || status=$?
             git add coleta-textos.json
