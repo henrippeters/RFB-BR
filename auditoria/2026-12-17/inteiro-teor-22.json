@@ -15,7 +15,18 @@
       "pendencia": "publicacao_resumida_decisao_integral_pendente",
       "pagina_ceclam": 479,
       "ncm": "8504.40.10",
-      "codigo_coincidente": true
+      "codigo_coincidente": true,
+      "outras_consultas": [
+        {
+          "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/103654/visao/vigente",
+          "resultado": "sem_corpo_ou_anexo",
+          "sha256": "6523a8172ab24ee98c2aed2a5b6790a3477527fc26d19ba4b172405655bf5bff"
+        },
+        {
+          "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/103654/visao/compilada",
+          "resultado": "HTTP Error 403: Forbidden"
+        }
+      ]
     },
     {
       "id": 103655,
@@ -26,7 +37,18 @@
       "pendencia": "publicacao_resumida_decisao_integral_pendente",
       "pagina_ceclam": 676,
       "ncm": "9032.89.11",
-      "codigo_coincidente": true
+      "codigo_coincidente": true,
+      "outras_consultas": [
+        {
+          "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/103655/visao/vigente",
+          "resultado": "sem_corpo_ou_anexo",
+          "sha256": "813349c847d96c5bf128ea06dc3f41cca55614f1559982dcfe2a66255afe25b7"
+        },
+        {
+          "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/103655/visao/compilada",
+          "resultado": "HTTP Error 403: Forbidden"
+        }
+      ]
     },
     {
       "id": 109177,
@@ -106,7 +128,18 @@
       "sha256": "470d0d8964b3de9d9523e1a74d80c0e4d9b7f3f87f554cf88bbb8c528e218438",
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/73349/visao/original",
       "publicacao": "Publicado(a) no DOU de 02/05/2016, seção 1, página 32",
-      "pendencia": "publicacao_resumida_decisao_integral_pendente"
+      "pendencia": "publicacao_resumida_decisao_integral_pendente",
+      "outras_consultas": [
+        {
+          "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/73349/visao/vigente",
+          "resultado": "sem_corpo_ou_anexo",
+          "sha256": "748eedf4b8308da9a287b0f0e3d16a9feefc2e80914bdd63c6fff7217bb4a052"
+        },
+        {
+          "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/73349/visao/compilada",
+          "resultado": "HTTP Error 403: Forbidden"
+        }
+      ]
     },
     {
       "id": 86015,
@@ -117,7 +150,18 @@
       "pendencia": "publicacao_resumida_decisao_integral_pendente",
       "pagina_ceclam": 294,
       "ncm": "6307.10.00",
-      "codigo_coincidente": true
+      "codigo_coincidente": true,
+      "outras_consultas": [
+        {
+          "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/86015/visao/vigente",
+          "resultado": "sem_corpo_ou_anexo",
+          "sha256": "fe62e4ba1d348bebadedd30f8e90736f3927c8c8c012b39feadd675f0d519e06"
+        },
+        {
+          "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/86015/visao/compilada",
+          "resultado": "HTTP Error 403: Forbidden"
+        }
+      ]
     },
     {
       "id": 86016,
@@ -128,7 +172,18 @@
       "pendencia": "publicacao_resumida_decisao_integral_pendente",
       "pagina_ceclam": 32,
       "ncm": "0501.00.00",
-      "codigo_coincidente": true
+      "codigo_coincidente": true,
+      "outras_consultas": [
+        {
+          "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/86016/visao/vigente",
+          "resultado": "sem_corpo_ou_anexo",
+          "sha256": "a64dbe7b47da48a18e2acc86246c5140a5fb026a9072b83bb9d39a09ded60d09"
+        },
+        {
+          "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/86016/visao/compilada",
+          "resultado": "HTTP Error 403: Forbidden"
+        }
+      ]
     },
     {
       "id": 86018,
@@ -139,7 +194,18 @@
       "pendencia": "publicacao_resumida_decisao_integral_pendente",
       "pagina_ceclam": 255,
       "ncm": "3926.90.90",
-      "codigo_coincidente": true
+      "codigo_coincidente": true,
+      "outras_consultas": [
+        {
+          "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/86018/visao/vigente",
+          "resultado": "sem_corpo_ou_anexo",
+          "sha256": "17f072f2dd0bb35303af16b8eafbc86191fcb96b3e68ff0ba98501935b6ca1cb"
+        },
+        {
+          "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/86018/visao/compilada",
+          "resultado": "HTTP Error 403: Forbidden"
+        }
+      ]
     },
     {
       "id": 86019,
@@ -150,7 +216,18 @@
       "pendencia": "publicacao_resumida_decisao_integral_pendente",
       "pagina_ceclam": 345,
       "ncm": "8207.90.00",
-      "codigo_coincidente": true
+      "codigo_coincidente": true,
+      "outras_consultas": [
+        {
+          "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/86019/visao/vigente",
+          "resultado": "sem_corpo_ou_anexo",
+          "sha256": "b2b3f308deb60f64a5eeecda688652456ac480a180b03fe3215a49096ea31596"
+        },
+        {
+          "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/86019/visao/compilada",
+          "resultado": "HTTP Error 403: Forbidden"
+        }
+      ]
     },
     {
       "id": 86020,
@@ -161,7 +238,18 @@
       "pendencia": "publicacao_resumida_decisao_integral_pendente",
       "pagina_ceclam": 255,
       "ncm": "3926.90.90",
-      "codigo_coincidente": true
+      "codigo_coincidente": true,
+      "outras_consultas": [
+        {
+          "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/86020/visao/vigente",
+          "resultado": "sem_corpo_ou_anexo",
+          "sha256": "af0bd79afa66f4ebc5418c2584d05fd4720f2fb541298713187d2ad24e422fd6"
+        },
+        {
+          "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/86020/visao/compilada",
+          "resultado": "HTTP Error 403: Forbidden"
+        }
+      ]
     },
     {
       "id": 86021,
@@ -172,7 +260,18 @@
       "pendencia": "publicacao_resumida_decisao_integral_pendente",
       "pagina_ceclam": 636,
       "ncm": "9017.80.10",
-      "codigo_coincidente": true
+      "codigo_coincidente": true,
+      "outras_consultas": [
+        {
+          "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/86021/visao/vigente",
+          "resultado": "sem_corpo_ou_anexo",
+          "sha256": "88ab7fc6f399ea59036ead40955f0204067028d097c1f07a2a7c057792377047"
+        },
+        {
+          "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/86021/visao/compilada",
+          "resultado": "HTTP Error 403: Forbidden"
+        }
+      ]
     },
     {
       "id": 86024,
@@ -183,7 +282,18 @@
       "pendencia": "publicacao_resumida_decisao_integral_pendente",
       "pagina_ceclam": 424,
       "ncm": "8441.80.00",
-      "codigo_coincidente": true
+      "codigo_coincidente": true,
+      "outras_consultas": [
+        {
+          "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/86024/visao/vigente",
+          "resultado": "sem_corpo_ou_anexo",
+          "sha256": "c05f1e4a7fc268f9c7933069a8d2cc0e2a6845c7645ebea4e1ab6a2a5698d5be"
+        },
+        {
+          "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/86024/visao/compilada",
+          "resultado": "HTTP Error 403: Forbidden"
+        }
+      ]
     },
     {
       "id": 86025,
@@ -194,7 +304,18 @@
       "pendencia": "publicacao_resumida_decisao_integral_pendente",
       "pagina_ceclam": 636,
       "ncm": "9018.13.00",
-      "codigo_coincidente": true
+      "codigo_coincidente": true,
+      "outras_consultas": [
+        {
+          "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/86025/visao/vigente",
+          "resultado": "sem_corpo_ou_anexo",
+          "sha256": "00e2afead695871879c547047390ca177fe66df4b7ad2ae171ed8094a94271f8"
+        },
+        {
+          "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/86025/visao/compilada",
+          "resultado": "HTTP Error 403: Forbidden"
+        }
+      ]
     },
     {
       "id": 86373,
@@ -205,7 +326,18 @@
       "pendencia": "publicacao_resumida_decisao_integral_pendente",
       "pagina_ceclam": 210,
       "ncm": "3916.90.90",
-      "codigo_coincidente": true
+      "codigo_coincidente": true,
+      "outras_consultas": [
+        {
+          "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/86373/visao/vigente",
+          "resultado": "sem_corpo_ou_anexo",
+          "sha256": "f12821c72bd2803881e3b45d5173b0b0f08e750695df7a3facb643cff0c2bfee"
+        },
+        {
+          "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/86373/visao/compilada",
+          "resultado": "HTTP Error 403: Forbidden"
+        }
+      ]
     },
     {
       "id": 95958,
@@ -216,7 +348,18 @@
       "pendencia": "publicacao_resumida_decisao_integral_pendente",
       "pagina_ceclam": 133,
       "ncm": "3002.15.90",
-      "codigo_coincidente": true
+      "codigo_coincidente": true,
+      "outras_consultas": [
+        {
+          "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/95958/visao/vigente",
+          "resultado": "sem_corpo_ou_anexo",
+          "sha256": "900ea41cdecf57d6e6b728106328b1b3557b006a5806ed8ddead049e907c4f52"
+        },
+        {
+          "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/95958/visao/compilada",
+          "resultado": "HTTP Error 403: Forbidden"
+        }
+      ]
     }
   ]
 }
