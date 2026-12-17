@@ -85,7 +85,39 @@ def verificar():
             pdf_dou.add(ident)
             if ficha["situacao"] == "inteiro_teor_conferido":
                 integra_dou.add(ident)
-    return dict(atos_com_pdf_sijut_ou_pagina_dou=len(pdf | pdf_dou),
+    lote = ROOT / "auditoria/2026-12-17"
+    suplementares = json.loads((lote / "anexos.json").read_bytes())
+    for item in suplementares:
+        path = ROOT / item["arquivo"]
+        body = path.read_bytes()
+        if len(body) != item["bytes"] or hashlib.sha256(body).hexdigest() != item["sha256"]:
+            raise ValueError("Anexo suplementar divergente: " + str(path))
+        ident = str(item["id"])
+        if ident in index and path.suffix == ".pdf":
+            if not body.startswith(b"%PDF-") or b"%%EOF" not in body[-2048:]:
+                raise ValueError("PDF suplementar inválido: " + ident)
+            pdf.add(ident)
+            arquivos_pdf += 1
+
+    revisoes = []
+    remissoes = set()
+    fichas = json.loads((lote / "integridade-202.json").read_bytes())["fichas"]
+    for item in fichas:
+        ident = str(item["id"])
+        if ident not in index or state.get(ident, {}).get("sha256") != item["sha256"]:
+            revisoes.append(item["id"])
+            continue
+        if "id_para_consulta" in item:
+            remissoes.add(ident)
+            destino = str(item["id_para_consulta"])
+            referencia = next(r for r in item["referencias"] if str(r["id"]) == destino)
+            if destino not in textos or state[destino].get("sha256") != referencia["sha256"]:
+                revisoes.append(item["id"])
+
+    return dict(anexos_suplementares_conferidos=len(suplementares),
+                fichas_remissivas_no_lote_202=len(remissoes),
+                reavaliar_lote_202=revisoes,
+                atos_com_pdf_sijut_ou_pagina_dou=len(pdf | pdf_dou),
                 atos_com_pagina_dou_no_lote=len(pdf_dou),
                 pendentes_inteiro_teor=sorted(set(pendentes) - {int(i) for i in integra_dou}),
                 atos_indexados=len(index), redacoes_conferidas=len(textos),
