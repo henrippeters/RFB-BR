@@ -1,0 +1,191 @@
+{
+  "consulta": "2026-12-17",
+  "criterio": "Confronto visual do ato revogador. Os comandos não comprovam vigência anterior ininterrupta nem afastam revogação implícita anterior. Ver provas-dou.json e auditoria/provas-dou para os fac-símiles.",
+  "divergencias": [
+    {
+      "id": 109471,
+      "ato": "Instrução Normativa SRF nº 58, de 28 de setembro de 1979",
+      "revogador": 14331,
+      "pagina": 6,
+      "conflito_confirmado_no_dou": "A sequência consultada no anexo passa de 057 para 059. A ficha indica 058.",
+      "termo_final_automatico": null
+    },
+    {
+      "id": 110490,
+      "ato": "Instrução Normativa SRF nº 4, de 12 de setembro de 1969",
+      "revogador": 14175,
+      "pagina": 26727,
+      "conflito_confirmado_no_dou": "Art. 58 cita 07/10/1969. A ficha aponta 12/09/1969.",
+      "termo_final_automatico": null
+    },
+    {
+      "id": 110672,
+      "ato": "Instrução Normativa SRF nº 33, de 17 de setembro de 1974",
+      "revogador": 14175,
+      "pagina": 26727,
+      "conflito_confirmado_no_dou": "Art. 58 cita 29/10/1974. A ficha aponta 17/09/1974.",
+      "termo_final_automatico": null
+    },
+    {
+      "id": 110674,
+      "ato": "Instrução Normativa SRF nº 40, de 19 de novembro de 1974",
+      "revogador": 14175,
+      "pagina": 26727,
+      "conflito_confirmado_no_dou": "Art. 58 cita 18/11/1974. A ficha aponta 19/11/1974.",
+      "termo_final_automatico": null
+    },
+    {
+      "id": 108811,
+      "ato": "Instrução Normativa SRF nº 30, de 24 de abril de 1981",
+      "revogador": 14331,
+      "pagina": 6,
+      "conflito_confirmado_no_dou": "O anexo registra 030 de 24/07/1981. A ficha aponta 24/04/1981.",
+      "termo_final_automatico": null
+    },
+    {
+      "id": 107665,
+      "ato": "Instrução Normativa SRF nº 26, de 5 de abril de 1983",
+      "revogador": 14175,
+      "pagina": 26727,
+      "conflito_confirmado_no_dou": "Art. 58 cita 07/04/1983. A ficha aponta 05/04/1983.",
+      "termo_final_automatico": null
+    }
+  ],
+  "revogacoes": [
+    {
+      "id": 109177,
+      "ato": "Instrução Normativa SRF nº 10, de 20 de fevereiro de 1979",
+      "revogador": 14331,
+      "anexo_pagina": 6,
+      "numero_e_data_confirmados": true,
+      "data_declaracao": "2000-08-09",
+      "inteiro_teor_original_pendente": true
+    },
+    {
+      "id": 109178,
+      "ato": "Instrução Normativa SRF nº 11, de 20 de fevereiro de 1979",
+      "revogador": 14331,
+      "anexo_pagina": 6,
+      "numero_e_data_confirmados": true,
+      "data_declaracao": "2000-08-09",
+      "inteiro_teor_original_pendente": true
+    },
+    {
+      "id": 109232,
+      "ato": "Instrução Normativa SRF nº 26, de 19 de abril de 1979",
+      "revogador": 14331,
+      "anexo_pagina": 6,
+      "numero_e_data_confirmados": true,
+      "data_declaracao": "2000-08-09",
+      "inteiro_teor_original_pendente": true
+    },
+    {
+      "id": 109534,
+      "ato": "Instrução Normativa SRF nº 75, de 4 de dezembro de 1979",
+      "revogador": 14331,
+      "anexo_pagina": 6,
+      "numero_e_data_confirmados": true,
+      "data_declaracao": "2000-08-09",
+      "inteiro_teor_original_pendente": true
+    },
+    {
+      "id": 111359,
+      "ato": "Instrução Normativa SRF nº 40, de 9 de agosto de 1978",
+      "revogador": 14331,
+      "anexo_pagina": 6,
+      "numero_e_data_confirmados": true,
+      "data_declaracao": "2000-08-09",
+      "inteiro_teor_original_pendente": true
+    },
+    {
+      "id": 111369,
+      "ato": "Instrução Normativa SRF nº 54, de 14 de novembro de 1978",
+      "revogador": 14331,
+      "anexo_pagina": 6,
+      "numero_e_data_confirmados": true,
+      "data_declaracao": "2000-08-09",
+      "inteiro_teor_original_pendente": true
+    },
+    {
+      "id": 111370,
+      "ato": "Instrução Normativa SRF nº 55, de 14 de novembro de 1978",
+      "revogador": 14331,
+      "anexo_pagina": 6,
+      "numero_e_data_confirmados": true,
+      "data_declaracao": "2000-08-09",
+      "inteiro_teor_original_pendente": true
+    },
+    {
+      "id": 111376,
+      "ato": "Instrução Normativa SRF nº 68, de 19 de dezembro de 1978",
+      "revogador": 14331,
+      "anexo_pagina": 6,
+      "numero_e_data_confirmados": true,
+      "data_declaracao": "2000-08-09",
+      "inteiro_teor_original_pendente": true
+    }
+  ],
+  "ressalvas": [
+    "IN 69/1996 publicada em 11/12/1996 com efeitos a partir de 01/01/1997. Não imputar automaticamente esse marco aos quatro registros divergentes.",
+    "IN 58/1978 (111372) remete à IN 24/1982. Não confundir com 58/1979.",
+    "Sumários das 13 datas originais de 1969 a 1983 retornaram HTML na consulta à Imprensa Nacional."
+  ],
+  "inicios": [
+    {
+      "id": 29971,
+      "ato": "Portaria PGFN nº 1024, de 25 de setembro de 2007",
+      "inicio_cadastral": "2007-09-27",
+      "inicio_por_clausula_publicada": "2007-09-27",
+      "divergencia": false,
+      "fundamento": "Art. 18 na p. 20. Vigência na publicação."
+    },
+    {
+      "id": 29048,
+      "ato": "Portaria PGFN nº 644, de 1º de abril de 2009",
+      "inicio_cadastral": "2009-04-02",
+      "inicio_por_clausula_publicada": "2009-04-02",
+      "divergencia": false,
+      "fundamento": "Art. 6º. Vigência na publicação."
+    },
+    {
+      "id": 137112,
+      "ato": "Portaria IRF/PXR nº 2, de 10 de julho de 2009",
+      "inicio_cadastral": "2024-04-04",
+      "inicio_por_clausula_publicada": "2009-07-22",
+      "divergencia": true,
+      "fundamento": "Art. 41 na p. 53. Vigência na publicação em 22/07/2009. Data cadastral de 04/04/2024 divergente."
+    },
+    {
+      "id": 134004,
+      "ato": "Ato Declaratório Executivo SRRF02 nº 21, de 27 de setembro de 2010",
+      "inicio_cadastral": "2010-10-14",
+      "inicio_por_clausula_publicada": "2010-10-14",
+      "divergencia": false,
+      "fundamento": "Art. 8º. Vigência na publicação. Art. 4º original com código 2.93.16.05-7. Retificação de 19/10/2010 traz 2.91.15.01-9."
+    },
+    {
+      "id": 134052,
+      "ato": "Portaria ALF/RGE nº 25, de 28 de agosto de 2012",
+      "inicio_cadastral": "2012-08-30",
+      "inicio_por_clausula_publicada": "2012-08-30",
+      "divergencia": false,
+      "fundamento": "Art. 12. Vigência na publicação."
+    },
+    {
+      "id": 118568,
+      "ato": "Portaria PGFN nº 429, de 4 de junho de 2014",
+      "inicio_cadastral": "2014-06-06",
+      "inicio_por_clausula_publicada": "2014-06-06",
+      "divergencia": false,
+      "fundamento": "Arts. 10 e 11 na p. 27. Vigência na publicação e revogação da Portaria PGFN 321."
+    },
+    {
+      "id": 142251,
+      "ato": "Portaria Codar nº 51, de 3 de julho de 2024",
+      "inicio_cadastral": "2024-07-05",
+      "inicio_por_clausula_publicada": "2024-07-05",
+      "divergencia": false,
+      "fundamento": "Arts. 5º e 6º. Convalidação desde 10/06/2024, vigência na publicação e efeitos originalmente até 31/12/2024. Não inferir continuidade em 2026."
+    }
+  ]
+}
