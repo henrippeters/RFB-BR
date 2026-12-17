@@ -1,0 +1,917 @@
+{
+  "consulta": "2026-12-17",
+  "alcance": "Confronto das anotações de revogação com o texto original dos revogadores. A data do comando pertence ao revogador. As seis correspondências incertas exigem a publicação primária antes da atribuição ao ato de origem. Marcadores originais preservados.",
+  "anexo_14331": {
+    "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/14331/anexo/28437",
+    "arquivo": "auditoria/dou/IN-SRF-79-2000-anexo-28437.doc",
+    "sha256": "68430455aa5bbe84d3129467802399a5b96ab4137b2ef1a56be222566dc690eb"
+  },
+  "conferidas": 20,
+  "revisoes": 6,
+  "fichas": [
+    {
+      "id": 109221,
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/109221/visao/original",
+      "sha256": "4a62a58960644f28663e037b241ae8f738c43bf17de639be446e7fc110740869",
+      "ato": "Instrução Normativa SRF nº 15, de 5 de março de 1979",
+      "inicio": "2020-05-11",
+      "vigente": true,
+      "historico": [],
+      "anotacoes": [
+        {
+          "idAto": 14331,
+          "texto": "[Revogado(a) pelo(a) Instrução Normativa SRF nº 79, de 1º de agosto de 2000]",
+          "dataInicioVigencia": null,
+          "ehAgendamento": false
+        }
+      ],
+      "indice_vigente": "0",
+      "resultado": "referencia_conferida",
+      "divergencia": null,
+      "revogador": {
+        "id": 14331,
+        "ato": "Instrução Normativa SRF nº 79, de 1º de agosto de 2000",
+        "publicacao": "2000-08-09",
+        "sha256": "19e4a2d472e57593a0fe8df096b0137203eb28a2e7442bc8cc7162477733d5ba",
+        "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/14331/visao/original",
+        "dispositivos": "Art. 1º, anexo e art. 2º",
+        "data_do_comando": "2000-08-09",
+        "ressalva": "Declaração de revogação. O ato menciona revogações implícitas anteriores. A data da declaração não define por si o fim dos efeitos históricos."
+      }
+    },
+    {
+      "id": 109471,
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/109471/visao/original",
+      "sha256": "4aad1a4b9ca131cbbf1b2ca6a47b4ab908458cfb70402131837a853b792b65bf",
+      "ato": "Instrução Normativa SRF nº 58, de 28 de setembro de 1979",
+      "inicio": "2020-05-18",
+      "vigente": true,
+      "historico": [],
+      "anotacoes": [
+        {
+          "idAto": 14331,
+          "texto": "[Revogado(a) pelo(a) Instrução Normativa SRF nº 79, de 1º de agosto de 2000]",
+          "dataInicioVigencia": null,
+          "ehAgendamento": false
+        }
+      ],
+      "indice_vigente": "0",
+      "resultado": "revisao_de_identidade",
+      "divergencia": "A sequência consultada no anexo passa de 057 para 059. A ficha indica 058.",
+      "revogador": {
+        "id": 14331,
+        "ato": "Instrução Normativa SRF nº 79, de 1º de agosto de 2000",
+        "publicacao": "2000-08-09",
+        "sha256": "19e4a2d472e57593a0fe8df096b0137203eb28a2e7442bc8cc7162477733d5ba",
+        "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/14331/visao/original",
+        "dispositivos": "Art. 1º, anexo e art. 2º",
+        "data_do_comando": "2000-08-09",
+        "ressalva": "Declaração de revogação. O ato menciona revogações implícitas anteriores. A data da declaração não define por si o fim dos efeitos históricos."
+      }
+    },
+    {
+      "id": 109529,
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/109529/visao/original",
+      "sha256": "be84c932adfc680c20cd8c2c8c5a1c066f6d74e3f6cb05080ede31f63edd5ba7",
+      "ato": "Instrução Normativa SRF nº 74, de 29 de novembro de 1979",
+      "inicio": "1979-12-03",
+      "vigente": true,
+      "historico": [],
+      "anotacoes": [
+        {
+          "idAto": 16026,
+          "texto": "[Revogado(a) pelo(a) Instrução Normativa RFB nº 1059, de 2 de agosto de 2010]",
+          "dataInicioVigencia": "01/10/2010",
+          "ehAgendamento": false
+        }
+      ],
+      "indice_vigente": "0",
+      "resultado": "referencia_conferida",
+      "divergencia": null,
+      "revogador": {
+        "id": 16026,
+        "ato": "Instrução Normativa RFB nº 1059, de 2 de agosto de 2010",
+        "publicacao": "2010-08-03",
+        "sha256": "ba43a14c753fc3c5768f8db8071e1eddcf30fc516c0e050cc63c951894b0ace9",
+        "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/16026/visao/original",
+        "dispositivos": "Arts. 52 e 53",
+        "data_do_comando": "2010-10-01",
+        "ressalva": "Sem interrupção da força normativa."
+      }
+    },
+    {
+      "id": 109770,
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/109770/visao/original",
+      "sha256": "da34dc7f345034528b469afebe8d2c2f8f87028d5c08890532b1fbf6e46325b0",
+      "ato": "Instrução Normativa SRF nº 5, de 27 de janeiro de 1977",
+      "inicio": "1977-02-04",
+      "vigente": true,
+      "historico": [],
+      "anotacoes": [
+        {
+          "idAto": 16026,
+          "texto": "[Revogado(a) pelo(a) Instrução Normativa RFB nº 1059, de 2 de agosto de 2010]",
+          "dataInicioVigencia": "01/10/2010",
+          "ehAgendamento": false
+        }
+      ],
+      "indice_vigente": "0",
+      "resultado": "referencia_conferida",
+      "divergencia": null,
+      "revogador": {
+        "id": 16026,
+        "ato": "Instrução Normativa RFB nº 1059, de 2 de agosto de 2010",
+        "publicacao": "2010-08-03",
+        "sha256": "ba43a14c753fc3c5768f8db8071e1eddcf30fc516c0e050cc63c951894b0ace9",
+        "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/16026/visao/original",
+        "dispositivos": "Arts. 52 e 53",
+        "data_do_comando": "2010-10-01",
+        "ressalva": "Sem interrupção da força normativa."
+      }
+    },
+    {
+      "id": 110490,
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/110490/visao/original",
+      "sha256": "c5c36b7b4e6c7ec8d8f9bfe5fc99a2518c8061870c87e7c17d834b2086e75a34",
+      "ato": "Instrução Normativa SRF nº 4, de 12 de setembro de 1969",
+      "inicio": "1969-10-08",
+      "vigente": true,
+      "historico": [],
+      "anotacoes": [
+        {
+          "idAto": 14175,
+          "texto": "[Revogado(a) pelo(a) Instrução Normativa SRF nº 69, de 10 de dezembro de 1996]",
+          "dataInicioVigencia": null,
+          "ehAgendamento": false
+        }
+      ],
+      "indice_vigente": "0",
+      "resultado": "revisao_de_identidade",
+      "divergencia": "Art. 58 cita 07/10/1969. A ficha aponta 12/09/1969.",
+      "revogador": {
+        "id": 14175,
+        "ato": "Instrução Normativa SRF nº 69, de 10 de dezembro de 1996",
+        "publicacao": "1996-12-11",
+        "sha256": "41b0f5c0ffcf4650f29969e7a428c53becc44d3b4cde1b57d81a573c7ea884b1",
+        "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/14175/visao/original",
+        "dispositivos": "Arts. 58 e 59",
+        "data_do_comando": "1997-01-01",
+        "ressalva": "Entrada na publicação, efeitos a partir de 01/01/1997."
+      }
+    },
+    {
+      "id": 110672,
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/110672/visao/original",
+      "sha256": "0e848b7408b2f0c0fbd27d011f9b045315ff85b171fa23154d7692c39c7b682f",
+      "ato": "Instrução Normativa SRF nº 33, de 17 de setembro de 1974",
+      "inicio": "1974-10-30",
+      "vigente": true,
+      "historico": [],
+      "anotacoes": [
+        {
+          "idAto": 14175,
+          "texto": "[Revogado(a) pelo(a) Instrução Normativa SRF nº 69, de 10 de dezembro de 1996]",
+          "dataInicioVigencia": null,
+          "ehAgendamento": false
+        }
+      ],
+      "indice_vigente": "0",
+      "resultado": "revisao_de_identidade",
+      "divergencia": "Art. 58 cita 29/10/1974. A ficha aponta 17/09/1974.",
+      "revogador": {
+        "id": 14175,
+        "ato": "Instrução Normativa SRF nº 69, de 10 de dezembro de 1996",
+        "publicacao": "1996-12-11",
+        "sha256": "41b0f5c0ffcf4650f29969e7a428c53becc44d3b4cde1b57d81a573c7ea884b1",
+        "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/14175/visao/original",
+        "dispositivos": "Arts. 58 e 59",
+        "data_do_comando": "1997-01-01",
+        "ressalva": "Entrada na publicação, efeitos a partir de 01/01/1997."
+      }
+    },
+    {
+      "id": 110674,
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/110674/visao/original",
+      "sha256": "10f20dc07772bad28d5758b823257d862360978af94d6fc5286684d62958150d",
+      "ato": "Instrução Normativa SRF nº 40, de 19 de novembro de 1974",
+      "inicio": "1974-12-16",
+      "vigente": true,
+      "historico": [],
+      "anotacoes": [
+        {
+          "idAto": 14175,
+          "texto": "[Revogado(a) pelo(a) Instrução Normativa SRF nº 69, de 10 de dezembro de 1996]",
+          "dataInicioVigencia": null,
+          "ehAgendamento": false
+        }
+      ],
+      "indice_vigente": "0",
+      "resultado": "revisao_de_identidade",
+      "divergencia": "Art. 58 cita 18/11/1974. A ficha aponta 19/11/1974.",
+      "revogador": {
+        "id": 14175,
+        "ato": "Instrução Normativa SRF nº 69, de 10 de dezembro de 1996",
+        "publicacao": "1996-12-11",
+        "sha256": "41b0f5c0ffcf4650f29969e7a428c53becc44d3b4cde1b57d81a573c7ea884b1",
+        "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/14175/visao/original",
+        "dispositivos": "Arts. 58 e 59",
+        "data_do_comando": "1997-01-01",
+        "ressalva": "Entrada na publicação, efeitos a partir de 01/01/1997."
+      }
+    },
+    {
+      "id": 111365,
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/111365/visao/original",
+      "sha256": "92bda6a49b4324af43c474d7349761d276de5893b3036b5a31f497063af22877",
+      "ato": "Instrução Normativa SRF nº 50, de 3 de novembro de 1978",
+      "inicio": "2020-07-30",
+      "vigente": true,
+      "historico": [],
+      "anotacoes": [
+        {
+          "idAto": 14331,
+          "texto": "[Revogado(a) pelo(a) Instrução Normativa SRF nº 79, de 1º de agosto de 2000]",
+          "dataInicioVigencia": null,
+          "ehAgendamento": false
+        }
+      ],
+      "indice_vigente": "0",
+      "resultado": "referencia_conferida",
+      "divergencia": null,
+      "revogador": {
+        "id": 14331,
+        "ato": "Instrução Normativa SRF nº 79, de 1º de agosto de 2000",
+        "publicacao": "2000-08-09",
+        "sha256": "19e4a2d472e57593a0fe8df096b0137203eb28a2e7442bc8cc7162477733d5ba",
+        "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/14331/visao/original",
+        "dispositivos": "Art. 1º, anexo e art. 2º",
+        "data_do_comando": "2000-08-09",
+        "ressalva": "Declaração de revogação. O ato menciona revogações implícitas anteriores. A data da declaração não define por si o fim dos efeitos históricos."
+      }
+    },
+    {
+      "id": 112046,
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/112046/visao/original",
+      "sha256": "378248feefb5669e8bec70e4c56d995d7153d713af37e64ddd042a21407a251c",
+      "ato": "Instrução Normativa SRF nº 7, de 23 de fevereiro de 1978",
+      "inicio": "2020-08-31",
+      "vigente": true,
+      "historico": [],
+      "anotacoes": [
+        {
+          "idAto": 14331,
+          "texto": "[Revogado(a) pelo(a) Instrução Normativa SRF nº 79, de 1º de agosto de 2000]",
+          "dataInicioVigencia": null,
+          "ehAgendamento": false
+        }
+      ],
+      "indice_vigente": "0",
+      "resultado": "referencia_conferida",
+      "divergencia": null,
+      "revogador": {
+        "id": 14331,
+        "ato": "Instrução Normativa SRF nº 79, de 1º de agosto de 2000",
+        "publicacao": "2000-08-09",
+        "sha256": "19e4a2d472e57593a0fe8df096b0137203eb28a2e7442bc8cc7162477733d5ba",
+        "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/14331/visao/original",
+        "dispositivos": "Art. 1º, anexo e art. 2º",
+        "data_do_comando": "2000-08-09",
+        "ressalva": "Declaração de revogação. O ato menciona revogações implícitas anteriores. A data da declaração não define por si o fim dos efeitos históricos."
+      }
+    },
+    {
+      "id": 108811,
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/108811/visao/original",
+      "sha256": "794ad158db6ac9c9bd92381fd836a886afe1a52ec16a381721767e8129129fab",
+      "ato": "Instrução Normativa SRF nº 30, de 24 de abril de 1981",
+      "inicio": "1981-04-27",
+      "vigente": true,
+      "historico": [],
+      "anotacoes": [
+        {
+          "idAto": 14331,
+          "texto": "[Revogado(a) pelo(a) Instrução Normativa SRF nº 79, de 1º de agosto de 2000]",
+          "dataInicioVigencia": null,
+          "ehAgendamento": false
+        }
+      ],
+      "indice_vigente": "0",
+      "resultado": "revisao_de_identidade",
+      "divergencia": "O anexo registra 030 de 24/07/1981. A ficha aponta 24/04/1981.",
+      "revogador": {
+        "id": 14331,
+        "ato": "Instrução Normativa SRF nº 79, de 1º de agosto de 2000",
+        "publicacao": "2000-08-09",
+        "sha256": "19e4a2d472e57593a0fe8df096b0137203eb28a2e7442bc8cc7162477733d5ba",
+        "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/14331/visao/original",
+        "dispositivos": "Art. 1º, anexo e art. 2º",
+        "data_do_comando": "2000-08-09",
+        "ressalva": "Declaração de revogação. O ato menciona revogações implícitas anteriores. A data da declaração não define por si o fim dos efeitos históricos."
+      }
+    },
+    {
+      "id": 107665,
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/107665/visao/original",
+      "sha256": "1b4ea5ce41c36abc28e6c3220e3e7ff92ee2cbc47fbb2678ae2e4cfe61a78ff2",
+      "ato": "Instrução Normativa SRF nº 26, de 5 de abril de 1983",
+      "inicio": "2020-03-12",
+      "vigente": true,
+      "historico": [],
+      "anotacoes": [
+        {
+          "idAto": 14175,
+          "texto": "[Revogado(a) pelo(a) Instrução Normativa SRF nº 69, de 10 de dezembro de 1996]",
+          "dataInicioVigencia": null,
+          "ehAgendamento": false
+        }
+      ],
+      "indice_vigente": "0",
+      "resultado": "revisao_de_identidade",
+      "divergencia": "Art. 58 cita 07/04/1983. A ficha aponta 05/04/1983.",
+      "revogador": {
+        "id": 14175,
+        "ato": "Instrução Normativa SRF nº 69, de 10 de dezembro de 1996",
+        "publicacao": "1996-12-11",
+        "sha256": "41b0f5c0ffcf4650f29969e7a428c53becc44d3b4cde1b57d81a573c7ea884b1",
+        "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/14175/visao/original",
+        "dispositivos": "Arts. 58 e 59",
+        "data_do_comando": "1997-01-01",
+        "ressalva": "Entrada na publicação, efeitos a partir de 01/01/1997."
+      }
+    },
+    {
+      "id": 108504,
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/108504/visao/original",
+      "sha256": "0aea1777369b8d47a7455e9a0827e63188e9b8075a63389b4b5836656c72d952",
+      "ato": "Instrução Normativa SRF nº 141, de 21 de dezembro de 1983",
+      "inicio": "2020-04-12",
+      "vigente": true,
+      "historico": [],
+      "anotacoes": [
+        {
+          "idAto": 14331,
+          "texto": "[Revogado(a) pelo(a) Instrução Normativa SRF nº 79, de 1º de agosto de 2000]",
+          "dataInicioVigencia": null,
+          "ehAgendamento": false
+        }
+      ],
+      "indice_vigente": "0",
+      "resultado": "referencia_conferida",
+      "divergencia": null,
+      "revogador": {
+        "id": 14331,
+        "ato": "Instrução Normativa SRF nº 79, de 1º de agosto de 2000",
+        "publicacao": "2000-08-09",
+        "sha256": "19e4a2d472e57593a0fe8df096b0137203eb28a2e7442bc8cc7162477733d5ba",
+        "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/14331/visao/original",
+        "dispositivos": "Art. 1º, anexo e art. 2º",
+        "data_do_comando": "2000-08-09",
+        "ressalva": "Declaração de revogação. O ato menciona revogações implícitas anteriores. A data da declaração não define por si o fim dos efeitos históricos."
+      }
+    },
+    {
+      "id": 107144,
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/107144/visao/original",
+      "sha256": "4ecdcddcd27e4c4c48f186a2721a35a2e73ecbea8ebaac7ed1b4370d8a6bb153",
+      "ato": "Instrução Normativa SRF nº 126, de 16 de outubro de 1986",
+      "inicio": "1986-10-17",
+      "vigente": true,
+      "historico": [],
+      "anotacoes": [
+        {
+          "idAto": 14175,
+          "texto": "[Revogado(a) pelo(a) Instrução Normativa SRF nº 69, de 10 de dezembro de 1996]",
+          "dataInicioVigencia": null,
+          "ehAgendamento": false
+        }
+      ],
+      "indice_vigente": "0",
+      "resultado": "referencia_conferida",
+      "divergencia": null,
+      "revogador": {
+        "id": 14175,
+        "ato": "Instrução Normativa SRF nº 69, de 10 de dezembro de 1996",
+        "publicacao": "1996-12-11",
+        "sha256": "41b0f5c0ffcf4650f29969e7a428c53becc44d3b4cde1b57d81a573c7ea884b1",
+        "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/14175/visao/original",
+        "dispositivos": "Arts. 58 e 59",
+        "data_do_comando": "1997-01-01",
+        "ressalva": "Entrada na publicação, efeitos a partir de 01/01/1997."
+      }
+    },
+    {
+      "id": 107259,
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/107259/visao/original",
+      "sha256": "f4db512ed8637699702cfe127fd4844bf3edb843c510c157d0bc8887e7fc0aee",
+      "ato": "Instrução Normativa SRF nº 102, de 28 de julho de 1987",
+      "inicio": "1987-07-29",
+      "vigente": true,
+      "historico": [],
+      "anotacoes": [
+        {
+          "idAto": 15125,
+          "texto": "[Revogado(a) pelo(a) Instrução Normativa SRF nº 248, de 25 de novembro de 2002]",
+          "dataInicioVigencia": "23/12/2002",
+          "ehAgendamento": false
+        }
+      ],
+      "indice_vigente": "0",
+      "resultado": "referencia_conferida",
+      "divergencia": null,
+      "revogador": {
+        "id": 15125,
+        "ato": "Instrução Normativa SRF nº 248, de 25 de novembro de 2002",
+        "publicacao": "2002-11-27",
+        "sha256": "52ba0edf0e001de17f4651e45b3c11180db61918d4f0983039f20455dc102ba1",
+        "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/15125/visao/original",
+        "dispositivos": "Art. 86, I e art. 87",
+        "data_do_comando": "2002-12-09",
+        "ressalva": "Data específica do inciso I."
+      }
+    },
+    {
+      "id": 107277,
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/107277/visao/original",
+      "sha256": "24421230551e1d76d01fc9d1d1bdc52ba2b196dce859132511f9820450c232a6",
+      "ato": "Instrução Normativa SRF nº 172, de 22 de novembro de 1988",
+      "inicio": "1988-11-23",
+      "vigente": true,
+      "historico": [],
+      "anotacoes": [
+        {
+          "idAto": 15125,
+          "texto": "[Revogado(a) pelo(a) Instrução Normativa SRF nº 248, de 25 de novembro de 2002]",
+          "dataInicioVigencia": "23/12/2002",
+          "ehAgendamento": false
+        }
+      ],
+      "indice_vigente": "0",
+      "resultado": "referencia_conferida",
+      "divergencia": null,
+      "revogador": {
+        "id": 15125,
+        "ato": "Instrução Normativa SRF nº 248, de 25 de novembro de 2002",
+        "publicacao": "2002-11-27",
+        "sha256": "52ba0edf0e001de17f4651e45b3c11180db61918d4f0983039f20455dc102ba1",
+        "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/15125/visao/original",
+        "dispositivos": "Art. 86, I e art. 87",
+        "data_do_comando": "2002-12-09",
+        "ressalva": "Data específica do inciso I."
+      }
+    },
+    {
+      "id": 111588,
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/111588/visao/original",
+      "sha256": "02e217e89e454c31edbce8a515cb199776ce67543333a4f54ca7946781db619c",
+      "ato": "Instrução Normativa SRF nº 27, de 23 de fevereiro de 1989",
+      "inicio": "2020-08-07",
+      "vigente": true,
+      "historico": [],
+      "anotacoes": [
+        {
+          "idAto": 14331,
+          "texto": "[Revogado(a) pelo(a) Instrução Normativa SRF nº 79, de 1º de agosto de 2000]",
+          "dataInicioVigencia": null,
+          "ehAgendamento": false
+        }
+      ],
+      "indice_vigente": "0",
+      "resultado": "referencia_conferida",
+      "divergencia": null,
+      "revogador": {
+        "id": 14331,
+        "ato": "Instrução Normativa SRF nº 79, de 1º de agosto de 2000",
+        "publicacao": "2000-08-09",
+        "sha256": "19e4a2d472e57593a0fe8df096b0137203eb28a2e7442bc8cc7162477733d5ba",
+        "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/14331/visao/original",
+        "dispositivos": "Art. 1º, anexo e art. 2º",
+        "data_do_comando": "2000-08-09",
+        "ressalva": "Declaração de revogação. O ato menciona revogações implícitas anteriores. A data da declaração não define por si o fim dos efeitos históricos."
+      }
+    },
+    {
+      "id": 14104,
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/14104/visao/original",
+      "sha256": "f7d4724eb61a4e47cedf2fb526994cbf9f346f19d7a6c52d4d7f4b17c8cf5428",
+      "ato": "Instrução Normativa SRF nº 65, de 22 de agosto de 1994",
+      "inicio": "1994-08-23",
+      "vigente": true,
+      "historico": [],
+      "anotacoes": [
+        {
+          "idAto": 14341,
+          "texto": "[Revogado(a) pelo(a) Instrução Normativa SRF nº 80, de 23 de outubro de 1997]",
+          "dataInicioVigencia": null,
+          "ehAgendamento": false
+        }
+      ],
+      "indice_vigente": "0",
+      "resultado": "referencia_conferida",
+      "divergencia": null,
+      "revogador": {
+        "id": 14341,
+        "ato": "Instrução Normativa SRF nº 80, de 23 de outubro de 1997",
+        "publicacao": "1997-10-27",
+        "sha256": "04deed0d1b9fbb38e2050a1b8683060a0866d6f2b91040d4ba33a952a048255f",
+        "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/14341/visao/original",
+        "dispositivos": "Arts. 18 e 19",
+        "data_do_comando": "1997-12-01",
+        "ressalva": "Data explícita de revogação."
+      }
+    },
+    {
+      "id": 14106,
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/14106/visao/original",
+      "sha256": "f0c7619adf064d60215c163e097908d98191b454c5bf121b57992dad30938f6b",
+      "ato": "Instrução Normativa SRF nº 65, de 5 de dezembro de 1996",
+      "inicio": "1996-12-09",
+      "vigente": true,
+      "historico": [
+        {
+          "dataInicioVigencia": null,
+          "dataRepublicacao": null,
+          "ehAgendamento": false,
+          "exibirDataInicioVigencia": false,
+          "href": "14325",
+          "idAnotacao": 213972,
+          "idAto": 14325,
+          "idSegmento": 789109,
+          "permiteAgendamento": true,
+          "permiteAlterarData": true,
+          "permiteExcluir": false,
+          "texto": "[Alterado(a) pelo(a) Instrução Normativa SRF nº 79, de 27 de dezembro de 1996]",
+          "textoAgendamento": null
+        }
+      ],
+      "anotacoes": [
+        {
+          "idAto": 13148,
+          "texto": "[Revogado(a) pelo(a) Instrução Normativa SRF nº 15, de 6 de fevereiro de 2001]",
+          "dataInicioVigencia": null,
+          "ehAgendamento": false
+        }
+      ],
+      "indice_vigente": "0",
+      "resultado": "referencia_conferida",
+      "divergencia": null,
+      "revogador": {
+        "id": 13148,
+        "ato": "Instrução Normativa SRF nº 15, de 6 de fevereiro de 2001",
+        "publicacao": "2001-02-08",
+        "sha256": "ccbf69b918151a4e990223427caeb096070cd630b7b6f9de43c3a3aabddc8c90",
+        "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/13148/visao/original",
+        "dispositivos": "Arts. 61 e 62",
+        "data_do_comando": "2001-02-08",
+        "ressalva": "Revogação formal sem interrupção da força normativa."
+      }
+    },
+    {
+      "id": 14119,
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/14119/visao/original",
+      "sha256": "9197c29637944d04f9e8bd372ccdfe40fb14c5263e63f424907dd2323411eafb",
+      "ato": "Instrução Normativa SRF nº 66, de 5 de dezembro de 1996",
+      "inicio": "1996-12-09",
+      "vigente": true,
+      "historico": [],
+      "anotacoes": [
+        {
+          "idAto": 14331,
+          "texto": "[Revogado(a) pelo(a) Instrução Normativa SRF nº 79, de 1º de agosto de 2000]",
+          "dataInicioVigencia": null,
+          "ehAgendamento": false
+        }
+      ],
+      "indice_vigente": "0",
+      "resultado": "referencia_conferida",
+      "divergencia": null,
+      "revogador": {
+        "id": 14331,
+        "ato": "Instrução Normativa SRF nº 79, de 1º de agosto de 2000",
+        "publicacao": "2000-08-09",
+        "sha256": "19e4a2d472e57593a0fe8df096b0137203eb28a2e7442bc8cc7162477733d5ba",
+        "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/14331/visao/original",
+        "dispositivos": "Art. 1º, anexo e art. 2º",
+        "data_do_comando": "2000-08-09",
+        "ressalva": "Declaração de revogação. O ato menciona revogações implícitas anteriores. A data da declaração não define por si o fim dos efeitos históricos."
+      }
+    },
+    {
+      "id": 48126,
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/48126/visao/original",
+      "sha256": "38d1b52f3b2a703c5e9a10b55d0e536cf3eaffabe39620260e9740435f496af8",
+      "ato": "Instrução Normativa SRF nº 99, de 11 de agosto de 1998",
+      "inicio": "1998-08-20",
+      "vigente": true,
+      "historico": [],
+      "anotacoes": [
+        {
+          "idAto": 109134,
+          "texto": "[Revogado(a) pelo(a) Instrução Normativa RFB nº 1946, de 6 de maio de 2020]",
+          "dataInicioVigencia": null,
+          "ehAgendamento": false
+        }
+      ],
+      "indice_vigente": "0",
+      "resultado": "referencia_conferida",
+      "divergencia": null,
+      "revogador": {
+        "id": 109134,
+        "ato": "Instrução Normativa RFB nº 1946, de 6 de maio de 2020",
+        "publicacao": "2020-05-07",
+        "sha256": "57033f027a514c7b9d7a86d223e6d52bc3bf1ca4a2c6487e72e35d6778f1bc3c",
+        "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/109134/visao/original",
+        "dispositivos": "Art. 2º, LV e art. 3º",
+        "data_do_comando": "2020-05-07",
+        "ressalva": "Na publicação."
+      }
+    },
+    {
+      "id": 15408,
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/15408/visao/original",
+      "sha256": "7bf988814acede4fd872908c0f10648357305318d78bc88d6a473006cb36d9df",
+      "ato": "Instrução Normativa SRF nº 495, de 18 de janeiro de 2005",
+      "inicio": "2005-02-02",
+      "vigente": true,
+      "historico": [],
+      "anotacoes": [
+        {
+          "idAto": 15553,
+          "texto": "[Revogado(a) pelo(a) Instrução Normativa SRF nº 617, de 31 de janeiro de 2006]",
+          "dataInicioVigencia": "06/02/2006",
+          "ehAgendamento": false
+        }
+      ],
+      "indice_vigente": "0",
+      "resultado": "referencia_conferida",
+      "divergencia": null,
+      "revogador": {
+        "id": 15553,
+        "ato": "Instrução Normativa SRF nº 617, de 31 de janeiro de 2006",
+        "publicacao": "2006-02-06",
+        "sha256": "565927c767772396f79320ae6b8e3e417c754a01f21f2364b4905a599cdd46c3",
+        "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/15553/visao/original",
+        "dispositivos": "Arts. 3º e 4º",
+        "data_do_comando": "2006-02-06",
+        "ressalva": "Revogação formal sem interrupção da força normativa."
+      }
+    },
+    {
+      "id": 32830,
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/32830/visao/original",
+      "sha256": "440c440fcb6f25ed7efb6cc94c1454b4743476606a921a7d6e6f52d0f47ca919",
+      "ato": "Resolução CGSN nº 56, de 23 de março de 2009",
+      "inicio": "2009-03-24",
+      "vigente": true,
+      "historico": [
+        {
+          "dataInicioVigencia": null,
+          "dataRepublicacao": null,
+          "ehAgendamento": false,
+          "exibirDataInicioVigencia": false,
+          "href": "32831",
+          "idAnotacao": 193381,
+          "idAto": 32831,
+          "idSegmento": 286644,
+          "permiteAgendamento": false,
+          "permiteAlterarData": true,
+          "permiteExcluir": false,
+          "texto": "[Retificado(a) em 30 de abril de 2009]",
+          "textoAgendamento": null
+        }
+      ],
+      "anotacoes": [
+        {
+          "idAto": 112848,
+          "texto": "[Revogado(a) pelo(a) Resolução CGSN nº 156, de 29 de setembro de 2020]",
+          "dataInicioVigencia": null,
+          "ehAgendamento": false
+        }
+      ],
+      "indice_vigente": "0",
+      "resultado": "referencia_conferida",
+      "divergencia": null,
+      "revogador": {
+        "id": 112848,
+        "ato": "Resolução CGSN nº 156, de 29 de setembro de 2020",
+        "publicacao": "2020-10-05",
+        "sha256": "a06cbd06ebf0f394562b05577459961f63e3d7a7814f70be0e71800dbce4d54d",
+        "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/112848/visao/original",
+        "dispositivos": "Art. 4º, XXXVII e art. 5º",
+        "data_do_comando": "2020-10-05",
+        "ressalva": "Revogação formal sem alteração do alcance nem interrupção da força normativa."
+      }
+    },
+    {
+      "id": 54515,
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/54515/visao/original",
+      "sha256": "9853cd523e8fa7800eb827767855e8714c8bdb3dce93b4cf7597ee34c92a71a4",
+      "ato": "Ato Declaratório Executivo Cofis nº 50, de 28 de julho de 2014",
+      "inicio": "2014-07-29",
+      "vigente": true,
+      "historico": [],
+      "anotacoes": [
+        {
+          "idAto": 142776,
+          "texto": "[Revogado(a) pelo(a) Instrução Normativa RFB nº 2251, de 13 de fevereiro de 2025]",
+          "dataInicioVigencia": null,
+          "ehAgendamento": false
+        }
+      ],
+      "indice_vigente": "0",
+      "resultado": "referencia_conferida",
+      "divergencia": null,
+      "revogador": {
+        "id": 142776,
+        "ato": "Instrução Normativa RFB nº 2251, de 13 de fevereiro de 2025",
+        "publicacao": "2025-02-14",
+        "sha256": "13b4ad57d42bc0ec5ce3593cc6b0f6d153c80c6abf6b88111f6c58c51b1f916c",
+        "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/142776/visao/original",
+        "dispositivos": "Arts. 2º e 4º e anexo único, item 185",
+        "data_do_comando": "2025-02-14",
+        "ressalva": "Na publicação."
+      }
+    },
+    {
+      "id": 73513,
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/73513/visao/original",
+      "sha256": "b19168455940a825a31ab06af4ab96b7f72661d820057fd2b2dcabfc4d3a202d",
+      "ato": "Portaria MF nº 158, de 5 de maio de 2016",
+      "inicio": "2016-05-06",
+      "vigente": true,
+      "historico": [],
+      "anotacoes": [
+        {
+          "idAto": 87025,
+          "texto": "[Revogado(a) pelo(a) Portaria MF nº 430, de 9 de outubro de 2017]",
+          "dataInicioVigencia": null,
+          "ehAgendamento": false
+        }
+      ],
+      "indice_vigente": "0",
+      "resultado": "referencia_conferida",
+      "divergencia": null,
+      "revogador": {
+        "id": 87025,
+        "ato": "Portaria MF nº 430, de 9 de outubro de 2017",
+        "publicacao": "2017-10-11",
+        "sha256": "8672dd29b630f4a1a72a9ee00c1628c6502191f4925af69493618d61786fd92a",
+        "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/87025/visao/original",
+        "dispositivos": "Art. 6º, III",
+        "data_do_comando": "2018-01-01",
+        "ressalva": "Data específica do art. 6º."
+      }
+    },
+    {
+      "id": 98547,
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/98547/visao/original",
+      "sha256": "0c28db04fdb8a5bf154a9a669262c8ff951c150416758ec3d830c097b47d2e94",
+      "ato": "Portaria ME nº 3, de 4 de janeiro de 2019",
+      "inicio": "2019-01-09",
+      "vigente": true,
+      "historico": [
+        {
+          "dataInicioVigencia": null,
+          "dataRepublicacao": null,
+          "ehAgendamento": false,
+          "exibirDataInicioVigencia": false,
+          "href": "98548",
+          "idAnotacao": 242027,
+          "idAto": 98548,
+          "idSegmento": 1963050,
+          "permiteAgendamento": false,
+          "permiteAlterarData": true,
+          "permiteExcluir": false,
+          "texto": "[Retificado(a) em 10 de janeiro de 2019]",
+          "textoAgendamento": null
+        },
+        {
+          "dataInicioVigencia": null,
+          "dataRepublicacao": null,
+          "ehAgendamento": false,
+          "exibirDataInicioVigencia": false,
+          "href": "98549",
+          "idAnotacao": 242029,
+          "idAto": 98549,
+          "idSegmento": 1963052,
+          "permiteAgendamento": false,
+          "permiteAlterarData": true,
+          "permiteExcluir": false,
+          "texto": "[Retificado(a) em 11 de janeiro de 2019]",
+          "textoAgendamento": null
+        }
+      ],
+      "anotacoes": [
+        {
+          "idAto": 98550,
+          "texto": "[Revogado(a) pelo(a) Portaria ME nº 10, de 17 de janeiro de 2019]",
+          "dataInicioVigencia": null,
+          "ehAgendamento": false
+        }
+      ],
+      "indice_vigente": "0",
+      "resultado": "referencia_conferida",
+      "divergencia": null,
+      "revogador": {
+        "id": 98550,
+        "ato": "Portaria ME nº 10, de 17 de janeiro de 2019",
+        "publicacao": "2019-01-18",
+        "sha256": "cbef60fb169c98ea238eebfbdd1f9ca56a8d54af5dfbd8ea20df3062966cb6d3",
+        "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/98550/visao/original",
+        "dispositivos": "Art. 25, IX e art. 26, I, b",
+        "data_do_comando": "2019-01-30",
+        "ressalva": "Data específica do inciso IX."
+      }
+    },
+    {
+      "id": 108522,
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/108522/visao/original",
+      "sha256": "2427b96261103c7676e032b5bdcddfaea28767de6ad876b617c01c016b0e0b37",
+      "ato": "Portaria SRRF04 nº 232, de 8 de abril de 2020",
+      "inicio": "2020-04-13",
+      "vigente": true,
+      "historico": [
+        {
+          "dataInicioVigencia": null,
+          "dataRepublicacao": null,
+          "ehAgendamento": false,
+          "exibirDataInicioVigencia": false,
+          "href": "109055",
+          "idAnotacao": 251199,
+          "idAto": 109055,
+          "idSegmento": 2127124,
+          "permiteAgendamento": true,
+          "permiteAlterarData": true,
+          "permiteExcluir": false,
+          "texto": "[Alterado(a) pelo(a) Portaria SRRF04 nº 248, de 4 de maio de 2020]",
+          "textoAgendamento": null
+        },
+        {
+          "dataInicioVigencia": null,
+          "dataRepublicacao": null,
+          "ehAgendamento": false,
+          "exibirDataInicioVigencia": false,
+          "href": "109665",
+          "idAnotacao": 252762,
+          "idAto": 109665,
+          "idSegmento": 2137917,
+          "permiteAgendamento": true,
+          "permiteAlterarData": true,
+          "permiteExcluir": false,
+          "texto": "[Alterado(a) pelo(a) Portaria SRRF04 nº 257, de 20 de maio de 2020]",
+          "textoAgendamento": null
+        },
+        {
+          "dataInicioVigencia": null,
+          "dataRepublicacao": null,
+          "ehAgendamento": false,
+          "exibirDataInicioVigencia": false,
+          "href": "114309",
+          "idAnotacao": 261063,
+          "idAto": 114309,
+          "idSegmento": 2214344,
+          "permiteAgendamento": true,
+          "permiteAlterarData": true,
+          "permiteExcluir": false,
+          "texto": "[Alterado(a) pelo(a) Portaria SRRF04 nº 604, de 11 de dezembro de 2020]",
+          "textoAgendamento": null
+        },
+        {
+          "dataInicioVigencia": null,
+          "dataRepublicacao": null,
+          "ehAgendamento": false,
+          "exibirDataInicioVigencia": false,
+          "href": "124411",
+          "idAnotacao": 271833,
+          "idAto": 124411,
+          "idSegmento": 2345049,
+          "permiteAgendamento": true,
+          "permiteAlterarData": true,
+          "permiteExcluir": false,
+          "texto": "[Alterado(a) pelo(a) Portaria SRRF04 nº 190, de 7 de junho de 2022]",
+          "textoAgendamento": null
+        }
+      ],
+      "anotacoes": [
+        {
+          "idAto": 137751,
+          "texto": "[Revogado(a) pelo(a) Portaria SRRF04 nº 644, de 28 de março de 2024, republicado(a) em 02/05/2024]",
+          "dataInicioVigencia": null,
+          "ehAgendamento": false
+        }
+      ],
+      "indice_vigente": "0",
+      "resultado": "referencia_conferida",
+      "divergencia": null,
+      "revogador": {
+        "id": 137751,
+        "ato": "Portaria SRRF04 nº 644, de 28 de março de 2024",
+        "publicacao": "2024-05-02",
+        "sha256": "1e859967e7ca2947b8bf9dbba30f6dcc91f3712679366059e8062e81a3e0ac6f",
+        "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/137751/visao/original",
+        "dispositivos": "Arts. 6º e 7º",
+        "data_do_comando": "2024-05-02",
+        "ressalva": "Na publicação."
+      }
+    }
+  ]
+}
