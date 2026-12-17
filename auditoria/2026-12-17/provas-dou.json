@@ -372,7 +372,10 @@
       111370,
       111376,
       109471,
-      108811
+      108811,
+      109221,
+      111365,
+      112046
     ],
     "confronto": "Anexo, p. 6. Oito correspondências e duas ressalvas conforme confronto-historico.json."
   },
@@ -392,7 +395,10 @@
       111370,
       111376,
       109471,
-      108811
+      108811,
+      109221,
+      111365,
+      112046
     ],
     "confronto": "Arts. 1º e 2º. Declaração de revogação com entrada em vigor em 09/08/2000."
   },
@@ -432,7 +438,8 @@
     "sha256": "39c4f378080538e954547470525aff7cd4970aec1f81cf529e0df65fa1070539",
     "tipo": "publicacao_original",
     "ids_sijut": [
-      14175
+      14175,
+      107144
     ],
     "confronto": "IN SRF 69/1996. Numeração impressa 26724. Artigos 58 e 59 na p. 26727."
   },
@@ -442,7 +449,8 @@
     "sha256": "07ca47b7b7c0764afe14b097d1006911b5ff705939261e05d071fa74c38f0fe8",
     "tipo": "publicacao_original",
     "ids_sijut": [
-      14175
+      14175,
+      107144
     ],
     "confronto": "IN SRF 69/1996. Numeração impressa 26725. Artigos 58 e 59 na p. 26727."
   },
@@ -452,7 +460,8 @@
     "sha256": "d5c606919c2c66a924a58c54b365a26cf43d962f68dda9162c935835c60f3bc9",
     "tipo": "publicacao_original",
     "ids_sijut": [
-      14175
+      14175,
+      107144
     ],
     "confronto": "IN SRF 69/1996. Numeração impressa 26726. Artigos 58 e 59 na p. 26727."
   },
@@ -462,7 +471,8 @@
     "sha256": "4556eba3c9e3a26497a3b8ea0baa4fc1cd4e08fb1424d61b8942f98a0988c536",
     "tipo": "publicacao_original",
     "ids_sijut": [
-      14175
+      14175,
+      107144
     ],
     "confronto": "IN SRF 69/1996. Numeração impressa 26727. Artigos 58 e 59 na p. 26727."
   },
@@ -586,5 +596,167 @@
       108522
     ],
     "confronto": "Portaria SRRF04 nº 644, de 28 de março de 2024. Arts. 6º e 7º. Conferir em conjunto as páginas indicadas em revogacoes-dou.json."
+  },
+  {
+    "fonte": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=1&pagina=21&data=08/02/2001&captchafield=firstAccess",
+    "bytes": 289388,
+    "sha256": "cfa880a7f7cf1d7bdd7ab9fb4a4208242b203b7c970ece337aad85d68f212135",
+    "tipo": "revogacao",
+    "ids_sijut": [
+      13148,
+      14106
+    ],
+    "confronto": "Instrução Normativa SRF nº 15, de 6 de fevereiro de 2001. Arts. 61 e 62. Texto em sequência, comando na última página do conjunto indicado em revogacoes-dou.json."
+  },
+  {
+    "fonte": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=1&pagina=22&data=08/02/2001&captchafield=firstAccess",
+    "bytes": 315967,
+    "sha256": "5ca80bb698d07b148131a7327b0b077183a4512a71c51798845bf7d0d6fdcdd4",
+    "tipo": "revogacao",
+    "ids_sijut": [
+      13148,
+      14106
+    ],
+    "confronto": "Instrução Normativa SRF nº 15, de 6 de fevereiro de 2001. Arts. 61 e 62. Texto em sequência, comando na última página do conjunto indicado em revogacoes-dou.json."
+  },
+  {
+    "fonte": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=1&pagina=23&data=08/02/2001&captchafield=firstAccess",
+    "bytes": 299960,
+    "sha256": "fdae0a58754b4ea6bdf50c5302ebecfd15ac3f0755f75ac42d9c26fa19b04335",
+    "tipo": "revogacao",
+    "ids_sijut": [
+      13148,
+      14106
+    ],
+    "confronto": "Instrução Normativa SRF nº 15, de 6 de fevereiro de 2001. Arts. 61 e 62. Texto em sequência, comando na última página do conjunto indicado em revogacoes-dou.json."
+  },
+  {
+    "fonte": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=1&pagina=24&data=08/02/2001&captchafield=firstAccess",
+    "bytes": 291030,
+    "sha256": "5afe7f57d160e74fce09b7c0e30922051adc51a8da82205c1e8d7e06ec6e634c",
+    "tipo": "revogacao",
+    "ids_sijut": [
+      13148,
+      14106
+    ],
+    "confronto": "Instrução Normativa SRF nº 15, de 6 de fevereiro de 2001. Arts. 61 e 62. Texto em sequência, comando na última página do conjunto indicado em revogacoes-dou.json."
+  },
+  {
+    "fonte": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=1&pagina=25&data=08/02/2001&captchafield=firstAccess",
+    "bytes": 290576,
+    "sha256": "2c15936a5ae7c60030951d98751994d7fe70a51f97f2ee20ca020a0ce0b8802d",
+    "tipo": "revogacao",
+    "ids_sijut": [
+      13148,
+      14106
+    ],
+    "confronto": "Instrução Normativa SRF nº 15, de 6 de fevereiro de 2001. Arts. 61 e 62. Texto em sequência, comando na última página do conjunto indicado em revogacoes-dou.json."
+  },
+  {
+    "fonte": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=1&pagina=26&data=08/02/2001&captchafield=firstAccess",
+    "bytes": 259318,
+    "sha256": "e1ca9517e7f73a7741879eb7f8f43b6332729a18d68ceb4044a5eded358d246e",
+    "tipo": "revogacao",
+    "ids_sijut": [
+      13148,
+      14106
+    ],
+    "confronto": "Instrução Normativa SRF nº 15, de 6 de fevereiro de 2001. Arts. 61 e 62. Texto em sequência, comando na última página do conjunto indicado em revogacoes-dou.json."
+  },
+  {
+    "fonte": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=1&pagina=14&data=27/11/2002&captchafield=firstAccess",
+    "bytes": 55742,
+    "sha256": "b477c97839b524f5e0a11e25f856f9030c111478eb71c09f05a7627e28cbf0cc",
+    "tipo": "revogacao",
+    "ids_sijut": [
+      15125,
+      107259,
+      107277
+    ],
+    "confronto": "Instrução Normativa SRF nº 248, de 25 de novembro de 2002. Art. 86, I e art. 87. Texto em sequência, comando na última página do conjunto indicado em revogacoes-dou.json."
+  },
+  {
+    "fonte": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=1&pagina=15&data=27/11/2002&captchafield=firstAccess",
+    "bytes": 45625,
+    "sha256": "f0d8bd567fe49b62bcc0b0ed18d3eba8d0470bff6881a3c517c68ba78f8a611e",
+    "tipo": "revogacao",
+    "ids_sijut": [
+      15125,
+      107259,
+      107277
+    ],
+    "confronto": "Instrução Normativa SRF nº 248, de 25 de novembro de 2002. Art. 86, I e art. 87. Texto em sequência, comando na última página do conjunto indicado em revogacoes-dou.json."
+  },
+  {
+    "fonte": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=1&pagina=16&data=27/11/2002&captchafield=firstAccess",
+    "bytes": 46078,
+    "sha256": "593ef1a3dba6daa18f92ecbf3c4b413261c2424a75757bcf3b7f0c36addc1fd9",
+    "tipo": "revogacao",
+    "ids_sijut": [
+      15125,
+      107259,
+      107277
+    ],
+    "confronto": "Instrução Normativa SRF nº 248, de 25 de novembro de 2002. Art. 86, I e art. 87. Texto em sequência, comando na última página do conjunto indicado em revogacoes-dou.json."
+  },
+  {
+    "fonte": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=1&pagina=17&data=27/11/2002&captchafield=firstAccess",
+    "bytes": 68374,
+    "sha256": "ed8eca36682669f2edbac528d60dbb9f4d6a3fb3f2296a2a46cfb738d422f788",
+    "tipo": "revogacao",
+    "ids_sijut": [
+      15125,
+      107259,
+      107277
+    ],
+    "confronto": "Instrução Normativa SRF nº 248, de 25 de novembro de 2002. Art. 86, I e art. 87. Texto em sequência, comando na última página do conjunto indicado em revogacoes-dou.json."
+  },
+  {
+    "fonte": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=1&pagina=28&data=03/08/2010&captchafield=firstAccess",
+    "bytes": 51139,
+    "sha256": "e6b995573bd28f9447bca38528e3d6587dd65af57be262a023c127b6cd2daf23",
+    "tipo": "revogacao",
+    "ids_sijut": [
+      16026,
+      109529,
+      109770
+    ],
+    "confronto": "Instrução Normativa RFB nº 1059, de 2 de agosto de 2010. Arts. 52 e 53. Texto em sequência, comando na última página do conjunto indicado em revogacoes-dou.json."
+  },
+  {
+    "fonte": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=1&pagina=29&data=03/08/2010&captchafield=firstAccess",
+    "bytes": 50033,
+    "sha256": "86e3fd079238d0c8743104fbede420c8b958df64da499ba74db3873772b54040",
+    "tipo": "revogacao",
+    "ids_sijut": [
+      16026,
+      109529,
+      109770
+    ],
+    "confronto": "Instrução Normativa RFB nº 1059, de 2 de agosto de 2010. Arts. 52 e 53. Texto em sequência, comando na última página do conjunto indicado em revogacoes-dou.json."
+  },
+  {
+    "fonte": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=1&pagina=30&data=03/08/2010&captchafield=firstAccess",
+    "bytes": 50509,
+    "sha256": "807ec6c42813664e294ec8bed1e652c8d01a10e952a3926832bd9732f1500a19",
+    "tipo": "revogacao",
+    "ids_sijut": [
+      16026,
+      109529,
+      109770
+    ],
+    "confronto": "Instrução Normativa RFB nº 1059, de 2 de agosto de 2010. Arts. 52 e 53. Texto em sequência, comando na última página do conjunto indicado em revogacoes-dou.json."
+  },
+  {
+    "fonte": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=1&pagina=31&data=03/08/2010&captchafield=firstAccess",
+    "bytes": 478972,
+    "sha256": "290f372e5aa6650b849dd3578ac0ed179b741cda4b8b15427e01c193abab0c4c",
+    "tipo": "revogacao",
+    "ids_sijut": [
+      16026,
+      109529,
+      109770
+    ],
+    "confronto": "Instrução Normativa RFB nº 1059, de 2 de agosto de 2010. Arts. 52 e 53. Texto em sequência, comando na última página do conjunto indicado em revogacoes-dou.json."
   }
 ]
