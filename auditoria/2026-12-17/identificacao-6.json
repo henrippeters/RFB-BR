@@ -1,0 +1,132 @@
+{
+  "consulta": "2026-12-17",
+  "resultado": "Vínculo cadastral confirmado nos dois sentidos por ID do ato, segmento e anotação. A remissão editorial do SIJUT não resolve a divergência do texto publicado. Manter em revisão antes de fixar o termo final dos efeitos.",
+  "fichas": [
+    {
+      "id": 109471,
+      "ato": "Instrução Normativa SRF nº 58, de 28 de setembro de 1979",
+      "sha256": "4aad1a4b9ca131cbbf1b2ca6a47b4ab908458cfb70402131837a853b792b65bf",
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/109471/visao/original",
+      "revogador": {
+        "id": 14331,
+        "ato": "Instrução Normativa SRF nº 79, de 1º de agosto de 2000",
+        "publicacao": "2000-08-09",
+        "sha256": "19e4a2d472e57593a0fe8df096b0137203eb28a2e7442bc8cc7162477733d5ba",
+        "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/14331/visao/original",
+        "dispositivos": "Art. 1º, anexo e art. 2º",
+        "data_do_comando": "2000-08-09",
+        "ressalva": "Declaração de revogação. O ato menciona revogações implícitas anteriores. A data da declaração não define por si o fim dos efeitos históricos."
+      },
+      "id_segmento_revogador": 105185,
+      "id_anotacao_bidirecional": 252369,
+      "id_anotacao_revogacao": 252371,
+      "conflito_textual": "A sequência consultada no anexo passa de 057 para 059. A ficha indica 058.",
+      "publicacao": "Publicado(a) no DOU de 02/10/1979, seção 1, página 0"
+    },
+    {
+      "id": 110490,
+      "ato": "Instrução Normativa SRF nº 4, de 12 de setembro de 1969",
+      "sha256": "c5c36b7b4e6c7ec8d8f9bfe5fc99a2518c8061870c87e7c17d834b2086e75a34",
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/110490/visao/original",
+      "revogador": {
+        "id": 14175,
+        "ato": "Instrução Normativa SRF nº 69, de 10 de dezembro de 1996",
+        "publicacao": "1996-12-11",
+        "sha256": "41b0f5c0ffcf4650f29969e7a428c53becc44d3b4cde1b57d81a573c7ea884b1",
+        "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/14175/visao/original",
+        "dispositivos": "Arts. 58 e 59",
+        "data_do_comando": "1997-01-01",
+        "ressalva": "Entrada na publicação, efeitos a partir de 01/01/1997."
+      },
+      "id_segmento_revogador": 102856,
+      "id_anotacao_bidirecional": 256116,
+      "id_anotacao_revogacao": 256117,
+      "conflito_textual": "Art. 58 cita 07/10/1969. A ficha aponta 12/09/1969.",
+      "publicacao": "Publicado(a) no DOU de 08/10/1969, seção 1, página 0"
+    },
+    {
+      "id": 110672,
+      "ato": "Instrução Normativa SRF nº 33, de 17 de setembro de 1974",
+      "sha256": "0e848b7408b2f0c0fbd27d011f9b045315ff85b171fa23154d7692c39c7b682f",
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/110672/visao/original",
+      "revogador": {
+        "id": 14175,
+        "ato": "Instrução Normativa SRF nº 69, de 10 de dezembro de 1996",
+        "publicacao": "1996-12-11",
+        "sha256": "41b0f5c0ffcf4650f29969e7a428c53becc44d3b4cde1b57d81a573c7ea884b1",
+        "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/14175/visao/original",
+        "dispositivos": "Arts. 58 e 59",
+        "data_do_comando": "1997-01-01",
+        "ressalva": "Entrada na publicação, efeitos a partir de 01/01/1997."
+      },
+      "id_segmento_revogador": 102856,
+      "id_anotacao_bidirecional": 256112,
+      "id_anotacao_revogacao": 256113,
+      "conflito_textual": "Art. 58 cita 29/10/1974. A ficha aponta 17/09/1974.",
+      "publicacao": "Publicado(a) no DOU de 30/10/1974, página 0"
+    },
+    {
+      "id": 110674,
+      "ato": "Instrução Normativa SRF nº 40, de 19 de novembro de 1974",
+      "sha256": "10f20dc07772bad28d5758b823257d862360978af94d6fc5286684d62958150d",
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/110674/visao/original",
+      "revogador": {
+        "id": 14175,
+        "ato": "Instrução Normativa SRF nº 69, de 10 de dezembro de 1996",
+        "publicacao": "1996-12-11",
+        "sha256": "41b0f5c0ffcf4650f29969e7a428c53becc44d3b4cde1b57d81a573c7ea884b1",
+        "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/14175/visao/original",
+        "dispositivos": "Arts. 58 e 59",
+        "data_do_comando": "1997-01-01",
+        "ressalva": "Entrada na publicação, efeitos a partir de 01/01/1997."
+      },
+      "id_segmento_revogador": 102856,
+      "id_anotacao_bidirecional": 256114,
+      "id_anotacao_revogacao": 256115,
+      "conflito_textual": "Art. 58 cita 18/11/1974. A ficha aponta 19/11/1974.",
+      "publicacao": "Publicado(a) no DOU de 16/12/1974, seção 1, página 0"
+    },
+    {
+      "id": 108811,
+      "ato": "Instrução Normativa SRF nº 30, de 24 de abril de 1981",
+      "sha256": "794ad158db6ac9c9bd92381fd836a886afe1a52ec16a381721767e8129129fab",
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/108811/visao/original",
+      "revogador": {
+        "id": 14331,
+        "ato": "Instrução Normativa SRF nº 79, de 1º de agosto de 2000",
+        "publicacao": "2000-08-09",
+        "sha256": "19e4a2d472e57593a0fe8df096b0137203eb28a2e7442bc8cc7162477733d5ba",
+        "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/14331/visao/original",
+        "dispositivos": "Art. 1º, anexo e art. 2º",
+        "data_do_comando": "2000-08-09",
+        "ressalva": "Declaração de revogação. O ato menciona revogações implícitas anteriores. A data da declaração não define por si o fim dos efeitos históricos."
+      },
+      "id_segmento_revogador": 105185,
+      "id_anotacao_bidirecional": 250791,
+      "id_anotacao_revogacao": 250793,
+      "conflito_textual": "O anexo registra 030 de 24/07/1981. A ficha aponta 24/04/1981.",
+      "publicacao": "Publicado(a) no DOU de 27/04/1981, seção 1, página 0"
+    },
+    {
+      "id": 107665,
+      "ato": "Instrução Normativa SRF nº 26, de 5 de abril de 1983",
+      "sha256": "1b4ea5ce41c36abc28e6c3220e3e7ff92ee2cbc47fbb2678ae2e4cfe61a78ff2",
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/107665/visao/original",
+      "revogador": {
+        "id": 14175,
+        "ato": "Instrução Normativa SRF nº 69, de 10 de dezembro de 1996",
+        "publicacao": "1996-12-11",
+        "sha256": "41b0f5c0ffcf4650f29969e7a428c53becc44d3b4cde1b57d81a573c7ea884b1",
+        "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/14175/visao/original",
+        "dispositivos": "Arts. 58 e 59",
+        "data_do_comando": "1997-01-01",
+        "ressalva": "Entrada na publicação, efeitos a partir de 01/01/1997."
+      },
+      "id_segmento_revogador": 102856,
+      "id_anotacao_bidirecional": 256118,
+      "id_anotacao_revogacao": 256119,
+      "conflito_textual": "Art. 58 cita 07/04/1983. A ficha aponta 05/04/1983.",
+      "publicacao": "Publicado(a) no DOU de 07/04/1983, seção 1, página 0"
+    }
+  ]
+}
