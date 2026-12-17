@@ -1,0 +1,63 @@
+name: Conferir páginas do DOU da Receita
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - .github/workflows/provas-dou.yml
+      - auditoria/2026-12-17/provas-dou.json
+permissions:
+  contents: write
+concurrency:
+  group: provas-dou-rfb
+  cancel-in-progress: false
+jobs:
+  paginas:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Abrir o manifesto e as páginas
+        run: |
+          gh auth setup-git
+          git clone --filter=blob:none --sparse --depth 1 --branch main "https://github.com/$GITHUB_REPOSITORY.git" .
+          git sparse-checkout set auditoria/2026-12-17 auditoria/provas-dou
+      - name: Comparar arquivos com o manifesto SHA-256
+        run: |
+          python3 - <<'PY'
+          import hashlib
+          import json
+          import urllib.request
+          from pathlib import Path
+
+          manifest = json.loads(Path("auditoria/2026-12-17/provas-dou.json").read_bytes())
+          for item in manifest:
+              import re
+              url = item["fonte"]
+              if not re.fullmatch(r"https://pesquisa\.in\.gov\.br/imprensa/servlet/INPDFViewer\?jornal=\d+&pagina=\d+&data=\d{2}/\d{2}/\d{4}&captchafield=firstAccess",url):
+                  raise ValueError(url)
+              digest = item["sha256"]
+              if not re.fullmatch("[0-9a-f]{64}",digest):
+                  raise ValueError(url)
+              path = Path("auditoria/provas-dou") / (digest + ".pdf")
+              if path.exists():
+                  data = path.read_bytes()
+              else:
+                  with urllib.request.urlopen(url, timeout=45) as response:
+                      data = response.read()
+              if not data.startswith(b"%PDF-") or len(data) != item["bytes"] or hashlib.sha256(data).hexdigest() != item["sha256"]:
+                  raise ValueError(f"Página divergente para {url}")
+              path.parent.mkdir(parents=True, exist_ok=True)
+              path.write_bytes(data)
+              print(url, item["sha256"])
+          PY
+      - name: Publicar lote conferido
+        run: |
+          git config user.name github-actions[bot]
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add auditoria/provas-dou
+          if ! git diff --cached --quiet; then
+            git commit -m "Arquivar fac-símiles do DOU conferidos por SHA-256"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
