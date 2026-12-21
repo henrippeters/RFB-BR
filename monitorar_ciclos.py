@@ -21,6 +21,27 @@ def check(runs, today):
         reports.append((day, states, all(v and set(v)=={'success'} for v in states.values())))
     return reports
 
+def alertas(reports, today, index, coverage, integrity, refs):
+    avisos = []
+    # Apenas dias encerrados contam para estabilidade. Falhas atuais são imediatas.
+    if not all(ok for _, _, ok in reports[1:]):
+        avisos.append('Ainda não há três dias completos de execuções agendadas sem falhas.')
+    for job, estados in reports[0][1].items():
+        if any(x in ('failure','cancelled','timed_out','action_required') for x in estados):
+            avisos.append('Execução agendada interrompida hoje: '+job)
+    for label, value in [('índice',index['consulta']),('temporal',coverage['data_corte'])]:
+        if (today-dt.date.fromisoformat(value)).days not in (0,1):
+            avisos.append('Corte fora da janela de hoje ou ontem: '+label)
+    if index['consulta'] != coverage['data_corte']:
+        avisos.append('Cortes diferentes. Reconciliar antes de comparar as contagens.')
+    if len({index['registros_unicos'], index['total_consulta'], coverage['total'],integrity['atos_indexados']}) != 1:
+        avisos.append('Totais divergentes entre índice, integridade e cobertura temporal.')
+    if coverage['resultados_reconsulta'].get('original_exclusivo_confirmado',0) != coverage['excecoes']:
+        avisos.append('Exceções de versão exigem verificação.')
+    if len({x['id'] for x in refs['fichas']}) != integrity['fichas_remissivas_no_lote_202']:
+        avisos.append('Cobertura de remissões incompleta.')
+    return avisos
+
 def main():
     def read(path):
         return json.loads(Path(path).read_bytes())
@@ -46,6 +67,10 @@ def main():
     lines = ['## RFB-BR · ciclos por data de início em Brasília', 'Apenas agendamentos. Hoje é parcial.','']
     for day, states, ok in reports:
         lines.append(f"- {day} · "+' / '.join(job+' '+(', '.join(v) or 'sem execução') for job,v in states.items()))
+    avisos = alertas(reports, today, index, coverage, integrity, refs)
+    for aviso in avisos:
+        print('::warning::'+aviso)
+        lines.append('- '+aviso)
     lines += ['',f"Três dias anteriores completos e sem falhas: {all(r[2] for r in reports[1:])}",
               f"Índice {index['consulta']} · corte temporal {coverage['data_corte']} · diferença {index['diferenca']}",
               f"Exceções de versão: {coverage['resultados_reconsulta']}",

@@ -434,10 +434,31 @@
       "clausulas": [
         "Art. 4º Este Ato Conjunto entra em vigor na data de sua publicação no Diário Oficial da União e no sítio eletrônico do Comitê Gestor do Imposto sobre Bens e Serviços."
       ],
-      "condicao": "DOU e portal CGIBS. Confirmar ambas as publicações antes de aplicar.",
+      "condicao": "Publicação no DOU e no portal do CGIBS. Datas documentadas separadamente. Não presumir retroatividade.",
       "efeitos_expressos": null,
       "alcance": "Arts. 2º e 3º. Dispensa até 30/06/2027, observadas as condições do ato concessório.",
-      "confronto": "pendente de confronto externo"
+      "confronto": {
+        "portal": "https://www.cgibs.gov.br/atos-conjuntos",
+        "consulta": "2026-12-21",
+        "fonte": "https://www.cgibs.gov.br/upload/arquivos/202612/17142122-ato-conjunto-rfb-cgibs-17-15-12-dou.pdf",
+        "sha256": "441f2d83765e8ecd401989935eecf2169605c2d768ff8b1ddc6b86942b9a53c9",
+        "bytes": 646223,
+        "publicacao_cgibs": "2026-12-17",
+        "publicacao_dou_conforme_sijut": "2026-12-17",
+        "metodo": "Segmentos visíveis do SIJUT localizados no PDF do CGIBS após remover HTML e números isolados de página no formato N de M e normalizar para letras e dígitos minúsculos. Sem inferir identidade binária ou validar assinaturas.",
+        "segmentos_coincidentes": 8,
+        "sha256_normalizado_por_segmento": {
+          "2759562": "89afe8a291f843ffdee098bcce58a74d6abe89bd51c30bcc79359aecd2ebb61b",
+          "2759563": "0d58e95544e0ac93c68ab53dff4231351efd066f656cfe8306b0d89dcf5686c3",
+          "2759564": "9ac08bc843b9c1cb1bd6bcc590394eee196130e8ed8de9281e65024b400d2010",
+          "2759565": "36e77cad540e2a00136acbe27bee9a12c7011d1da859d31398b8485c9836fd84",
+          "2759566": "2ea2f3a199b35ea32b96079a41800c1982feb04e0ebca2b47a36416f08afaabb",
+          "2759567": "d6bbfde5a90b322fd4985e27610e1c12aacd4391180e49097d4a0e9d2f50be02",
+          "2759568": "8cb321b10084680a0efecbdf631c5e8d2b48e3417e8369f65ed5a47d2814bb43",
+          "2759569": "57659c12068f2c371ab1b7dfa3abfcc04526cf6e89554966691b1f415d712af5"
+        }
+      },
+      "dupla_publicacao_observada_em": "2026-12-17"
     },
     {
       "id": 155211,
@@ -449,10 +470,31 @@
       "clausulas": [
         "Art. 4º Este Ato Conjunto entra em vigor na data de sua publicação no Diário Oficial da União e no sítio eletrônico do Comitê Gestor do Imposto sobre Bens e Serviços."
       ],
-      "condicao": "DOU e portal CGIBS. Confirmar ambas as publicações antes de aplicar.",
+      "condicao": "Publicação no DOU e no portal do CGIBS. Datas documentadas separadamente. Não presumir retroatividade.",
       "efeitos_expressos": null,
       "alcance": "Art. 3º. Retorno em 360 dias do desembaraço para a consignação não vendida. Parágrafo único prevê 720 dias prorrogáveis nas posições especificadas.",
-      "confronto": "pendente de confronto externo"
+      "confronto": {
+        "portal": "https://www.cgibs.gov.br/atos-conjuntos",
+        "consulta": "2026-12-21",
+        "fonte": "https://www.cgibs.gov.br/upload/arquivos/202612/17142120-ato-conjunto-rfb-cgibs-16-15-12-dou.pdf",
+        "sha256": "0be7fb2e9ce5b148b18c44fb859c8697c7249a0d27188ef79a5e0ece62646938",
+        "bytes": 680968,
+        "publicacao_cgibs": "2026-12-17",
+        "publicacao_dou_conforme_sijut": "2026-12-17",
+        "metodo": "Segmentos visíveis do SIJUT localizados no PDF do CGIBS após remover HTML e números isolados de página no formato N de M e normalizar para letras e dígitos minúsculos. Sem inferir identidade binária ou validar assinaturas.",
+        "segmentos_coincidentes": 8,
+        "sha256_normalizado_por_segmento": {
+          "2759552": "b9bf0ee3ce9aa898a06b92883adb88c77a13a80a1e50bbe5f75159f3bc2a16de",
+          "2759553": "74b15682b4c9d6c3cdc9f02149381127bbe7da90917e763b567b15b03a476f9a",
+          "2759554": "92a4588316f828a1ecf12217413305ccd809b6ad9096ddef88e21b6c377d1af9",
+          "2759555": "7c2627341bb1fb08487a000d0e8a6093164994eb687ba14be02d91c98f21f298",
+          "2759556": "21ae8b0c5d32277a82d3a0344bae2744b92fed1eb99fdc892d309bdffdfdeb54",
+          "2759557": "d6bbfde5a90b322fd4985e27610e1c12aacd4391180e49097d4a0e9d2f50be02",
+          "2759558": "8cb321b10084680a0efecbdf631c5e8d2b48e3417e8369f65ed5a47d2814bb43",
+          "2759559": "57659c12068f2c371ab1b7dfa3abfcc04526cf6e89554966691b1f415d712af5"
+        }
+      },
+      "dupla_publicacao_observada_em": "2026-12-17"
     },
     {
       "id": 155223,
@@ -518,10 +560,56 @@
       "clausulas": [
         "Art. 8º Este Ato Conjunto entra em vigor na data de sua publicação no Diário Oficial da União e no sítio eletrônico do Comitê Gestor do Imposto sobre Bens e Serviços - CGIBS."
       ],
-      "condicao": "DOU e portal CGIBS. Confirmar ambas as publicações antes de aplicar.",
+      "condicao": "Publicação no DOU e no portal do CGIBS. Datas documentadas separadamente. Não presumir retroatividade.",
       "efeitos_expressos": null,
       "alcance": "Arts. 1º a 8º. Transição apenas de janeiro a outubro de 2027. Art. 7º exclui importação de bens materiais.",
-      "confronto": "pendente de confronto externo"
+      "confronto": {
+        "portal": "https://www.cgibs.gov.br/atos-conjuntos",
+        "consulta": "2026-12-21",
+        "fonte": "https://www.cgibs.gov.br/upload/arquivos/202612/16081724-ato-conjunto-rfb-cgibs-15-14-12-dou.pdf",
+        "sha256": "895e7d53e4ee9b3ef7c87b517f088a587deda0cbc97404441487211637259217",
+        "bytes": 659193,
+        "publicacao_cgibs": "2026-12-16",
+        "publicacao_dou_conforme_sijut": "2026-12-15",
+        "metodo": "Segmentos visíveis do SIJUT localizados no PDF do CGIBS após remover HTML e números isolados de página no formato N de M e normalizar para letras e dígitos minúsculos. Sem inferir identidade binária ou validar assinaturas.",
+        "segmentos_coincidentes": 33,
+        "sha256_normalizado_por_segmento": {
+          "2758590": "cbe8d4b62631d2d7419b38a14adc2e70da6ea0de725122b700b7446d047ea818",
+          "2758591": "4b4776446f320e653f208e34d0a7fa7a7d5347c25388f83e49e5c95fe00050b4",
+          "2758592": "5254d8b411283f1c7b0485e79bba3684667b5907694da6762fee12935c261971",
+          "2758593": "0f8eb51be565940f4e9b41fe0cf9ed4bd1401a1d9355edad59f65cacd15f66eb",
+          "2758594": "4145791c02030b512af334ec803d491c7583ec72f360afcb2e18e43c9d1d98ca",
+          "2758595": "9e8a5e8506efc051edb15f3b309ec5b830abeb3f3767674fb3df1d7e216063e6",
+          "2758596": "55d7bd22a86be898fbd206463c5d3b194df64fb6b6a128ab3e8a0fba841521c3",
+          "2758597": "a8f41d54333957a6c8e1206b80c6f971080ba14a20f078a01e45df2139d2298d",
+          "2758598": "02a360c472afdb9125dacebb0a8859f4100a63dc495e40f95fa46315ad86c2df",
+          "2758599": "3c2aac6affc5096f77e69a63ca8464f16791bc0058c665d9384add3672719ff1",
+          "2758600": "0e0632cea10ca62162232b5098adad3c2866be92a4502ea271f0a7522808214d",
+          "2758601": "f263f2d1c1e29da45898c2751a6d1054184b6bd1a4035d9389f590e3d1f62865",
+          "2758602": "19a06e8138d69f82b0b5d4ad4fcd19857bdd6d6c8213239f63584c6051617841",
+          "2758603": "7a6da2e3afc5a1b3c1b47616bdd249795583fee780ca157c3925849113b4106a",
+          "2758604": "04bc1110e7f0afb5124da331a492c12995956eb2bfa8cecbb376f23fc6595b58",
+          "2758605": "c6dd525f0f749a036d465af1c27294263265320e62638443e11e8531a1b24583",
+          "2758606": "5eb730df48a474e3f9ebc5845970e9bf4664be2d7a326563877927bd0e526333",
+          "2758607": "05ba941362d4b70902dacefab15629dd943c26058a9ad0753bb536d50b602b45",
+          "2758608": "e98ad2b715380d7a74f8e596f008d8cad07743f016740178284b5928f58431eb",
+          "2758609": "c495ec22a5170707dffb6c295b74f7d749862f8bad060572b73d3fdc75fc4f87",
+          "2758610": "b4e6a2a210799df5f44964f8bceaca91a37adf1f4961c90773dd0a6ee8d803f2",
+          "2758611": "246248f484ab65e714e26a4209e19499fec8aa0047158b483dc3f0ce28c12dd9",
+          "2758612": "b2d07ddcba70676d762e8716c4779e2f2fc5523534e7500e95ae5dd702ed6244",
+          "2758613": "bc5a1d81ec976cbd75ba2957307f13544245da792c29f7954619b0d7b4ac94de",
+          "2758614": "34df6ac5fa0b861d1da5b01d8d205b5170a161632bacb2e277b8d0017f132884",
+          "2758615": "90c4bcdc4408623d81ee3582b0e41206e981bf99363db815cefa2ca75aef0a16",
+          "2758616": "59d021844d92d181b9926cc292b2d075aa895b3b07781f6d2925ada902b9aa21",
+          "2758617": "08fc8ff919ed2a49560f6f23062e32dd9899b43b2918c1d625b034859fb2aadd",
+          "2758618": "dff91a87537296ffc21daa5bf20f4ff83d7d54cfbf960c9191793f60076861cd",
+          "2758619": "05add9920c49c622d056932680810ef0e34c7b2422bc6a880a6e71b6133891b5",
+          "2758620": "bf2743eccde753060dfb69db04a0fa62598539879500780c0a82037d5736ea00",
+          "2758621": "8cb321b10084680a0efecbdf631c5e8d2b48e3417e8369f65ed5a47d2814bb43",
+          "2758623": "c804cab8485228fab5b90aee2d8fbd7ff81c72f7fcdd2bebc692f272576ff532"
+        }
+      },
+      "dupla_publicacao_observada_em": "2026-12-16"
     },
     {
       "id": 155140,
@@ -533,10 +621,30 @@
       "clausulas": [
         "Art. 2º Este Ato Conjunto entra em vigor na data de sua publicação no Diário Oficial da União e no sítio eletrônico do Comitê Gestor do Imposto sobre Bens e Serviços, produzindo efeitos a partir de 1º de janeiro de 2027."
       ],
-      "condicao": "DOU e portal CGIBS. Confirmar ambas as publicações antes de aplicar.",
+      "condicao": "Publicação no DOU e no portal do CGIBS. Datas documentadas separadamente. Não presumir retroatividade.",
       "efeitos_expressos": "2027-01-01",
       "alcance": null,
-      "confronto": "pendente de confronto externo"
+      "confronto": {
+        "portal": "https://www.cgibs.gov.br/atos-conjuntos",
+        "consulta": "2026-12-21",
+        "fonte": "https://www.cgibs.gov.br/upload/arquivos/202612/16081726-ato-conjunto-rfb-cgibs-14.pdf",
+        "sha256": "da1f040471e152b862bc53d426ca8c7dd8fa4538e150fd6a7a66e71a4a034763",
+        "bytes": 2013360,
+        "publicacao_cgibs": "2026-12-16",
+        "publicacao_dou_conforme_sijut": "2026-12-15",
+        "metodo": "Segmentos visíveis do SIJUT localizados no PDF do CGIBS após remover HTML e números isolados de página no formato N de M e normalizar para letras e dígitos minúsculos. Sem inferir identidade binária ou validar assinaturas.",
+        "segmentos_coincidentes": 7,
+        "sha256_normalizado_por_segmento": {
+          "2758580": "141f2fcc0805ff5889534df9c4ade11b9c5da85968b1555ef36ac519549d518a",
+          "2758581": "6d645464cd2fe0332ba0adb4f9f13e81d6d760a99bf824f25edfb19079cd1ec8",
+          "2758582": "8f8f3fdebfd82d080e9642b1a02e99d4d2cc601bcfe8288dc97bdb8a713c317e",
+          "2758583": "1a0deea18c8bb402976060f7b1d73e2503c26998d991ae55a9a098e8b7431ae3",
+          "2758584": "89c87773d8874ed249f5e15e964cd215c7d2e457ca0885edbe1ca6a979491243",
+          "2758585": "8cb321b10084680a0efecbdf631c5e8d2b48e3417e8369f65ed5a47d2814bb43",
+          "2758587": "c804cab8485228fab5b90aee2d8fbd7ff81c72f7fcdd2bebc692f272576ff532"
+        }
+      },
+      "dupla_publicacao_observada_em": "2026-12-16"
     },
     {
       "id": 155098,
@@ -600,7 +708,7 @@
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/155140/anexo/87729",
       "bytes": 3563,
       "sha256": "ea30127ec7d8200e937f7508ac2e3288fc310c1f92770edeac18c0741836a284",
-      "estado": "baixado, conteúdo pendente de confronto"
+      "estado": "Cabeçalho e seis linhas da tabela confrontados com PDF CGIBS do ato 14, com normalização alfanumérica."
     },
     {
       "id": "87734",
@@ -614,9 +722,79 @@
     "art_2": "IBS de janeiro a março de 2027. Saldo até o último dia útil de abril de 2027.",
     "art_3_I": "CBS janeiro a maio e IBS abril e maio. Último dia útil do segundo mês subsequente.",
     "art_3_II": "Junho a outubro de 2027. Dia 15 do segundo mês subsequente.",
-    "art_4": "Nos períodos do art. 3º há recolhimento estimado no último dia útil do mês seguinte, conforme os parágrafos.",
+    "art_4": "Saldo estimado para períodos do art. 3º. Apuração e recolhimento até o último dia útil do mês seguinte, ressalvado o § 8º.",
     "art_5": "Compensação de crédito com débito não vencido de período anterior do mesmo tributo.",
     "art_6": "Antecipar para o dia útil imediatamente anterior segundo a definição referida no parágrafo único.",
-    "art_7": "Não aplicar à importação de bens materiais ou fora dos períodos indicados."
+    "art_7": "Não aplicar à importação de bens materiais ou fora dos períodos indicados.",
+    "art_3_paragrafo_unico": "Inclui débitos dos arts. 312-A do Decreto 12.955 e da Resolução CGIBS 6. Conferir a regra especial do art. 4º, § 8º, I.",
+    "art_4_paragrafos": {
+      "1_2": "Apurar separadamente diferenças positivas entre débitos e créditos elegíveis de CBS e IBS. Observar ajustes e demais créditos autorizados de CBS.",
+      "3_4": "Excluir débitos extintos pelas modalidades indicadas e incluir créditos presumidos apropriados conforme legislação.",
+      "5_7": "Prazo de apuração no mês seguinte. Apuração assistida obrigatória quando disponibilizada. Recolhimento tem efeito de extinção nos termos referidos.",
+      "8_I": "Dispensa de cálculo e recolhimento estimado se houver pagamento integral do débito do mesmo tributo e período relativo a serviços de arranjos de pagamento nas datas dos arts. 312-A.",
+      "8_II": "Para o saldo do art. 3º, caput, a dispensa exige pagamento integral do respectivo saldo até o último dia útil do mês subsequente ao período."
+    }
+  },
+  "ato_155140": {
+    "art_1": "Serviços financeiros importados remunerados por margem. Fornecedor residente ou domiciliado no exterior. Ano de referência dos fatores 2025.",
+    "art_2_efeitos": "2027-01-01",
+    "tabela": [
+      [
+        "Modalidade de Serviço Financeiro Importado",
+        "Fator de Redução",
+        "Margem Presumida"
+      ],
+      [
+        "Crédito, Títulos e Valores Mobiliários",
+        "85%",
+        "15%"
+      ],
+      [
+        "Arrendamento Mercantil Financeiro",
+        "35%",
+        "65%"
+      ],
+      [
+        "Securitização e Faturização",
+        "60%",
+        "40%"
+      ],
+      [
+        "Seguros Privados",
+        "58%",
+        "42%"
+      ],
+      [
+        "Previdência Privada e Seguro de Vida com Cobertura por Sobrevivência",
+        "79%",
+        "21%"
+      ],
+      [
+        "Capitalização",
+        "63%",
+        "37%"
+      ]
+    ]
+  },
+  "ato_155211": {
+    "art_2": "Instruir declaração de importação com documentação do enquadramento do retorno.",
+    "art_3": {
+      "evento": "desembaraço aduaneiro da exportação em consignação",
+      "retorno_dias": 360,
+      "excecao_dias": 720,
+      "excecao_posicoes_ncm": [
+        "71.02",
+        "71.03",
+        "71.13",
+        "71.14",
+        "71.16"
+      ],
+      "prorrogacao_excecao": "Possível por igual período, condicionada à legislação."
+    }
+  },
+  "ato_155212": {
+    "art_2": "Dispensa de habilitação restrita aos beneficiários do drawback na modalidade suspensão.",
+    "limite": "2027-06-30",
+    "art_3": "Verificar ato concessório. A dispensa de habilitação não elimina essa condição."
   }
 }
