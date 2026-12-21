@@ -1,0 +1,35 @@
+{
+  "consulta": "2026-12-21",
+  "base": 142514,
+  "versoes": [
+    {
+      "id": 104145,
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/104145/visao/original",
+      "sha256": "e88ccd23a49e484b5f53f62fd8cb0097b45b010a1ffd5678d4e9b99dcb074145",
+      "dou": [
+        "94d16e0f3e01c63afe3c58e06f01e485b2b7af1bd8b9384cbc552399c9fdabc7",
+        "02afc0d58f99eb60b5e9850bdeb3371d851dc09a50c78a71085f7f41d09334d3"
+      ],
+      "segmentos": 49,
+      "segmentos_alfanumericos_localizados_no_dou": 39,
+      "clausula": "Segundo art. 3º"
+    },
+    {
+      "id": 142517,
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/142517/visao/original",
+      "sha256": "eb4bd62337bb6b6521709474449aa61a8e90fe22d4cb5893f158d3a7ae63b66e",
+      "dou": [
+        "928308c6af99245056cb31b88a006f7d499b67ded35e0b9ae92d1fb0182d4480",
+        "52c791f706e456d7e18ff5ed4a22a00f200f23779541cf7945fe2988dcb7214d"
+      ],
+      "segmentos": 49,
+      "segmentos_alfanumericos_localizados_no_dou": 39,
+      "clausula": "Art. 4º"
+    }
+  ],
+  "comparacao": "Confronto dos 49 segmentos em ordem no SIJUT, desconsiderados pontos e espaços. Diferença no segmento 48, renumeração da cláusula de vigência. Localização alfanumérica dos 39 segmentos com letras ou números de cada versão nas respectivas páginas do DOU. Os demais são pontilhados.",
+  "vigencia_na_publicacao": "2019-10-09",
+  "art_2": "Revogação do art. 9º, § 2º da Portaria ALF/PGA 30/2012.",
+  "art_3_prazo_adequacao": "2019-11-30",
+  "republicacao": "2019-10-11"
+}
