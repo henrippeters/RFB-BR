@@ -1,0 +1,95 @@
+{
+  "consulta": "2026-12-21",
+  "execucao": "https://github.com/henrippeters/RFB-BR/actions/runs/50853562017",
+  "corte": "d1024393157c77059ec1ec0f241f6a91a672481a0944810f1b5c6ef7d802af7a",
+  "originais_reconfirmados": 175,
+  "hash_local_igual_original": 5,
+  "visao_vigente_igual_hash_local": 173,
+  "complementos": [
+    {
+      "id": 118021,
+      "destino": 117960,
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/117960/visao/original",
+      "consulta": "2026-12-21",
+      "sha256_local_destino": "7df5398ac91e1112b39bc7d0fe2136f8fa258839354b724b7f7dbae8db889fc9",
+      "sha256_original_esperado": "9c913323ffb2ec338cbe21653fcf512febecf899c5e660f9e32fba0f66b57269",
+      "resultado": "original_confirmado",
+      "primeira_falha": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
+      "sha256_reconsulta": "9c913323ffb2ec338cbe21653fcf512febecf899c5e660f9e32fba0f66b57269",
+      "reconsulta_complementar": true
+    },
+    {
+      "id": 137116,
+      "destino": 136995,
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/136995/visao/original",
+      "consulta": "2026-12-21",
+      "sha256_local_destino": null,
+      "sha256_original_esperado": "6fdbc19af9fecf53cbbbbe5407dbe7131be6f3d16d4f9d7df7d3c8824124e102",
+      "sha256_reconsulta": "6fdbc19af9fecf53cbbbbe5407dbe7131be6f3d16d4f9d7df7d3c8824124e102",
+      "resultado": "original_confirmado",
+      "original_suplementar": "auditoria/2026-12-21/originais/136995.json"
+    },
+    {
+      "id": 140651,
+      "destino": 140634,
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/140634/visao/original",
+      "consulta": "2026-12-21",
+      "sha256_local_destino": null,
+      "sha256_original_esperado": "0a3096cf7208b6f0ebd0b4692e211ecc89f1096f1acb5b70adb56dfb73422a61",
+      "sha256_reconsulta": "0a3096cf7208b6f0ebd0b4692e211ecc89f1096f1acb5b70adb56dfb73422a61",
+      "resultado": "original_confirmado",
+      "original_suplementar": "auditoria/2026-12-21/originais/140634.json"
+    }
+  ],
+  "observacao": "A execução registrou 174 originais, 5 hashes locais coincidentes e 1 timeout. Reconsulta direta ao SIJUT após a execução. Duas fichas sem hash de destino no índice têm originais suplementares. A origem e as visões vigentes de cada destino constam de confronto-175.json.",
+  "historicos": [
+    {
+      "id": 109471,
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/109471/visao/vigente",
+      "http": 406,
+      "sha256": "2468edc232bb6416ac8938547db7c7f7289109bd5a60e0c89157676a7a5d98ea",
+      "mensagem": "A visão solicitada não está disponível para este ato. Consulte a visão original",
+      "termo_final": null
+    },
+    {
+      "id": 110490,
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/110490/visao/vigente",
+      "http": 406,
+      "sha256": "32fe6c6b1e73feaf18e38d6d6d3eb75459ff79fc8a7f4042ff595c9b5382b0a9",
+      "mensagem": "A visão solicitada não está disponível para este ato. Consulte a visão original",
+      "termo_final": null
+    },
+    {
+      "id": 110672,
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/110672/visao/vigente",
+      "http": 406,
+      "sha256": "09f972c2efeb19460cc9e69b9879d450189d3b1f914058338c539b762a459b3e",
+      "mensagem": "A visão solicitada não está disponível para este ato. Consulte a visão original",
+      "termo_final": null
+    },
+    {
+      "id": 110674,
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/110674/visao/vigente",
+      "http": 406,
+      "sha256": "a2061eee83f886dcc2eec1c2f3eef4f49670920c90cdecca8d43c268e4ed2d43",
+      "mensagem": "A visão solicitada não está disponível para este ato. Consulte a visão original",
+      "termo_final": null
+    },
+    {
+      "id": 108811,
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/108811/visao/vigente",
+      "http": 406,
+      "sha256": "b1901a01fdc73092f4e8ebf119e7fb93774c250fb61f2021778474968dbaefeb",
+      "mensagem": "A visão solicitada não está disponível para este ato. Consulte a visão original",
+      "termo_final": null
+    },
+    {
+      "id": 107665,
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/107665/visao/vigente",
+      "http": 406,
+      "sha256": "cede9d5bfff3eadc5eca9645cd94e0ef6efeba80054fb7c6e9d2916993342cdd",
+      "mensagem": "A visão solicitada não está disponível para este ato. Consulte a visão original",
+      "termo_final": null
+    }
+  ]
+}

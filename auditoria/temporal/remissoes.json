@@ -1,8 +1,7 @@
 {
   "totais": {
-    "original_confirmado": 174,
-    "hash_local_coincidente": 5,
-    "falha_consulta": 1
+    "original_confirmado": 175,
+    "hash_local_coincidente": 5
   },
   "fichas": [
     {
@@ -530,8 +529,10 @@
       "consulta": "2026-12-21",
       "sha256_local_destino": "7df5398ac91e1112b39bc7d0fe2136f8fa258839354b724b7f7dbae8db889fc9",
       "sha256_original_esperado": "9c913323ffb2ec338cbe21653fcf512febecf899c5e660f9e32fba0f66b57269",
-      "resultado": "falha_consulta",
-      "erro": "<urlopen error _ssl.c:1063: The handshake operation timed out>"
+      "resultado": "original_confirmado",
+      "primeira_falha": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
+      "sha256_reconsulta": "9c913323ffb2ec338cbe21653fcf512febecf899c5e660f9e32fba0f66b57269",
+      "reconsulta_complementar": true
     },
     {
       "id": 118361,
@@ -1728,7 +1729,8 @@
       "sha256_local_destino": null,
       "sha256_original_esperado": "6fdbc19af9fecf53cbbbbe5407dbe7131be6f3d16d4f9d7df7d3c8824124e102",
       "sha256_reconsulta": "6fdbc19af9fecf53cbbbbe5407dbe7131be6f3d16d4f9d7df7d3c8824124e102",
-      "resultado": "original_confirmado"
+      "resultado": "original_confirmado",
+      "original_suplementar": "auditoria/2026-12-21/originais/136995.json"
     },
     {
       "id": 138683,
@@ -1768,7 +1770,8 @@
       "sha256_local_destino": null,
       "sha256_original_esperado": "0a3096cf7208b6f0ebd0b4692e211ecc89f1096f1acb5b70adb56dfb73422a61",
       "sha256_reconsulta": "0a3096cf7208b6f0ebd0b4692e211ecc89f1096f1acb5b70adb56dfb73422a61",
-      "resultado": "original_confirmado"
+      "resultado": "original_confirmado",
+      "original_suplementar": "auditoria/2026-12-21/originais/140634.json"
     },
     {
       "id": 141300,
