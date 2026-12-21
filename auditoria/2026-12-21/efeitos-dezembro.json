@@ -12,7 +12,7 @@
       "clausulas": [
         "Art. 3º Este Ato Técnico Conjunto entra em vigor e produz efeitos na data de sua publicação no Diário Oficial da União e no sítio eletrônico do Comitê Gestor do Imposto sobre Bens e Serviços - CGIBS."
       ],
-      "condicao": "DOU e portal CGIBS. Confirmar ambas as publicações antes de aplicar.",
+      "condicao": "Publicação no DOU e no portal do CGIBS. Datas separadas conforme as duas fontes.",
       "efeitos_expressos": null,
       "alcance": null,
       "confronto": {
@@ -23,6 +23,30 @@
           "dou62": 0
         },
         "segmentos_em_duas_partes": []
+      },
+      "dupla_publicacao_observada_em": "2026-12-21",
+      "evidencia_cgibs": {
+        "consulta": "2026-12-21",
+        "portal": "https://cgibs.gov.br/atos-tecnicos-conjuntos",
+        "publicacao": "2026-12-21",
+        "fonte": "https://cgibs.gov.br/upload/arquivos/202612/21073949-ato-tecnico-conjunto-atc-17-assinado-assinado-assinado-assinado.pdf",
+        "sha256": "f79a933f601490fc920c9ad5301c71c28e023d57470ba910070bddc0f72b4879",
+        "bytes": 451601,
+        "sha256_pdf": "f79a933f601490fc920c9ad5301c71c28e023d57470ba910070bddc0f72b4879",
+        "bytes_pdf": 451601,
+        "segmentos_localizados": 15,
+        "segmentos_assinaturas_sem_correspondencia_literal": [
+          2764178,
+          2764180,
+          2764182,
+          2764184
+        ],
+        "metodo": "Localização alfanumérica dos segmentos SIJUT no PDF, sem marcação HTML e paginação. Não valida assinaturas digitais."
+      },
+      "efeitos_condicionados": {
+        "dispositivo": "Art. 3º",
+        "marco_documental": "2026-12-21",
+        "criterio": "Primeira data em que ambas as publicações constam nas fontes. Não antecipar efeitos pela data do DOU isolada nem inferir início obrigatório de uso dos sistemas."
       }
     },
     {
@@ -404,10 +428,24 @@
       "clausulas": [
         "Art. 4º Esta Portaria Conjunta entra em vigor na data de sua publicação no Diário Oficial da União e no sítio eletrônico do Comitê Gestor do Imposto sobre Bens e Serviços, e produz efeitos a partir de 1º de janeiro de 2027."
       ],
-      "condicao": "DOU e portal CGIBS. Confirmar ambas as publicações antes de aplicar.",
+      "condicao": "Publicação no DOU e no portal do CGIBS. Datas separadas conforme as duas fontes.",
       "efeitos_expressos": "2027-01-01",
       "alcance": null,
-      "confronto": "pendente de confronto externo"
+      "confronto": "pendente de confronto externo",
+      "dupla_publicacao_observada_em": "2026-12-18",
+      "evidencia_cgibs": {
+        "consulta": "2026-12-21",
+        "portal": "https://cgibs.gov.br/portarias-conjuntas",
+        "publicacao": "2026-12-18",
+        "fonte": "https://cgibs.gov.br/upload/arquivos/202612/18123404-portaria-conjunta-mf-cgibs-n-c2-ba-17-2026-assinado.zip",
+        "sha256": "6e4ea46e8ed28a7d3d8207efd49a47c4fa660636b9491cda815538c3287fca30",
+        "bytes": 218888,
+        "sha256_pdf": "32c18055d4bd188fc95fee006b42bad7496e65bb2bc71c7dcdd067a6345bff85",
+        "bytes_pdf": 281615,
+        "segmentos_localizados": 16,
+        "segmentos_assinaturas_sem_correspondencia_literal": [],
+        "metodo": "Localização alfanumérica dos segmentos SIJUT no PDF, sem marcação HTML e paginação. Não valida assinaturas digitais."
+      }
     },
     {
       "id": 155226,
@@ -419,10 +457,24 @@
       "clausulas": [
         "Art. 5º Esta Portaria Conjunta entra em vigor na data de sua publicação no Diário Oficial da União e no sítio eletrônico do Comitê Gestor do Imposto sobre Bens e Serviços, e produz efeitos a partir de 1º de janeiro de 2027."
       ],
-      "condicao": "DOU e portal CGIBS. Confirmar ambas as publicações antes de aplicar.",
+      "condicao": "Publicação no DOU e no portal do CGIBS. Datas separadas conforme as duas fontes.",
       "efeitos_expressos": "2027-01-01",
       "alcance": null,
-      "confronto": "pendente de confronto externo"
+      "confronto": "pendente de confronto externo",
+      "dupla_publicacao_observada_em": "2026-12-18",
+      "evidencia_cgibs": {
+        "consulta": "2026-12-21",
+        "portal": "https://cgibs.gov.br/portarias-conjuntas",
+        "publicacao": "2026-12-18",
+        "fonte": "https://cgibs.gov.br/upload/arquivos/202612/18123400-sei-mgi-66617137-portaria-conjunta.zip",
+        "sha256": "23b17e0f7c2d55125038ce6764abce07921e44aa5bca2f41d9e60feab7915f9e",
+        "bytes": 243021,
+        "sha256_pdf": "a608b44ed99987481816bbb096db316f116f363855ba5453574e80cb5e85e54b",
+        "bytes_pdf": 447410,
+        "segmentos_localizados": 8,
+        "segmentos_assinaturas_sem_correspondencia_literal": [],
+        "metodo": "Localização alfanumérica dos segmentos SIJUT no PDF, sem marcação HTML e paginação. Não valida assinaturas digitais."
+      }
     },
     {
       "id": 155212,
@@ -506,10 +558,34 @@
       "clausulas": [
         "Art. 2º Este Ato Técnico Conjunto entra em vigor e produz efeitos na data de sua publicação no Diário Oficial da União e no sítio eletrônico do Comitê Gestor do Imposto sobre Bens e Serviços - CGIBS."
       ],
-      "condicao": "DOU e portal CGIBS. Confirmar ambas as publicações antes de aplicar.",
+      "condicao": "Publicação no DOU e no portal do CGIBS. Datas separadas conforme as duas fontes.",
       "efeitos_expressos": null,
       "alcance": null,
-      "confronto": "pendente de confronto externo"
+      "confronto": "pendente de confronto externo",
+      "dupla_publicacao_observada_em": "2026-12-18",
+      "evidencia_cgibs": {
+        "consulta": "2026-12-21",
+        "portal": "https://cgibs.gov.br/atos-tecnicos-conjuntos",
+        "publicacao": "2026-12-18",
+        "fonte": "https://cgibs.gov.br/upload/arquivos/202612/18123402-ato-tecnico-conjunto-atc-16-assinado-cgibs-e-rfb-2.zip",
+        "sha256": "1af3bcc4f6c185923fb1f0c65f5fbde49821ef12e0e6e25cf1dcd6fa205dd619",
+        "bytes": 827127,
+        "sha256_pdf": "fd6f14e41401da22c6b1d8804aeb4ed68f349311ebe7e4ce15379b0be5e9587e",
+        "bytes_pdf": 948364,
+        "segmentos_localizados": 4,
+        "segmentos_assinaturas_sem_correspondencia_literal": [
+          2760883,
+          2760885,
+          2760887,
+          2760889
+        ],
+        "metodo": "Localização alfanumérica dos segmentos SIJUT no PDF, sem marcação HTML e paginação. Não valida assinaturas digitais."
+      },
+      "efeitos_condicionados": {
+        "dispositivo": "Art. 2º",
+        "marco_documental": "2026-12-18",
+        "criterio": "Primeira data em que ambas as publicações constam nas fontes. Não antecipar efeitos pela data do DOU isolada nem inferir início obrigatório de uso dos sistemas."
+      }
     },
     {
       "id": 155173,
@@ -669,10 +745,34 @@
       "clausulas": [
         "Art. 2º Este Ato Técnico Conjunto entra em vigor e produz efeitos na data de sua publicação no Diário Oficial da União e no sítio eletrônico do Comitê Gestor do Imposto sobre Bens e Serviços - CGIBS."
       ],
-      "condicao": "DOU e portal CGIBS. Confirmar ambas as publicações antes de aplicar.",
+      "condicao": "Publicação no DOU e no portal do CGIBS. Datas separadas conforme as duas fontes.",
       "efeitos_expressos": null,
       "alcance": null,
-      "confronto": "pendente de confronto externo"
+      "confronto": "pendente de confronto externo",
+      "dupla_publicacao_observada_em": "2026-12-15",
+      "evidencia_cgibs": {
+        "consulta": "2026-12-21",
+        "portal": "https://cgibs.gov.br/atos-tecnicos-conjuntos",
+        "publicacao": "2026-12-15",
+        "fonte": "https://cgibs.gov.br/upload/arquivos/202612/11072359-ato-tecnico-conjunto-n-15-nfse-vf.pdf",
+        "sha256": "c3d03773236c51f98947ea8deb2677826b0ef3895f0dce605a384edd02284a01",
+        "bytes": 962698,
+        "sha256_pdf": "c3d03773236c51f98947ea8deb2677826b0ef3895f0dce605a384edd02284a01",
+        "bytes_pdf": 962698,
+        "segmentos_localizados": 4,
+        "segmentos_assinaturas_sem_correspondencia_literal": [
+          2755831,
+          2755833,
+          2755835,
+          2755837
+        ],
+        "metodo": "Localização alfanumérica dos segmentos SIJUT no PDF, sem marcação HTML e paginação. Não valida assinaturas digitais."
+      },
+      "efeitos_condicionados": {
+        "dispositivo": "Art. 2º",
+        "marco_documental": "2026-12-15",
+        "criterio": "Primeira data em que ambas as publicações constam nas fontes. Não antecipar efeitos pela data do DOU isolada nem inferir início obrigatório de uso dos sistemas."
+      }
     },
     {
       "id": 155068,
@@ -694,14 +794,270 @@
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/155225/anexo/87791",
       "bytes": 4697,
       "sha256": "426a9b7b4daeb4db98087eff649dc9931c91ea35ae3f69d35f73fc03588b1da3",
-      "estado": "baixado, conteúdo pendente de confronto"
+      "estado": "Linhas localizadas no PDF da Portaria 17 após normalização alfanumérica.",
+      "linhas_incluindo_cabecalho": 7,
+      "linhas_sijut": [
+        [
+          "Categoria",
+          "Bens e serviços",
+          "Percentual da CBS",
+          "Percentual do IBS"
+        ],
+        [
+          "1",
+          "Bens relacionados no Anexo II como Grupo 1",
+          "2,32%",
+          "0,022%"
+        ],
+        [
+          "2",
+          "Bens relacionados no Anexo II como Grupo 2",
+          "2,59%",
+          "0,025%"
+        ],
+        [
+          "3",
+          "Bens relacionados no Anexo II como Grupo 3",
+          "4,36%",
+          "0,040%"
+        ],
+        [
+          "4",
+          "Bens relacionados no Anexo II como Grupo 4",
+          "4,08%",
+          "0,038%"
+        ],
+        [
+          "Produtor rural integrado",
+          "Todos os bens e serviços",
+          "1,58%",
+          "0,015%"
+        ],
+        [
+          "Percentual geral",
+          "Bens não relacionados no Anexo II; etodos os serviços",
+          "3,12%",
+          "0,029%"
+        ]
+      ]
     },
     {
       "id": "87811",
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/155225/anexo/87811",
       "bytes": 43791,
       "sha256": "df5099ea57807fb879508c4a196eb0da34d2dff40a024103bc6d577a0d398be4",
-      "estado": "baixado, conteúdo pendente de confronto"
+      "estado": "Linhas localizadas no PDF da Portaria 17 após normalização alfanumérica.",
+      "linhas_incluindo_cabecalho": 42,
+      "linhas_sijut": [
+        [
+          "Grupo",
+          "Bem",
+          "Código NCM/SH"
+        ],
+        [
+          "1",
+          "Açaí",
+          "0810.90.90"
+        ],
+        [
+          "1",
+          "Banana",
+          "0803.10.00 e 0803.90.00"
+        ],
+        [
+          "1",
+          "Borracha natural de seringueira (látex, coágulo e cernambi)",
+          "4001.10.00 e 4001.29.90"
+        ],
+        [
+          "1",
+          "Cacau em amêndoa",
+          "1801.00.00"
+        ],
+        [
+          "1",
+          "Café arábica, não torrado e não descafeinado, em grão ou em coco",
+          "0901.11.10 e 0901.11.90 [*]"
+        ],
+        [
+          "1",
+          "Caprinos e ovinos vivos, exceto reprodutores de raça pura",
+          "0104.10.90 e 0104.20.90"
+        ],
+        [
+          "1",
+          "Cará (inhames - Dioscorea spp.)",
+          "0714.30.00"
+        ],
+        [
+          "1",
+          "Castanha-de-caju com casca",
+          "0801.31.00"
+        ],
+        [
+          "1",
+          "Casulos de bicho-da-seda",
+          "5001.00.00"
+        ],
+        [
+          "1",
+          "Cebola, exceto para semeadura",
+          "0703.10.19"
+        ],
+        [
+          "1",
+          "Erva-mate",
+          "0903.00.10 e 0903.00.90"
+        ],
+        [
+          "1",
+          "Juta e malva (fibras), em bruto ou maceradas",
+          "5303.10.10 e 5303.10.90"
+        ],
+        [
+          "1",
+          "Leite cru, exceto UHT e creme de leite",
+          "0401.20.90, 0401.40.10 e 0401.50.10"
+        ],
+        [
+          "1",
+          "Mandioca",
+          "0714.10.00"
+        ],
+        [
+          "1",
+          "Pimenta-do-reino, não triturada nem em pó",
+          "0904.11.00"
+        ],
+        [
+          "1",
+          "Tangerina, mexerica e demais mandarinas (inclusive clementina, murcote e tangor)",
+          "0805.21.00, 0805.22.00 e 0805.29.00"
+        ],
+        [
+          "1",
+          "Uva fresca",
+          "0806.10.00"
+        ],
+        [
+          "2",
+          "Abacaxi",
+          "0804.30.00"
+        ],
+        [
+          "2",
+          "Alho, exceto para semeadura",
+          "0703.20.90"
+        ],
+        [
+          "2",
+          "Batata-doce",
+          "0714.20.00"
+        ],
+        [
+          "2",
+          "Inhame (taros - Colocasia spp.)",
+          "0714.40.00"
+        ],
+        [
+          "2",
+          "Laranja",
+          "0805.10.00"
+        ],
+        [
+          "2",
+          "Maracujá",
+          "0810.90.15"
+        ],
+        [
+          "2",
+          "Maçã",
+          "0808.10.00"
+        ],
+        [
+          "2",
+          "Soja em grão, exceto para semeadura",
+          "1201.90.00"
+        ],
+        [
+          "3",
+          "Amendoim, exceto para semeadura",
+          "1202.41.00 e 1202.42.00"
+        ],
+        [
+          "3",
+          "Batata-inglesa, exceto batata-semente",
+          "0701.90.00"
+        ],
+        [
+          "3",
+          "Café conilon (robusta), não torrado e não descafeinado, em grão ou em coco",
+          "0901.11.10 e 0901.11.90 [*]"
+        ],
+        [
+          "3",
+          "Cana-de-açúcar",
+          "1212.93.00"
+        ],
+        [
+          "3",
+          "Feijão (todos os tipos, secos ou verdes), exceto para semeadura",
+          "0708.20.00, 0713.31.90, 0713.32.90, 0713.33.19, 0713.33.29, 0713.33.99, 0713.34.90, 0713.35.90 e 0713.39.90"
+        ],
+        [
+          "3",
+          "Mamona, exceto para semeadura",
+          "1207.30.90"
+        ],
+        [
+          "3",
+          "Trigo, exceto para semeadura",
+          "1001.19.00 e 1001.99.00"
+        ],
+        [
+          "4",
+          "Arroz em casca, não parboilizado",
+          "1006.10.92"
+        ],
+        [
+          "4",
+          "Aves vivas da espécie Gallus domesticus (frango de corte), produção própria",
+          "0105.94.00"
+        ],
+        [
+          "4",
+          "Manga",
+          "0804.50.20"
+        ],
+        [
+          "4",
+          "Mel natural",
+          "0409.00.00"
+        ],
+        [
+          "4",
+          "Milho, exceto para semeadura",
+          "1005.90.10 e 1005.90.90"
+        ],
+        [
+          "4",
+          "Sisal (fibra)",
+          "5305.00.90"
+        ],
+        [
+          "4",
+          "Suínos vivos, exceto reprodutores de raça pura, produção própria",
+          "0103.91.00 e 0103.92.00"
+        ],
+        [
+          "4",
+          "Tomate",
+          "0702.00.00"
+        ],
+        [
+          "[*] O café arábica (Grupo 1) e o café conilon (Grupo 3) têm a mesma classificação; a distinção é feita pela descrição do bem, informada no documento fiscal (art. 2º, § 1º)."
+        ]
+      ]
     },
     {
       "id": "87729",
@@ -796,5 +1152,40 @@
     "art_2": "Dispensa de habilitação restrita aos beneficiários do drawback na modalidade suspensão.",
     "limite": "2027-06-30",
     "art_3": "Verificar ato concessório. A dispensa de habilitação não elimina essa condição."
+  },
+  "ato_155225": {
+    "art_1": "Créditos presumidos em aquisições de produtores rurais ou integrados não contribuintes.",
+    "art_2": "Aplicar a categoria específica do produtor rural integrado. Nas demais hipóteses, observar grupos de bens do Anexo II e percentual geral para demais bens e serviços. Ver Anexos I e II.",
+    "art_3": {
+      "evento": "fato gerador da aquisição",
+      "inicio": "2027-01-01",
+      "fim": "2027-12-31"
+    },
+    "art_4": "Efeitos desde 01/01/2027."
+  },
+  "ato_155226": {
+    "art_1": "Transporte de carga prestado por autônomo pessoa física não contribuinte ou MEI, conforme condições do dispositivo.",
+    "art_2_3": {
+      "cbs_percentual": "4,48%",
+      "ibs_percentual": "0,054%",
+      "ano": 2027
+    },
+    "art_4": "O percentual segue a data da aquisição do serviço, mesmo se o pagamento for confirmado em ano posterior.",
+    "art_5": "Efeitos desde 01/01/2027."
+  },
+  "ato_155075": {
+    "art_1": "Aprovação da Nota Técnica SE/CGNFS-e 008, versão 1.03. NFS-e."
+  },
+  "ato_155223": {
+    "art_1": "Nota Técnica 2025.002-RTC, versão 1.61. NF-e modelo 55 e NFC-e modelo 65.",
+    "nota_tecnica": {
+      "fonte": "https://cgibs.gov.br/upload/arquivos/202612/18063654-acesse-a-nt-2025-002-v1-61-rtc-nf-e-ibs-cbs-is-atc-16-cgibs-e-rfb-1.pdf",
+      "sha256": "d1d27d4679bf997662fa563a8e79422fcca96476f9a8f25deb358d1e3086e6cf",
+      "escopo": "Identificação do arquivo, sem validação de cada especificação."
+    }
+  },
+  "ato_155256": {
+    "art_1": "Documentação da Plataforma Pública do Split Payment para CBS e IBS.",
+    "art_2": "Versões sequenciais para correções materiais e ajustes de redação ou formatação. O terceiro componente da versão não pode introduzir, alterar ou suprimir requisitos, obrigações, procedimentos, regras ou funcionalidades."
   }
 }
