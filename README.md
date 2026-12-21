@@ -44,3 +44,9 @@ Para reproduzir a conferência de um índice reconciliado no dia, execute `pytho
 O [confronto com o DOU](auditoria/2026-12-17/revogacoes-dou.json) identifica 20 comandos em 26 divergências cadastrais. A [revisão complementar](auditoria/2026-12-21/revisao-temporal.json) preserva seis vínculos sem termo final comprovado e documenta as três reconsultas de versão após falhas de conexão. As datas por dispositivo têm alcance limitado ao texto indicado.
 
 A validação temporal compara as remissões com os originais do SIJUT e grava o resultado em `auditoria/temporal/remissoes.json`. Uma versão local com hash diferente requer confronto próprio. Acompanhe as pendências de inteiro teor no [relatório de integridade](auditoria/temporal/integridade.json).
+
+### Remissões e efeitos por dispositivo
+
+O [confronto das 175 remissões](auditoria/2026-12-21/confronto-175.json) verifica a ligação ao original e compara o texto exibido nas duas visões do SIJUT. Em 168 casos o corpo visível coincidiu. Sete destinos exigem leitura do histórico, inclusive dois com redação tachada por republicação. O indicador de reavaliação do relatório de integridade compara arquivos de visões que podem ser diferentes.
+
+A [análise por dispositivo](auditoria/2026-12-21/efeitos-dispositivos.json) cobre 21 eventos da amostra inicial e 13 eventos associados às sete diferenças. Inclui os anexos da Portaria SRRF07 75 e os seis vínculos históricos incertos. Conserve as datas cadastrais, a publicação, a vigência e os prazos de efeitos em campos distintos. Consulte também a [primeira publicação e a republicação da Portaria ALF/PGA 62](auditoria/2026-12-21/portaria-62.json).

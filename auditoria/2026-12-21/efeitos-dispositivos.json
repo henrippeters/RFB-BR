@@ -1,0 +1,1602 @@
+{
+  "consulta": "2026-12-21",
+  "escopo": "Confronto de 21 eventos da amostra de 17/12 com o SIJUT, 13 eventos das remissões e atos relacionados. Datas de comandos e prazos específicos. Ausência de termo final não permite concluir vigência atual. Retificações sem cláusula temporal não recebem retroatividade presumida.",
+  "fontes": {
+    "1455": {
+      "ato": "Ato Declaratório CST nº 29, de 2 de fevereiro de 1990",
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/1455/visao/original",
+      "sha256": "097e12641b7b697bd3de41b97730e0258915b0ee734718f3155fc9e81abee324",
+      "dou": "Publicado(a) no DOU de 05/02/1990, seção 1, página 2418",
+      "publicacao": "1990-02-05",
+      "segmentos_temporais": []
+    },
+    "1456": {
+      "ato": "Ato Declaratório CST nº 29, de 2 de fevereiro de 1990",
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/1456/visao/original",
+      "sha256": "8bbf5668b784d4aadd345d0b1358e9234aee320eb37424b7e47e09f20cf5bd9d",
+      "dou": "Publicado(a) no DOU de 08/02/1990, seção 1, página 2719",
+      "publicacao": "1990-02-08",
+      "segmentos_temporais": [
+        940223
+      ]
+    },
+    "3069": {
+      "ato": "Ato Declaratório CST nº 219, de 21 de dezembro de 1990",
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/3069/visao/original",
+      "sha256": "8c1e02b60092a4477428e117fffa5945c5be570aa3eaece13f97fde38ee968e0",
+      "dou": "Publicado(a) no DOU de 24/12/1990, seção 1, página 25235",
+      "publicacao": "1990-12-24",
+      "segmentos_temporais": []
+    },
+    "3070": {
+      "ato": "Ato Declaratório CST nº 219, de 21 de dezembro de 1990",
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/3070/visao/original",
+      "sha256": "2e5f17694635d4347a068cfe9a13ff357eaa441b714fccd47b3158a31fc804a0",
+      "dou": "Publicado(a) no DOU de 28/12/1990, seção 1, página 25562",
+      "publicacao": "1990-12-28",
+      "segmentos_temporais": [
+        982766
+      ]
+    },
+    "14175": {
+      "ato": "Instrução Normativa SRF nº 69, de 10 de dezembro de 1996",
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/14175/visao/original",
+      "sha256": "41b0f5c0ffcf4650f29969e7a428c53becc44d3b4cde1b57d81a573c7ea884b1",
+      "dou": "Publicado(a) no DOU de 11/12/1996, seção 1, página 26724",
+      "publicacao": "1996-12-11",
+      "segmentos_temporais": [
+        448787,
+        448787,
+        102823,
+        448811,
+        448814,
+        448820,
+        102844,
+        102856,
+        102857
+      ]
+    },
+    "14331": {
+      "ato": "Instrução Normativa SRF nº 79, de 1º de agosto de 2000",
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/14331/visao/original",
+      "sha256": "19e4a2d472e57593a0fe8df096b0137203eb28a2e7442bc8cc7162477733d5ba",
+      "dou": "Publicado(a) no DOU de 09/08/2000, seção 1 convencional, página 5",
+      "publicacao": "2000-08-09",
+      "segmentos_temporais": [
+        105184,
+        105185,
+        105186
+      ]
+    },
+    "29048": {
+      "ato": "Portaria PGFN nº 644, de 1º de abril de 2009",
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/29048/visao/original",
+      "sha256": "03fb8d7d13fca932415c0ad5ba27f0e692ed8683b88cc757f44a9ba792323664",
+      "dou": "Publicado(a) no DOU de 02/04/2009, seção 1, página 29",
+      "publicacao": "2009-04-02",
+      "segmentos_temporais": [
+        721176,
+        721177,
+        2587857,
+        260177
+      ]
+    },
+    "30324": {
+      "ato": "Portaria PGFN nº 1378, de 16 de outubro de 2009",
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/30324/visao/original",
+      "sha256": "60af0d0ee86049caa3053594cd6b1113b750c11f7346c896847cb58dcbdf69c3",
+      "dou": "Publicado(a) no DOU de 20/10/2009, seção 1, página 16",
+      "publicacao": "2009-10-20",
+      "segmentos_temporais": [
+        268984,
+        727296,
+        727301,
+        268985
+      ]
+    },
+    "57461": {
+      "ato": "Portaria ALF/PGA nº 134, de 17 de outubro de 2014",
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/57461/visao/original",
+      "sha256": "a0684f9ed971891a3fbdfb0e34d16be8c6b1630eeeaecdb625351824f115c218",
+      "dou": "Publicado(a) no DOU de 21/10/2014, seção 1, página 22",
+      "publicacao": "2014-10-21",
+      "segmentos_temporais": [
+        1456967,
+        1456973
+      ]
+    },
+    "57503": {
+      "ato": "Portaria ALF/PGA nº 134, de 17 de outubro de 2014",
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/57503/visao/original",
+      "sha256": "ef23a34a0c2aeb999ea584fa2d97d2e6e78b4b64d7270c8d5f6c83a1bda275fe",
+      "dou": "Publicado(a) no DOU de 22/10/2014, seção 1, página 28",
+      "publicacao": "2014-10-22",
+      "segmentos_temporais": [
+        1457539
+      ]
+    },
+    "104145": {
+      "ato": "Portaria ALF/PGA nº 62, de 4 de outubro de 2019",
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/104145/visao/original",
+      "sha256": "e88ccd23a49e484b5f53f62fd8cb0097b45b010a1ffd5678d4e9b99dcb074145",
+      "dou": "Publicado(a) no DOU de 09/10/2019, seção 1, página 34",
+      "publicacao": "2019-10-09",
+      "segmentos_temporais": [
+        2022609,
+        2022653,
+        2022654,
+        2022655
+      ]
+    },
+    "115775": {
+      "ato": "Portaria SRRF07 nº 20, de 9 de fevereiro de 2021",
+      "dou": "Publicado(a) no DOU de 09/03/2021, seção 1, página 41",
+      "publicacao": "2021-03-09",
+      "sha256": "16f397cd07a470ba66f399c0bd2ee06cd222ca3df754aaf9162cc75ca93b50ee",
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/115775/visao/original"
+    },
+    "116324": {
+      "ato": "Ato Declaratório Executivo DRF/FSA nº 24, de 26 de março de 2021",
+      "dou": "Publicado(a) no DOU de 29/03/2021, seção 1, página 40",
+      "publicacao": "2021-03-29",
+      "sha256": "34ced96d20aee17b1b9b175f1cccf27a9a15adda46d679b642c5af7ae80e03f6",
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/116324/visao/original"
+    },
+    "117960": {
+      "ato": "Portaria SRRF07 nº 75, de 27 de maio de 2021",
+      "dou": "Publicado(a) no DOU de 04/06/2021, seção 1B, página 8",
+      "publicacao": "2021-06-04",
+      "sha256": "9c913323ffb2ec338cbe21653fcf512febecf899c5e660f9e32fba0f66b57269",
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/117960/visao/original"
+    },
+    "118534": {
+      "ato": "Ato Declaratório Executivo DRF/FSA nº 24, de 26 de março de 2021",
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/118534/visao/original",
+      "sha256": "602a92c9f590c1afeccb73dc13343b2e2e6f108836dd89c6220930f95446102e",
+      "dou": "Publicado(a) no DOU de 22/06/2021, seção 1, página 70",
+      "publicacao": "2021-06-22",
+      "segmentos_temporais": [
+        2270174
+      ]
+    },
+    "118538": {
+      "ato": "Portaria SRRF07 nº 89, de 17 de junho de 2021",
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/118538/visao/original",
+      "sha256": "913f54839a3cba9a454491dad7f3d8544d3a7d3687e970d8549b848328c97821",
+      "dou": "Publicado(a) no DOU de 22/06/2021, seção 1, página 71",
+      "publicacao": "2021-06-22",
+      "segmentos_temporais": [
+        2270196,
+        2270200,
+        2270203
+      ]
+    },
+    "119903": {
+      "ato": "Ato Declaratório Executivo DRF/FSA nº 24, de 26 de março de 2021",
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/119903/visao/original",
+      "sha256": "7da05e1b246ec41bdbdeff83c6fa9d2c0d8aadb7761211bd906d0be533b396f6",
+      "dou": "Publicado(a) no DOU de 18/08/2021, seção 1, página 198",
+      "publicacao": "2021-08-18",
+      "segmentos_temporais": [
+        2285091
+      ]
+    },
+    "121383": {
+      "ato": "Portaria SRRF07 nº 217, de 3 de novembro de 2021",
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/121383/visao/original",
+      "sha256": "bcdd602ae0dc69321b7d2a3cb3803336367601647ebf06d9e6c048ed935dc83a",
+      "dou": "Publicado(a) no DOU de 09/11/2021, seção 1, página 18",
+      "publicacao": "2021-11-09",
+      "segmentos_temporais": [
+        2302805,
+        2302807
+      ]
+    },
+    "122420": {
+      "ato": "Portaria SRRF07 nº 256, de 28 de dezembro de 2021",
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/122420/visao/original",
+      "sha256": "4e18f79522da65cddf4159b6cf9d879355b46a0f1d8bb0e63c102843bcb3fca7",
+      "dou": "Publicado(a) no DOU de 29/12/2021, seção 1, página 31",
+      "publicacao": "2021-12-29",
+      "segmentos_temporais": [
+        2316429,
+        2316430
+      ]
+    },
+    "125876": {
+      "ato": "Edital de Transação por Adesão RFB nº 1, de 31 de agosto de 2022",
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/125876/visao/original",
+      "sha256": "24ecab9aabcf26eb773ad1b13529f4052393d977b2f2d4b926704f2c9367e934",
+      "dou": "Publicado(a) no DOU de 01/09/2022, seção 3-A, página 1",
+      "publicacao": "2022-09-01",
+      "segmentos_temporais": [
+        2366394,
+        2366404,
+        2366412,
+        2366427,
+        2366429,
+        2366441,
+        2366446,
+        2366457,
+        2366459,
+        2366463,
+        2366485
+      ]
+    },
+    "125998": {
+      "ato": "Edital de Transação por Adesão RFB nº 1, de 31 de agosto de 2022",
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/125998/visao/original",
+      "sha256": "e126719676bc69fe6d09b13746bb3550ffa60b975c6344de5439ca820b625877",
+      "dou": "Publicado(a) no DOU de 08/09/2022, seção 3, página 41",
+      "publicacao": "2022-09-08",
+      "segmentos_temporais": [
+        2368423
+      ]
+    },
+    "128336": {
+      "ato": "Portaria SRRF07 nº 486, de 30 de dezembro de 2022",
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/128336/visao/original",
+      "sha256": "3f2794fabd1e669ed4a0888fe9c4f1133520f040c48a5bbe987828b109c30c42",
+      "dou": "Publicado(a) no DOU de 11/01/2023, seção 1, página 13",
+      "publicacao": "2023-01-11",
+      "segmentos_temporais": [
+        2406923,
+        2406933,
+        2406936,
+        2406937
+      ]
+    },
+    "130529": {
+      "ato": "Ato Declaratório Executivo ALF/RJO nº 17, de 2 de maio de 2023",
+      "dou": "Publicado(a) no DOU de 05/05/2023, seção 1, página 290",
+      "publicacao": "2023-05-05",
+      "sha256": "244a3c999babadb1a4db9eb1d1cd84b36a0ca6ad9e1d036bde2ca34bc5f241c7",
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/130529/visao/original"
+    },
+    "130785": {
+      "ato": "Ato Declaratório Executivo ALF/RJO nº 17, de 2 de maio de 2023",
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/130785/visao/original",
+      "sha256": "b7084c9ae99a5c7181c9f77f51d4b1af9fb47d61d61085996a61bd00aecc9868",
+      "dou": "Publicado(a) no DOU de 22/05/2023, seção 1, página 53",
+      "publicacao": "2023-05-22",
+      "segmentos_temporais": [
+        2436364
+      ]
+    },
+    "131027": {
+      "ato": "Ato Declaratório Executivo ALF/RJO nº 21, de 22 de maio de 2023",
+      "dou": "Publicado(a) no DOU de 05/06/2023, seção 1, página 231",
+      "publicacao": "2023-06-05",
+      "sha256": "bc525126ab8b08a8b9130fb67a58885496a8508ecc5109c9b2f91ad0a39372b1",
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/131027/visao/original"
+    },
+    "132662": {
+      "ato": "Ato Declaratório Executivo ALF/RJO nº 21, de 22 de maio de 2023",
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/132662/visao/original",
+      "sha256": "ae4a84004e75c07bad5273829515df5efe8ae6983f42a59f02aeb344b66bef6f",
+      "dou": "Publicado(a) no DOU de 11/08/2023, seção 1, página 46",
+      "publicacao": "2023-08-11",
+      "segmentos_temporais": [
+        2457721,
+        2457726,
+        2457731,
+        2457736
+      ]
+    },
+    "134004": {
+      "ato": "Ato Declaratório Executivo SRRF02 nº 21, de 27 de setembro de 2010",
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/134004/visao/original",
+      "sha256": "f2ea7fba08a5c581b4de3dbb09dcea33f61bf2d4ec2307ae9cb75032b9d0e67f",
+      "dou": "Publicado(a) no DOU de 14/10/2010, seção 1, página 28",
+      "publicacao": "2010-10-14",
+      "segmentos_temporais": [
+        2473830,
+        2473831
+      ]
+    },
+    "134005": {
+      "ato": "Ato Declaratório Executivo SRRF02 nº 21, de 27 de setembro de 2010",
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/134005/visao/original",
+      "sha256": "c78e163ef298ad4a5e772ab5e00310109bb7b56b731b29730f0b9420fe371558",
+      "dou": "Publicado(a) no DOU de 19/10/2010, seção 1, página 23",
+      "publicacao": "2010-10-19",
+      "segmentos_temporais": [
+        2473835
+      ]
+    },
+    "135585": {
+      "ato": "Edital de Transação por Adesão PGFN / RFB nº 3, de 27 de dezembro de 2023",
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/135585/visao/original",
+      "sha256": "5a3f6cf15c60e73fc93a6d1cb8e9bcd51367791332a38f7010beddd216304db7",
+      "dou": "Publicado(a) no DOU de 28/12/2023, seção 3, página 138",
+      "publicacao": "2023-12-28",
+      "segmentos_temporais": [
+        2491843,
+        2491845,
+        2491855,
+        2491880,
+        2491886,
+        2491905,
+        2491906,
+        2491917,
+        2491933,
+        2491937,
+        2491941,
+        2491944,
+        2491954,
+        2491956
+      ]
+    },
+    "135690": {
+      "ato": "Edital de Transação por Adesão PGFN / RFB nº 3, de 27 de dezembro de 2023",
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/135690/visao/original",
+      "sha256": "c8b8243c3ce0fb36bc7193ab7e78a06e7fd9c2aae4e422c2df3dda47d9681b11",
+      "dou": "Publicado(a) no DOU de 02/01/2024, seção 3, página 102",
+      "publicacao": "2024-01-02",
+      "segmentos_temporais": [
+        2493565
+      ]
+    },
+    "136995": {
+      "ato": "Portaria SRRF04 nº 644, de 28 de março de 2024",
+      "dou": "Publicado(a) no DOU de 02/04/2024, seção 1, página 35",
+      "publicacao": "2024-04-02",
+      "sha256": "6fdbc19af9fecf53cbbbbe5407dbe7131be6f3d16d4f9d7df7d3c8824124e102",
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/136995/visao/original"
+    },
+    "137112": {
+      "ato": "Portaria IRF/PXR nº 2, de 10 de julho de 2009",
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/137112/visao/original",
+      "sha256": "07c8962d8726519240c6e88e29cfd8e2f8e2bbada44f70530c3a9e45a973a057",
+      "dou": "Publicado(a) no DOU de 22/07/2009, seção 1, página 52",
+      "publicacao": "2009-07-22",
+      "segmentos_temporais": [
+        2510612,
+        2510620,
+        2510667
+      ]
+    },
+    "137418": {
+      "ato": "Portaria IRF/PXR nº 3, de 15 de abril de 2024",
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/137418/visao/original",
+      "sha256": "431ceb5a33a9e1b5617eb708c2f0f65b00611b7520b49bc8288485500ae013fd",
+      "dou": "Publicado(a) no DOU de 17/04/2024, seção 1, página 27",
+      "publicacao": "2024-04-17",
+      "segmentos_temporais": [
+        2515550,
+        2515560
+      ]
+    },
+    "137751": {
+      "ato": "Portaria SRRF04 nº 644, de 28 de março de 2024",
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/137751/visao/original",
+      "sha256": "1e859967e7ca2947b8bf9dbba30f6dcc91f3712679366059e8062e81a3e0ac6f",
+      "dou": "Publicado(a) no DOU de 02/05/2024, seção 1, página 55",
+      "publicacao": "2024-05-02",
+      "segmentos_temporais": [
+        2519707,
+        2519708
+      ]
+    },
+    "138605": {
+      "ato": "Portaria SRRF07 nº 831, de 10 de junho de 2024",
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/138605/visao/original",
+      "sha256": "24556988f053a9a17a14db6b23b9d98f9837072c30c5fc32a983174164611299",
+      "dou": "Publicado(a) no DOU de 12/06/2024, seção 1, página 30",
+      "publicacao": "2024-06-12",
+      "segmentos_temporais": [
+        2531391
+      ]
+    },
+    "139491": {
+      "ato": "Portaria SRRF07 nº 856, de 23 de julho de 2024",
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/139491/visao/original",
+      "sha256": "ad7a2450fe1e18f87824f4dfaa9c4e2b33c64fbb58285d53917529cadeddde60",
+      "dou": "Publicado(a) no DOU de 26/07/2024, seção 1, página 29",
+      "publicacao": "2024-07-26",
+      "segmentos_temporais": [
+        2544987,
+        2544997,
+        2544998
+      ]
+    },
+    "139536": {
+      "ato": "Portaria RFB nº 444, de 30 de julho de 2024",
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/139536/visao/original",
+      "sha256": "ee24c6e6777c7613d7f2e5764ac42088be3d4f34cd929dbc190f78af6482dffa",
+      "dou": "Publicado(a) no DOU de 31/07/2024, seção 1, página 50",
+      "publicacao": "2024-07-31",
+      "segmentos_temporais": [
+        2545405,
+        2545406,
+        2545407
+      ]
+    },
+    "139592": {
+      "ato": "Edital de Transação por Adesão RFB nº 1, de 18 de março de 2024",
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/139592/visao/original",
+      "sha256": "3f8a5b894a8fdd58f5983089a296838c9fc69720ab684ff903c1de6e2602d59e",
+      "dou": "Publicado(a) no DOU de 19/03/2024, seção 3, página 76",
+      "publicacao": "2024-03-19",
+      "segmentos_temporais": [
+        2546077,
+        2546085,
+        2546096,
+        2546100,
+        2546123,
+        2546124,
+        2546136,
+        2546138,
+        2546139,
+        2546154,
+        2546155
+      ]
+    },
+    "140599": {
+      "ato": "Portaria SRRF02 nº 685, de 17 de setembro de 2024",
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/140599/visao/original",
+      "sha256": "831b8a8dd7ac11f939e602f0eb4e0c33259dbbe755a9389e1ffc6de90b0884c8",
+      "dou": "Publicado(a) no DOU de 20/09/2024, seção 1, página 75",
+      "publicacao": "2024-09-20"
+    },
+    "140634": {
+      "ato": "Portaria de Pessoal SRRF02 nº 688, de 20 de setembro de 2024",
+      "dou": "Publicado(a) no DOU de 23/09/2024, seção 2, página 46",
+      "publicacao": "2024-09-23",
+      "sha256": "0a3096cf7208b6f0ebd0b4692e211ecc89f1096f1acb5b70adb56dfb73422a61",
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/140634/visao/original"
+    },
+    "140682": {
+      "ato": "Portaria SRRF02 nº 688, de 20 de setembro de 2024",
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/140682/visao/original",
+      "sha256": "5ccdab5bd97e570d99ca94cae05fd30f2493ad4f9768c7db3ab13c6a010f71dd",
+      "dou": "Publicado(a) no DOU de 25/09/2024, seção 1, página 35",
+      "publicacao": "2024-09-25",
+      "segmentos_temporais": [
+        2562605
+      ]
+    },
+    "141066": {
+      "ato": "Ato Declaratório Executivo SRRF02 nº 13, de 10 de outubro de 2024",
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/141066/visao/original",
+      "sha256": "1c26189e210688472bdc184abcaa1457e40d7a1b93b5e3e20653334b114e34b3",
+      "dou": "Publicado(a) no DOU de 14/10/2024, seção 1, página 67",
+      "publicacao": "2024-10-14",
+      "segmentos_temporais": [
+        2569806,
+        2569812
+      ]
+    },
+    "142230": {
+      "ato": "Portaria Codar nº 65, de 24 de dezembro de 2024",
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/142230/visao/original",
+      "sha256": "ab32b510648d031eb6aa84d3375696acdaaae4c531e06325856882bf3dc32b7b",
+      "dou": "Publicado(a) no DOU de 26/12/2024, seção 1, página 21",
+      "publicacao": "2024-12-26",
+      "segmentos_temporais": [
+        2583792,
+        2583793,
+        2583794
+      ]
+    },
+    "142251": {
+      "ato": "Portaria Codar nº 51, de 3 de julho de 2024",
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/142251/visao/original",
+      "sha256": "69b68fcf566258f7b92c78915b5992063c07051840568093e3f500941b82e0f2",
+      "dou": "Publicado(a) no DOU de 05/07/2024, seção 2, página 47",
+      "publicacao": "2024-07-05",
+      "segmentos_temporais": [
+        2584182,
+        2584183
+      ]
+    },
+    "142415": {
+      "ato": "Portaria PGFN nº 367, de 8 de maio de 2014",
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/142415/visao/original",
+      "sha256": "c3dab1654896266df29a283aad66455a699bb7f23c084c60ac2bbb754fd2c106",
+      "dou": "Publicado(a) no DOU de 12/05/2014, seção 1, página 14",
+      "publicacao": "2014-05-12",
+      "segmentos_temporais": [
+        2587770,
+        2587772
+      ]
+    },
+    "142514": {
+      "ato": "Portaria ALF/PGA nº 30, de 26 de junho de 2012",
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/142514/visao/original",
+      "sha256": "45b69ddd6e86518621d7033df5c74c4aaa582267e4c1fd3f190b997dbc12b012",
+      "dou": "Publicado(a) no DOU de 28/06/2012, seção 1, página 170",
+      "publicacao": "2012-06-28",
+      "segmentos_temporais": [
+        2589208,
+        2589222,
+        2589224,
+        2589227,
+        2589229
+      ]
+    },
+    "142515": {
+      "ato": "Portaria ALF/PGA nº 30, de 26 de junho de 2012",
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/142515/visao/original",
+      "sha256": "1a2560fe5628e2b4d18acc68ae9715ba109134df9d6168c531e5f22c9aeaff70",
+      "dou": "Publicado(a) no DOU de 04/07/2012, seção 1, página 38",
+      "publicacao": "2012-07-04",
+      "segmentos_temporais": [
+        2589234
+      ]
+    },
+    "142516": {
+      "ato": "Portaria ALF/PGA nº 40, de 3 de setembro de 2012",
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/142516/visao/original",
+      "sha256": "92d38c10303d9fdd3aaf5344f7554102323813c61ed43d3fd66b0e4118dfc07f",
+      "dou": "Publicado(a) no DOU de 04/09/2012, seção 1, página 119",
+      "publicacao": "2012-09-04",
+      "segmentos_temporais": [
+        2589237,
+        2589242
+      ]
+    },
+    "142517": {
+      "ato": "Portaria ALF/PGA nº 62, de 4 de outubro de 2019",
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/142517/visao/original",
+      "sha256": "eb4bd62337bb6b6521709474449aa61a8e90fe22d4cb5893f158d3a7ae63b66e",
+      "dou": "Publicado(a) no DOU de 11/10/2019, seção 1, página 24",
+      "publicacao": "2019-10-11",
+      "segmentos_temporais": [
+        2589246,
+        2589290,
+        2589291,
+        2589292
+      ]
+    },
+    "143600": {
+      "ato": "Ato Declaratório CST nº 172, de 15 de setembro de 1989",
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/143600/visao/original",
+      "sha256": "6ca5e0774ae0ea06e264e5c62f345395c7c0fa8bd7053c925bd8c666fb3e774c",
+      "dou": "Publicado(a) no DOU de 29/09/1989, seção 1, página 17466",
+      "publicacao": "1989-09-29",
+      "segmentos_temporais": [
+        2602889
+      ]
+    },
+    "143601": {
+      "ato": "Ato Declaratório CST nº 174, de 22 de setembro de 1989",
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/143601/visao/original",
+      "sha256": "833edbfbf1e43bba16590580a1bd6c63a322310d25336d654e5da2fbcadc328e",
+      "dou": "Publicado(a) no DOU de 29/09/1989, seção 1, página 17466",
+      "publicacao": "1989-09-29",
+      "segmentos_temporais": [
+        2602891
+      ]
+    },
+    "143602": {
+      "ato": "Ato Declaratório CST nº 172, de 15 de setembro de 1989",
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/143602/visao/original",
+      "sha256": "7b47d2c779e32547fbd82470a82811800d27af9cf516cd7ee5d526de4f72afbf",
+      "dou": "Publicado(a) no DOU de 18/09/1989, seção 1, página 16497",
+      "publicacao": "1989-09-18",
+      "segmentos_temporais": []
+    },
+    "143603": {
+      "ato": "Ato Declaratório CST nº 174, de 22 de setembro de 1989",
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/143603/visao/original",
+      "sha256": "0df4fa022882a1d1a7f84b29040e7597bd9e6b46fd63eaf4d649219b6b3adb3e",
+      "dou": "Publicado(a) no DOU de 25/09/1989, seção 1, página 17103",
+      "publicacao": "1989-09-25",
+      "segmentos_temporais": []
+    },
+    "144513": {
+      "ato": "Portaria Codar nº 213, de 3 de junho de 2025",
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/144513/visao/original",
+      "sha256": "e98a694e18394f96ba248633058707d34287792a845023fbc9a19829be32431b",
+      "dou": "Publicado(a) no DOU de 04/06/2025, seção 2, página 41",
+      "publicacao": "2025-06-04",
+      "segmentos_temporais": [
+        2614681,
+        2614682,
+        2614683
+      ]
+    },
+    "151020": {
+      "ato": "Portaria Codar nº 307, de 11 de maio de 2026",
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/151020/visao/original",
+      "sha256": "1967fd62272b00f6531766b94472b3d7aece02fd56f474f69594b2653ba80c59",
+      "dou": "Publicado(a) no DOU de 12/05/2026, seção 1, página 48",
+      "publicacao": "2026-05-12",
+      "segmentos_temporais": [
+        2698750,
+        2698751
+      ]
+    },
+    "153777": {
+      "ato": "Portaria Codar nº 364, de 24 de setembro de 2026",
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/153777/visao/original",
+      "sha256": "ece10173f6f41b15d891f56b71da34e468ffb67615e5305cef964d3c784eb077",
+      "dou": "Publicado(a) no DOU de 25/09/2026, seção 1-B, página 4",
+      "publicacao": "2026-09-25",
+      "segmentos_temporais": [
+        2737287,
+        2737288,
+        2737289
+      ]
+    },
+    "154181": {
+      "ato": "Portaria SRRF07 nº 1216, de 16 de outubro de 2026",
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/154181/visao/original",
+      "sha256": "f7706f864389bc0c6296beebbc60842df654184b80e5bb46c9c5b83cdd07ed48",
+      "dou": "Publicado(a) no DOU de 21/10/2026, seção 1, página 36",
+      "publicacao": "2026-10-21",
+      "segmentos_temporais": [
+        2742539,
+        2742540
+      ]
+    }
+  },
+  "eventos": [
+    {
+      "id_base": 1455,
+      "id_evento": 1456,
+      "dispositivos": [
+        "Período do AD CST 29"
+      ],
+      "publicacao": "1990-02-08",
+      "inicio_comando": null,
+      "alcance": "30/01 a 05/02/1990",
+      "tipo": "retificacao",
+      "efeito_temporal": "sem termo expresso"
+    },
+    {
+      "id_base": 3069,
+      "id_evento": 3070,
+      "dispositivos": [
+        "Período do AD CST 219"
+      ],
+      "publicacao": "1990-12-28",
+      "inicio_comando": null,
+      "alcance": "18 a 24/12/1990",
+      "tipo": "retificacao",
+      "efeito_temporal": "sem termo expresso"
+    },
+    {
+      "id_base": 57461,
+      "id_evento": 57503,
+      "dispositivos": [
+        "Preâmbulo"
+      ],
+      "publicacao": "2014-10-22",
+      "inicio_comando": null,
+      "alcance": "Fundamento de competência",
+      "tipo": "retificacao",
+      "efeito_temporal": "sem termo expresso"
+    },
+    {
+      "id_base": 125876,
+      "id_evento": 125998,
+      "dispositivos": [
+        "Anexos I e II, item 2, I"
+      ],
+      "publicacao": "2022-09-08",
+      "inicio_comando": null,
+      "alcance": "Entrada de 12%, valor por extenso corrigido",
+      "tipo": "retificacao",
+      "efeito_temporal": "sem termo expresso"
+    },
+    {
+      "id_base": 134004,
+      "id_evento": 134005,
+      "dispositivos": [
+        "Art. 4º"
+      ],
+      "publicacao": "2010-10-19",
+      "inicio_comando": null,
+      "alcance": "Código do recinto corrigido para 2.91.15.01-9",
+      "tipo": "retificacao",
+      "efeito_temporal": "sem termo expresso"
+    },
+    {
+      "id_base": 135585,
+      "id_evento": 135690,
+      "dispositivos": [
+        "Anexo II"
+      ],
+      "publicacao": "2024-01-02",
+      "inicio_comando": null,
+      "alcance": "Entrada mínima de 6%. Parcelamento remete ao item 3.2",
+      "tipo": "retificacao",
+      "efeito_temporal": "sem termo expresso"
+    },
+    {
+      "id_base": 142514,
+      "id_evento": 142515,
+      "dispositivos": [
+        "Art. 6º, II e V"
+      ],
+      "publicacao": "2012-07-04",
+      "inicio_comando": null,
+      "alcance": "Redistribuição das áreas e dos acessos",
+      "tipo": "retificacao",
+      "efeito_temporal": "sem termo expresso"
+    },
+    {
+      "id_base": 143602,
+      "id_evento": 143600,
+      "dispositivos": [
+        "Período do AD CST 172"
+      ],
+      "publicacao": "1989-09-29",
+      "inicio_comando": null,
+      "alcance": "12 a 18/09/1989",
+      "tipo": "retificacao",
+      "efeito_temporal": "sem termo expresso"
+    },
+    {
+      "id_base": 143603,
+      "id_evento": 143601,
+      "dispositivos": [
+        "Período e coeficiente do AD CST 174"
+      ],
+      "publicacao": "1989-09-29",
+      "inicio_comando": null,
+      "alcance": "19 a 25/09/1989. Coeficiente de 19/09 corrigido para 3,1445",
+      "tipo": "retificacao",
+      "efeito_temporal": "sem termo expresso"
+    },
+    {
+      "id_base": 116324,
+      "id_evento": 118534,
+      "dispositivos": [
+        "Art. 1º"
+      ],
+      "publicacao": "2021-06-22",
+      "inicio_comando": null,
+      "alcance": "Identificação do projeto Cristalândia III",
+      "tipo": "retificacao",
+      "efeito_temporal": "sem termo expresso"
+    },
+    {
+      "id_base": 116324,
+      "id_evento": 119903,
+      "dispositivos": [
+        "Art. 1º"
+      ],
+      "publicacao": "2021-08-18",
+      "inicio_comando": null,
+      "alcance": "Identificação cadastral da pessoa jurídica",
+      "tipo": "retificacao",
+      "efeito_temporal": "sem termo expresso"
+    },
+    {
+      "id_base": 130529,
+      "id_evento": 130785,
+      "dispositivos": [
+        "Art. 1º"
+      ],
+      "publicacao": "2023-05-22",
+      "inicio_comando": null,
+      "alcance": "Nome indicado no ato individual",
+      "tipo": "retificacao",
+      "efeito_temporal": "sem termo expresso"
+    },
+    {
+      "id_base": 131027,
+      "id_evento": 132662,
+      "dispositivos": [
+        "Ementa e arts. 1º a 3º"
+      ],
+      "publicacao": "2023-08-11",
+      "inicio_comando": null,
+      "alcance": "Identificação e alcance da habilitação",
+      "tipo": "retificacao",
+      "efeito_temporal": "sem termo expresso"
+    },
+    {
+      "id_base": 29048,
+      "id_evento": 30324,
+      "dispositivos": [
+        "Art. 2º, III a VI e §§ 1º, 3º a 6º"
+      ],
+      "publicacao": "2009-10-20",
+      "inicio_comando": "2009-10-20",
+      "alcance": "Carta de fiança. O § 3º trata do prazo alternativo e renovação. Confrontar com a numeração de 2014."
+    },
+    {
+      "id_base": 29048,
+      "id_evento": 142415,
+      "dispositivos": [
+        "Art. 2º, § 3º"
+      ],
+      "publicacao": "2014-05-12",
+      "inicio_comando": "2014-05-12",
+      "alcance": "Certidão do BCB válida por até 30 dias da emissão. Mesmo número de parágrafo usado em 2009 com conteúdo diferente. Não substituir automaticamente.",
+      "consolidacao": "pendente"
+    },
+    {
+      "id_base": 134004,
+      "id_evento": 141066,
+      "dispositivos": [
+        "Arts. 1º e 2º"
+      ],
+      "publicacao": "2024-10-14",
+      "inicio_comando": "2024-10-14",
+      "alcance": "Alfandegamento e jurisdição do Porto de Belém"
+    },
+    {
+      "id_base": 137112,
+      "id_evento": 137418,
+      "dispositivos": [
+        "Arts. 9º, 30 e 32-A"
+      ],
+      "publicacao": "2024-04-17",
+      "inicio_comando": "2024-04-17",
+      "alcance": "Regulamento de Porto Xavier. O termo do alterador difere do início do ato-base."
+    },
+    {
+      "id_base": 139592,
+      "id_evento": 139536,
+      "dispositivos": [
+        "Item 4.1"
+      ],
+      "publicacao": "2024-07-31",
+      "inicio_comando": "2024-07-31",
+      "alcance": "Adesão ao Litígio Zero. Horário de Brasília. Prazo do edital, sem extrapolar a outras transações.",
+      "prazo_original": "2024-07-31T23:59:59-03:00",
+      "prazo_prorrogado": "2024-10-31T18:59:59-03:00"
+    },
+    {
+      "id_base": 142251,
+      "id_evento": 142230,
+      "dispositivos": [
+        "Art. 4º sobre o art. 6º da Portaria 51",
+        "Art. 6º da Portaria 65"
+      ],
+      "publicacao": "2024-12-26",
+      "inicio_comando": "2025-01-01",
+      "alcance": "Equipes de auditoria e execução, prazos distintos com mesma data.",
+      "ate": "2025-06-30"
+    },
+    {
+      "id_base": 142251,
+      "id_evento": 144513,
+      "dispositivos": [
+        "Art. 1º sobre a Portaria 51",
+        "Art. 2º sobre a Portaria 65",
+        "Art. 3º"
+      ],
+      "publicacao": "2025-06-04",
+      "inicio_comando": "2025-07-01",
+      "alcance": "Prorroga os dois prazos.",
+      "ate": "2025-12-31"
+    },
+    {
+      "id_base": 142230,
+      "id_evento": 151020,
+      "dispositivos": [
+        "Arts. 1º e 2º"
+      ],
+      "publicacao": "2026-05-12",
+      "inicio_comando": "2026-07-01",
+      "alcance": "Somente Portaria 65. Não cobre a equipe da Portaria 51.",
+      "ate": "2026-12-31"
+    },
+    {
+      "id_base": 142251,
+      "id_evento": 153777,
+      "dispositivos": [
+        "Art. 6º da Portaria 51",
+        "Arts. 1º a 3º da Portaria 364"
+      ],
+      "publicacao": "2026-09-25",
+      "inicio_comando": "2026-09-25",
+      "alcance": "Termo final condicionado à conclusão dos trabalhos. Sem prova da conclusão nem de continuidade anterior.",
+      "fim_condicional": "conclusão dos trabalhos",
+      "fim_comprovado": null
+    },
+    {
+      "id_base": 142514,
+      "id_evento": 142516,
+      "dispositivos": [
+        "Art. 7º, § 1º-A",
+        "Art. 8º, § 1º"
+      ],
+      "publicacao": "2012-09-04",
+      "inicio_comando": "2012-09-04",
+      "alcance": "Controle de acesso em Paranaguá."
+    },
+    {
+      "id_base": 142514,
+      "id_evento": 57461,
+      "dispositivos": [
+        "Art. 6º, I e IV"
+      ],
+      "publicacao": "2014-10-21",
+      "inicio_comando": "2014-11-17",
+      "alcance": "Entrada diferida em relação à publicação de 21/10/2014."
+    },
+    {
+      "id_base": 142514,
+      "id_evento": 142517,
+      "dispositivos": [
+        "Arts. 1º a 5º, 7º a 9º e 15",
+        "Revogação do art. 9º, § 2º"
+      ],
+      "publicacao": "2019-10-11",
+      "inicio_comando": "2019-10-09",
+      "alcance": "Ver portaria-62.json. Primeira publicação com dois arts. 3º. A republicação renumerou a cláusula de vigência.",
+      "primeira_fonte": 104145,
+      "adequacao_ate": "2019-11-30"
+    },
+    {
+      "id_base": 115775,
+      "id_evento": 122420,
+      "dispositivos": [
+        "Arts. 1º a 4º da Portaria 20"
+      ],
+      "publicacao": "2021-12-29",
+      "inicio_comando": "2021-12-29",
+      "alcance": "Prorrogação das transferências de competência.",
+      "ate": "2022-12-31"
+    },
+    {
+      "id_base": 115775,
+      "id_evento": 128336,
+      "dispositivos": [
+        "Art. 1º sobre arts. 1º, 2º e 4º",
+        "Art. 2º, I e II",
+        "Arts. 3º e 4º"
+      ],
+      "publicacao": "2023-01-11",
+      "inicio_comando": "2023-01-11",
+      "alcance": "Revoga o art. 3º da Portaria 20 e a Portaria 256. Convalida atos praticados com base na Portaria 486 até sua publicação. Não aplicar o prazo dos arts. 1º e 2º ao art. 4º.",
+      "prazo_arts_1_2": "2023-12-31"
+    },
+    {
+      "id_base": 115775,
+      "id_evento": 139491,
+      "dispositivos": [
+        "Arts. 1º, 2º e 4º da Portaria 20",
+        "Art. 2º da Portaria 856"
+      ],
+      "publicacao": "2024-07-26",
+      "inicio_comando": "2024-07-26",
+      "alcance": "Competências dos arts. 1º e 2º temporárias. Art. 4º sem o mesmo limite expresso. Convalidação de atos praticados com base na Portaria 856 até sua publicação.",
+      "prazo_arts_1_2": "2024-12-31"
+    },
+    {
+      "id_base": 117960,
+      "id_evento": 118538,
+      "dispositivos": [
+        "Art. 1º, Anexo Único",
+        "Art. 2º"
+      ],
+      "publicacao": "2021-06-22",
+      "inicio_comando": "2021-06-22",
+      "alcance": "Alteração do anexo da Portaria 75. Preservação dos efeitos dos atos praticados durante a vigência das portarias revogadas."
+    },
+    {
+      "id_base": 117960,
+      "id_evento": 121383,
+      "dispositivos": [
+        "Art. 3º, XIII"
+      ],
+      "publicacao": "2021-11-09",
+      "inicio_comando": "2021-11-09",
+      "alcance": "Representações fiscais para fins penais."
+    },
+    {
+      "id_base": 117960,
+      "id_evento": 138605,
+      "dispositivos": [
+        "Art. 1º, Anexo Único",
+        "Art. 2º"
+      ],
+      "publicacao": "2024-06-12",
+      "inicio_comando": "2024-06-12",
+      "alcance": "Nova redação do anexo da Portaria 75."
+    },
+    {
+      "id_base": 117960,
+      "id_evento": 154181,
+      "dispositivos": [
+        "Art. 1º, Anexo Único",
+        "Art. 2º"
+      ],
+      "publicacao": "2026-10-21",
+      "inicio_comando": "2026-10-21",
+      "alcance": "Nova redação do anexo da Portaria 75."
+    },
+    {
+      "id_base": 136995,
+      "id_evento": 137751,
+      "dispositivos": [
+        "Arts. 6º e 7º"
+      ],
+      "publicacao": "2024-05-02",
+      "inicio_comando": "2024-04-02",
+      "alcance": "Republicação da Portaria 644. Revogação da Portaria 232 já identificada na primeira publicação."
+    },
+    {
+      "id_base": 140634,
+      "id_evento": 140682,
+      "dispositivos": [
+        "Art. 1º"
+      ],
+      "publicacao": "2024-09-25",
+      "inicio_comando": null,
+      "alcance": "Ambas as publicações da Portaria 688 revogam a 685 antes da data prevista no art. 5º desta. A de 25/09 cita edição 18, mas o cabeçalho de 20/09 comprova edição 183. Sem cláusula temporal expressa na 688, manter a cadeia em revisão.",
+      "ato_afetado": 140599,
+      "primeira_publicacao": "2024-09-23",
+      "inicio_previsto_ato_afetado": "2024-10-01"
+    }
+  ],
+  "atos_base": [
+    {
+      "id": 137112,
+      "dispositivo": "Art. 41",
+      "inicio": "2009-07-22",
+      "inicio_cadastral": "2024-04-04",
+      "alteracao": 137418,
+      "confronto": "74 de 74 segmentos não omitidos da visão original localizados no DOU de 22/07/2009, pp. 52 e 53. Os 5 segmentos omitidos nessa visão correspondem à alteração publicada em 17/04/2024, p. 27. Comparação alfanumérica com º equiparado a o. Preservar data cadastral separada."
+    },
+    {
+      "id": 142251,
+      "dispositivo": "Art. 6º",
+      "inicio": "2024-07-05",
+      "ate_original": "2024-12-31"
+    },
+    {
+      "id": 29048,
+      "dispositivo": "Art. 6º",
+      "inicio": "2009-04-02"
+    },
+    {
+      "id": 134004,
+      "dispositivo": "Art. 8º",
+      "inicio": "2010-10-14"
+    },
+    {
+      "id": 142514,
+      "dispositivo": "Art. 16",
+      "inicio": "2012-06-28"
+    }
+  ],
+  "pendencias": [
+    "Portaria Codar 51. Intervalo de 01/01 a 24/09/2026 e conclusão dos trabalhos.",
+    "Portaria Codar 65. Intervalo de 01/01 a 30/06/2026.",
+    "Portaria PGFN 644. Conflito de numeração no art. 2º, § 3º.",
+    "Portaria SRRF02 688. Sem termo expresso no comando consultado. Não propagar automaticamente as revogações previstas no art. 4º da Portaria 685.",
+    "Retificações. Não presumir retroatividade a partir da data de publicação."
+  ],
+  "anexos": [
+    {
+      "id_evento": 118538,
+      "id": 61439,
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/118538/anexo/61439",
+      "bytes": 28475,
+      "sha256": "8b5346de3d9ac80465d192ff7612f5174f4002778313aa94bc30654e07829bd6",
+      "equipes": [
+        [
+          "Equipe de Contencioso Administrativo de Lançamento de Ofício (Ecoa-Contof)",
+          "DRF - Vitória"
+        ],
+        [
+          "Equipe de Contencioso Administrativo de Lançamento Eletrônico (Ecoa-Contelet)",
+          "DRF - Nova Iguaçu"
+        ],
+        [
+          "Equipe de Contencioso Administrativo de Controle e Acompanhamento de Representações Fiscais para Fins Penais (Ecoa-RFFP)",
+          "DRF - Nova Iguaçu"
+        ],
+        [
+          "Equipe de Contencioso Judicial de Informações Judiciais (Ecoj-Infoms)",
+          "DRF - Rio de Janeiro II"
+        ],
+        [
+          "Equipe de Contencioso Judicial de Controle do Crédito Tributário Sub Judice (Ecoj-Ctsj)",
+          "DRF - Rio de Janeiro I"
+        ],
+        [
+          "Equipe de Contencioso Judicial de Auditoria Interna do Crédito Tributário Sub Judice (Ecoj-Audisj)",
+          "DRF - Rio de Janeiro I"
+        ],
+        [
+          "Equipe de Revisão do Crédito Tributário Fazendário (Eqrev-Revfaz)",
+          "DRF - Rio de Janeiro I"
+        ],
+        [
+          "Equipe de Revisão do Crédito Tributário Previdenciário (Eqrev-Revprev)",
+          "DRF - Vitória"
+        ],
+        [
+          "Equipe de Revisão do Crédito Tributário por Alegação de Pagamento (Eqrev-Revpag)",
+          "DRF - Niterói"
+        ],
+        [
+          "Equipe de Parcelamento Responsável por Demandas Externas e Gerenciamento de Cobrança de Parcelamento (Eqpar-Parcjud)",
+          "DRF - Rio de Janeiro I"
+        ],
+        [
+          "Equipe de Parcelamento Convencional e do Simples Nacional (Eqpar-Parconv)",
+          "DRF - Rio de Janeiro I"
+        ],
+        [
+          "Equipe de Parcelamentos Especiais (Eqpar-Parcesp)",
+          "DRF - Rio de Janeiro II"
+        ],
+        [
+          "Equipe de Cobrança do Crédito Tributário I (Ecob-Cob1)",
+          "DRF - Rio de Janeiro I"
+        ],
+        [
+          "Equipe de Cobrança do Crédito Tributário II (Ecob-Cob2)",
+          "DRF - Rio de Janeiro II"
+        ],
+        [
+          "Equipe de Cobrança do Crédito Tributário Especial (Ecob-CAE)",
+          "DRF - Rio de Janeiro I"
+        ],
+        [
+          "Equipe de Obrigações Acessórias (Eobac)",
+          "DRF - Rio de Janeiro II"
+        ],
+        [
+          "Equipe de Garantia do Crédito Tributário (Egar)",
+          "DRF - Rio de Janeiro II"
+        ],
+        [
+          "Equipe de Execução do Direito Creditório de Compensação a Pedido (Eqcre-Comp)",
+          "DRF - Niterói"
+        ],
+        [
+          "Equipe de Execução do Direito Creditório de Contencioso (Eqcre-Contper)",
+          "DRF - Niterói"
+        ],
+        [
+          "Equipe de Execução do Direito Creditório de Restituição de Pessoa Física (Eqcre-Restpf)",
+          "DRF - Rio de Janeiro I"
+        ],
+        [
+          "Equipe de Execução do Direito Creditório de Restituição de Pessoa Jurídica (Eqcre-Restpj)",
+          "DRF - Vitória"
+        ],
+        [
+          "Equipe de Auditoria do Direito Creditório de PIS e COFINS (Eqaud-PIS/COFINS)",
+          "DRF - Rio de Janeiro II"
+        ],
+        [
+          "Equipe de Auditoria do Direito Creditório de IPI (Eqaud-IPI)",
+          "DRF - Rio de Janeiro II"
+        ],
+        [
+          "Equipe de Auditoria do Direito Creditório de IRPJ e CSLL (Eqaud-IRPJ/CSLL)",
+          "DRF - Vitória"
+        ],
+        [
+          "Equipe de Auditoria do Direito Creditório do SIMPLES (Eqaud-SIMPLES)",
+          "DRF - Vitória"
+        ],
+        [
+          "Equipe de Auditoria do Direito Creditório de Compensação de Crédito Previdenciário (Eqaud-Compprev)",
+          "DRF - Niterói"
+        ],
+        [
+          "Equipe de Auditoria do Direito Creditório de Restituição de Crédito Previdenciário (Eqaud-Restprev)",
+          "DRF - Rio de Janeiro I"
+        ],
+        [
+          "Equipe de Auditoria do Direito Creditório dos Créditos de IRPF (Eqaud-IRPF)",
+          "DRF - Nova Iguaçu"
+        ],
+        [
+          "Equipe de Auditoria do Direito Creditório dos Demais Tributos Fazendários (Eqaud-Demfaz)",
+          "DRF - Nova Iguaçu"
+        ],
+        [
+          "Equipe de Benefícios Fiscais e Regimes Especiais de Tributação (Eben)",
+          "DRF - Niterói"
+        ],
+        [
+          "Equipe de Cadastros (Ecad)",
+          "DRF - Rio de Janeiro I"
+        ],
+        [
+          "Equipe de Órgãos do Poder Público (Eopp)",
+          "DRF - Rio de Janeiro I"
+        ]
+      ]
+    },
+    {
+      "id_evento": 138605,
+      "id": 74301,
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/138605/anexo/74301",
+      "bytes": 12750,
+      "sha256": "d00f3c73767d58427bf2b6a84bfba3437b58beebec1690b7ecd62bf7391d46a2",
+      "equipes": [
+        [
+          "Equipe de Contencioso Administrativo (Ecoa-Contad)",
+          "DRF - Vitória"
+        ],
+        [
+          "Equipe de Contencioso Administrativo de Controle e Acompanhamento de Representações Fiscais para Fins Penais (Ecoa-RFFP)",
+          "DRF - Vitória"
+        ],
+        [
+          "Equipe de Contencioso Judicial de Informações Judiciais (Ecoj-Infoms)",
+          "DRF - Rio de Janeiro II"
+        ],
+        [
+          "Equipe de Contencioso Judicial de Controle do Crédito Tributário Sub Judice (Ecoj-Ctsj)",
+          "DRF - Nova Iguaçu"
+        ],
+        [
+          "Equipe de Contencioso Judicial de Auditoria Interna do Crédito Tributário Sub Judice (Ecoj-Audisj)",
+          "DRF - Nova Iguaçu"
+        ],
+        [
+          "Equipe de Revisão do Crédito Tributário Fazendário (Eqrev-Revfaz)",
+          "DRF - Nova Iguaçu"
+        ],
+        [
+          "Equipe de Revisão do Crédito Tributário Previdenciário (Eqrev-Revprev)",
+          "DRF - Nova Iguaçu"
+        ],
+        [
+          "Equipe de Revisão do Crédito Tributário por Alegação de Pagamento (Eqrev-Revpag)",
+          "DRF - Nova Iguaçu"
+        ],
+        [
+          "Equipe de Parcelamento Responsável por Demandas Externas e Gerenciamento de Cobrança de Parcelamento (Eqpar-Parcjud)",
+          "DRF - Rio de Janeiro I"
+        ],
+        [
+          "Equipe de Parcelamento Convencional e do Simples Nacional (Eqpar-Parconv)",
+          "DRF - Rio de Janeiro I"
+        ],
+        [
+          "Equipe de Parcelamentos Especiais (Eqpar-Parcesp)",
+          "DRF - Rio de Janeiro I"
+        ],
+        [
+          "Equipe de Cobrança do Crédito Tributário Convencional (Ecob-Cob)",
+          "DRF - Rio de Janeiro I"
+        ],
+        [
+          "Equipe de Cobrança do Crédito Tributário Especial (Ecob-CAE)",
+          "DRF - Rio de Janeiro I"
+        ],
+        [
+          "Equipe Nacional de Transação de Créditos Tributários (Enat)",
+          "DRF - Rio de Janeiro I"
+        ],
+        [
+          "Equipe de Operacionalização da Transação de Créditos Tributários (Enot)",
+          "DRF - Rio de Janeiro I"
+        ],
+        [
+          "Equipe de Obrigações Acessórias (Eobac)",
+          "DRF - Rio de Janeiro II"
+        ],
+        [
+          "Equipe de Garantia do Crédito Tributário (Egar)",
+          "DRF - Rio de Janeiro I"
+        ],
+        [
+          "Equipe de Execução do Direito Creditório de Compensação a Pedido (Eqcre-Comp)",
+          "DRF - Niterói"
+        ],
+        [
+          "Equipe de Execução do Direito Creditório de Contencioso (Eqcre-Contper)",
+          "DRF - Niterói"
+        ],
+        [
+          "Equipe de Execução do Direito Creditório de Restituição de Pessoa Física (Eqcre-Restpf)",
+          "DRF - Niterói"
+        ],
+        [
+          "Equipe de Execução do Direito Creditório de Restituição de Pessoa Jurídica (Eqcre-Restpj)",
+          "DRF - Niterói"
+        ],
+        [
+          "Equipe de Auditoria do Direito Creditório de PIS e COFINS (Eqaud-PIS/COFINS)",
+          "DRF - Niterói"
+        ],
+        [
+          "Equipe de Auditoria do Direito Creditório de IPI (Eqaud-IPI)",
+          "DRF - Niterói"
+        ],
+        [
+          "Equipe de Auditoria do Direito Creditório de IRPJ e CSLL (Eqaud-IRPJ/CSLL)",
+          "DRF - Niterói"
+        ],
+        [
+          "Equipe de Auditoria do Direito Creditório do SIMPLES (Eqaud-SIMPLES)",
+          "DRF - Niterói"
+        ],
+        [
+          "Equipe de Auditoria do Direito Creditório de Compensação de Crédito Previdenciário (Eqaud-Compprev)",
+          "DRF - Niterói"
+        ],
+        [
+          "Equipe de Auditoria do Direito Creditório de Restituição de Crédito Previdenciário (Eqaud-Restprev)",
+          "DRF - Niterói"
+        ],
+        [
+          "Equipe de Auditoria do Direito Creditório dos Créditos de IRPF (Eqaud-IRPF)",
+          "DRF - Niterói"
+        ],
+        [
+          "Equipe de Auditoria do Direito Creditório dos Demais Tributos Fazendários (Eqaud-Demfaz)",
+          "DRF - Niterói"
+        ],
+        [
+          "Equipe de Cadastros (Ecad)",
+          "DRF - Rio de Janeiro I"
+        ],
+        [
+          "Equipe de Órgãos do Poder Público (Eopp)",
+          "DRF - Rio de Janeiro I"
+        ]
+      ]
+    },
+    {
+      "id_evento": 154181,
+      "id": 86935,
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/154181/anexo/86935",
+      "bytes": 11981,
+      "sha256": "5a653eb19fbf7f7ba7b76c51b1cfe97f183b7e90dba06ef4a538ab9c04ca2412",
+      "equipes": [
+        [
+          "Equipe de Execução do Direito Creditório de Compensação a Pedido (Eqcre-Comp)",
+          "DRF - Niterói"
+        ],
+        [
+          "Equipe de Execução do Direito Creditório de Contencioso (Eqcre-Contper)",
+          "DRF - Niterói"
+        ],
+        [
+          "Equipe de Execução do Direito Creditório de Restituição de Pessoa Física (Eqcre-Restpf)",
+          "DRF - Niterói"
+        ],
+        [
+          "Equipe de Execução do Direito Creditório de Restituição de Pessoa Jurídica (Eqcre-Restpj)",
+          "DRF - Niterói"
+        ],
+        [
+          "Equipe de Auditoria do Direito Creditório de PIS e COFINS (Eqaud-PIS/COFINS)",
+          "DRF - Niterói"
+        ],
+        [
+          "Equipe de Auditoria do Direito Creditório de IPI (Eqaud-IPI)",
+          "DRF - Niterói"
+        ],
+        [
+          "Equipe de Auditoria do Direito Creditório de IRPJ e CSLL (Eqaud-IRPJ/CSLL)",
+          "DRF - Niterói"
+        ],
+        [
+          "Equipe de Auditoria do Direito Creditório do SIMPLES (Eqaud-SIMPLES)",
+          "DRF - Niterói"
+        ],
+        [
+          "Equipe de Auditoria do Direito Creditório de Compensação de Crédito Previdenciário (Eqaud-Compprev)",
+          "DRF - Niterói"
+        ],
+        [
+          "Equipe de Auditoria do Direito Creditório de Restituição de Crédito Previdenciário (Eqaud-Restprev)",
+          "DRF - Niterói"
+        ],
+        [
+          "Equipe de Auditoria do Direito Creditório dos Créditos de IRPF (Eqaud-IRPF)",
+          "DRF - Niterói"
+        ],
+        [
+          "Equipe de Auditoria do Direito Creditório dos Demais Tributos Fazendários (Eqaud-Demfaz)",
+          "DRF - Niterói"
+        ],
+        [
+          "Equipe de Contencioso Judicial de Controle do Crédito Tributário Sub Judice (Ecoj-Ctsj)",
+          "DRF - Nova Iguaçu"
+        ],
+        [
+          "Equipe de Contencioso Judicial de Auditoria Interna do Crédito Tributário Sub Judice (Ecoj-Audisj)",
+          "DRF - Nova Iguaçu"
+        ],
+        [
+          "Equipe de Revisão do Crédito Tributário Fazendário (Eqrev-Revfaz)",
+          "DRF - Nova Iguaçu"
+        ],
+        [
+          "Equipe de Revisão do Crédito Tributário Previdenciário (Eqrev-Revprev)",
+          "DRF - Nova Iguaçu"
+        ],
+        [
+          "Equipe de Revisão do Crédito Tributário por Alegação de Pagamento (Eqrev-Revpag)",
+          "DRF - Nova Iguaçu"
+        ],
+        [
+          "Equipe de Parcelamento Responsável por Demandas Externas e Gerenciamento de Cobrança de Parcelamento (Eqpar-Parcjud)",
+          "DRF - Rio de Janeiro I"
+        ],
+        [
+          "Equipe de Cobrança do Crédito Tributário Convencional (Ecob-Cob)",
+          "DRF - Rio de Janeiro I"
+        ],
+        [
+          "Equipe de Cobrança do Crédito Tributário Especial (Ecob-CAE)",
+          "DRF - Rio de Janeiro I"
+        ],
+        [
+          "Equipe Nacional de Transação de Créditos Tributários (Enat)",
+          "DRF - Rio de Janeiro I"
+        ],
+        [
+          "Equipe de Operacionalização da Transação de Créditos Tributários (Enot I)",
+          "DRF - Rio de Janeiro I"
+        ],
+        [
+          "Equipe de Operacionalização da Transação de Créditos Tributários (Enot II)",
+          "DRF - Rio de Janeiro I"
+        ],
+        [
+          "Equipe de Garantia do Crédito Tributário (Egar)",
+          "DRF - Rio de Janeiro I"
+        ],
+        [
+          "Equipe de Cadastros (Ecad)",
+          "DRF - Rio de Janeiro I"
+        ],
+        [
+          "Equipe de Órgãos do Poder Público (Eopp)",
+          "DRF - Rio de Janeiro I"
+        ],
+        [
+          "Equipe de Contencioso Judicial de Informações Judiciais (Ecoj-Infoms)",
+          "DRF - Rio de Janeiro II"
+        ],
+        [
+          "Equipe de Parcelamento Convencional e do Simples Nacional (Eqpar-Parconv)",
+          "DRF - Rio de Janeiro II"
+        ],
+        [
+          "Equipe de Parcelamentos Especiais (Eqpar-Parcesp)",
+          "DRF - Rio de Janeiro II"
+        ]
+      ]
+    }
+  ],
+  "divergencias": [
+    {
+      "id": 109471,
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/109471/visao/original",
+      "http": 200,
+      "sha256": "4aad1a4b9ca131cbbf1b2ca6a47b4ab908458cfb70402131837a853b792b65bf",
+      "publicacao": "1979-10-02",
+      "ato": "Instrução Normativa SRF nº 58, de 28 de setembro de 1979",
+      "conflito": "A sequência consultada no anexo passa de 057 para 059. A ficha indica 058. Referência incerta. A unicidade no índice SRF por número e ano não confirma a identidade.",
+      "alcance": "Estoque de bebidas em 06/10/1979. Referência material, sem fixar vigência geral.",
+      "inicio_especifico": null,
+      "termo_final": null,
+      "segmento_base": 2134876,
+      "inicio_cadastral": "2020-05-18",
+      "pagina_informada_sijut": 0,
+      "revogador_indicado": 14331,
+      "clausula_revogador": "Arts. 1º e 2º e anexo. Declaração de revogações, inclusive implícitas anteriores.",
+      "vigencia_revogador": "2000-08-09",
+      "efeitos_expressos_revogador": null,
+      "atribuir_fim_automatico": false
+    },
+    {
+      "id": 110490,
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/110490/visao/original",
+      "http": 200,
+      "sha256": "c5c36b7b4e6c7ec8d8f9bfe5fc99a2518c8061870c87e7c17d834b2086e75a34",
+      "publicacao": "1969-10-08",
+      "ato": "Instrução Normativa SRF nº 4, de 12 de setembro de 1969",
+      "conflito": "Art. 58 cita 07/10/1969. A ficha aponta 12/09/1969. Referência incerta. A unicidade no índice SRF por número e ano não confirma a identidade.",
+      "alcance": "Item I. Disciplina do imposto de importação desde a publicação indicada no SIJUT.",
+      "inicio_especifico": "1969-10-08",
+      "termo_final": null,
+      "segmento_base": 2151550,
+      "inicio_cadastral": "1969-10-08",
+      "pagina_informada_sijut": 0,
+      "revogador_indicado": 14175,
+      "clausula_revogador": "Arts. 58 e 59. Datas de entrada em vigor e produção de efeitos distintas.",
+      "vigencia_revogador": "1996-12-11",
+      "efeitos_expressos_revogador": "1997-01-01",
+      "atribuir_fim_automatico": false
+    },
+    {
+      "id": 110672,
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/110672/visao/original",
+      "http": 200,
+      "sha256": "0e848b7408b2f0c0fbd27d011f9b045315ff85b171fa23154d7692c39c7b682f",
+      "publicacao": "1974-10-30",
+      "ato": "Instrução Normativa SRF nº 33, de 17 de setembro de 1974",
+      "conflito": "Art. 58 cita 29/10/1974. A ficha aponta 17/09/1974. Referência incerta. A unicidade no índice SRF por número e ano não confirma a identidade.",
+      "alcance": "Item I. Uso dos formulários de declaração de importação.",
+      "inicio_especifico": "1975-01-02",
+      "termo_final": null,
+      "segmento_base": 2154328,
+      "inicio_cadastral": "1974-10-30",
+      "pagina_informada_sijut": 0,
+      "revogador_indicado": 14175,
+      "clausula_revogador": "Arts. 58 e 59. Datas de entrada em vigor e produção de efeitos distintas.",
+      "vigencia_revogador": "1996-12-11",
+      "efeitos_expressos_revogador": "1997-01-01",
+      "atribuir_fim_automatico": false
+    },
+    {
+      "id": 110674,
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/110674/visao/original",
+      "http": 200,
+      "sha256": "10f20dc07772bad28d5758b823257d862360978af94d6fc5286684d62958150d",
+      "publicacao": "1974-12-16",
+      "ato": "Instrução Normativa SRF nº 40, de 19 de novembro de 1974",
+      "conflito": "Art. 58 cita 18/11/1974. A ficha aponta 19/11/1974. Referência incerta. A unicidade no índice SRF por número e ano não confirma a identidade.",
+      "alcance": "Item IV. Início expresso dos itens anteriores.",
+      "inicio_especifico": "1975-01-02",
+      "termo_final": null,
+      "segmento_base": 2154375,
+      "inicio_cadastral": "1974-12-16",
+      "pagina_informada_sijut": 0,
+      "revogador_indicado": 14175,
+      "clausula_revogador": "Arts. 58 e 59. Datas de entrada em vigor e produção de efeitos distintas.",
+      "vigencia_revogador": "1996-12-11",
+      "efeitos_expressos_revogador": "1997-01-01",
+      "atribuir_fim_automatico": false
+    },
+    {
+      "id": 108811,
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/108811/visao/original",
+      "http": 200,
+      "sha256": "794ad158db6ac9c9bd92381fd836a886afe1a52ec16a381721767e8129129fab",
+      "publicacao": "1981-04-27",
+      "ato": "Instrução Normativa SRF nº 30, de 24 de abril de 1981",
+      "conflito": "O anexo registra 030 de 24/07/1981. A ficha aponta 24/04/1981. Referência incerta. A unicidade no índice SRF por número e ano não confirma a identidade.",
+      "alcance": "Item III. Internações de partes e peças de reposição.",
+      "inicio_especifico": "1981-05-01",
+      "termo_final": null,
+      "segmento_base": 2122843,
+      "inicio_cadastral": "1981-04-27",
+      "pagina_informada_sijut": 0,
+      "revogador_indicado": 14331,
+      "clausula_revogador": "Arts. 1º e 2º e anexo. Declaração de revogações, inclusive implícitas anteriores.",
+      "vigencia_revogador": "2000-08-09",
+      "efeitos_expressos_revogador": null,
+      "atribuir_fim_automatico": false
+    },
+    {
+      "id": 107665,
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/107665/visao/original",
+      "http": 200,
+      "sha256": "1b4ea5ce41c36abc28e6c3220e3e7ff92ee2cbc47fbb2678ae2e4cfe61a78ff2",
+      "publicacao": "1983-04-07",
+      "ato": "Instrução Normativa SRF nº 26, de 5 de abril de 1983",
+      "conflito": "Art. 58 cita 07/04/1983. A ficha aponta 05/04/1983. Referência incerta. A unicidade no índice SRF por número e ano não confirma a identidade. A data citada coincide com a publicação, não com a assinatura.",
+      "alcance": "Exceção ao subitem 1.1 da IN 21/1983. Data citada pelo revogador coincide com a publicação. Sem termo final confirmado.",
+      "inicio_especifico": null,
+      "termo_final": null,
+      "segmento_base": 2104508,
+      "inicio_cadastral": "2020-03-12",
+      "pagina_informada_sijut": 0,
+      "revogador_indicado": 14175,
+      "clausula_revogador": "Arts. 58 e 59. Datas de entrada em vigor e produção de efeitos distintas.",
+      "vigencia_revogador": "1996-12-11",
+      "efeitos_expressos_revogador": "1997-01-01",
+      "atribuir_fim_automatico": false
+    }
+  ],
+  "manifesto_dou": "../2026-12-17/provas-dou.json",
+  "paginas_dou": [
+    "5ea45ac33a201bdad0910e4538270b78779e1bb1d3fbac77ff6fd7f2ed17be16",
+    "928308c6af99245056cb31b88a006f7d499b67ded35e0b9ae92d1fb0182d4480",
+    "52c791f706e456d7e18ff5ed4a22a00f200f23779541cf7945fe2988dcb7214d",
+    "46d8a22a141d7fef8bd6f6088cf8020f9981d4ba0f6c026e18efbe30f20215d6",
+    "85798b8f866b2d6ea7c8d5868d9bc39262f15a4e22670c1e45dece13a2b18ced",
+    "94d16e0f3e01c63afe3c58e06f01e485b2b7af1bd8b9384cbc552399c9fdabc7",
+    "02afc0d58f99eb60b5e9850bdeb3371d851dc09a50c78a71085f7f41d09334d3",
+    "008b54b6c6ca05eeb3677546a58bcca31100d1a0133bc54cda1dcdb98af480af",
+    "1172d6bfaf77f9dc95b4c0dc625f3fca906ed7b8890c9c73f6b027ca4fdb6475",
+    "63f9d52e139e5cd874527d9ea4fce6cdf9928e397ca8ddb503f37236b7b2e322",
+    "bec56018ddacbd78d97d9fb0568df6ddd15770594e5d1e61614951fb0c8dac9d"
+  ]
+}
