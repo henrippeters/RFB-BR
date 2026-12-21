@@ -17,6 +17,17 @@ DAY = dt.datetime.now(ZoneInfo("America/Sao_Paulo")).date().isoformat()
 
 
 def preferred(ident):
+    _, result = consultar(ident)
+    if result["resultado"] == "sem_resposta_util" and result.get("http") in (None, 408, 500, 502, 503, 504):
+        import time
+        time.sleep(3)
+        _, retry = consultar(ident)
+        retry["primeira_falha"] = result
+        return ident, retry
+    return ident, result
+
+
+def consultar(ident):
     try:
         url, raw, doc = fetch_document(int(ident), "vigente")
     except AttachmentOnly as exc:
@@ -75,6 +86,37 @@ def conferir_ficha(ident, rec, row):
     if flag != (idx == "1"):
         return "marcador_divergente_entre_coletas"
     return "cadastro_reconciliado_em_reconsulta"
+
+
+def verificar_remissoes(state):
+    # Comparar original com original. Preservar em separado a versão local.
+    lote = json.loads(Path("auditoria/2026-12-17/integridade-202.json").read_bytes())
+    def verificar(item):
+        dest = item["id_para_consulta"]
+        ref = next(x for x in item["referencias"] if x["id"] == dest)
+        local = state.get(str(dest), {}).get("sha256")
+        url = f"{BASE}/{int(dest)}/visao/original"
+        rec = dict(id=item["id"], destino=dest, fonte=url, consulta=DAY,
+                   sha256_local_destino=local, sha256_original_esperado=ref["sha256"])
+        if state.get(str(item["id"]), {}).get("sha256") != item["sha256"]:
+            return dict(rec, resultado="origem_alterada")
+        if local == ref["sha256"]:
+            return dict(rec, resultado="hash_local_coincidente")
+        try:
+            with urllib.request.urlopen(url, timeout=20) as response:
+                raw = response.read()
+            doc = json.loads(raw)
+            sha = hashlib.sha256(raw).hexdigest()
+            ok = (doc.get("idAto") == dest and doc.get("internet") and doc.get("publicado")
+                  and doc.get("outrosSegmentos") and sha == ref["sha256"])
+            return dict(rec, sha256_reconsulta=sha, resultado="original_confirmado" if ok else "revisar_destino")
+        except (OSError, ValueError, AttributeError) as exc:
+            return dict(rec, resultado="falha_consulta", erro=str(exc))
+    with ThreadPoolExecutor(max_workers=2) as pool:
+        rows = list(pool.map(verificar, (x for x in lote["fichas"] if "id_para_consulta" in x)))
+    report = dict(totais=Counter(x["resultado"] for x in rows), fichas=rows,
+                  alcance="Identidade do original referenciado. Conferir separadamente alterações e efeitos da versão local.")
+    (OUT / "remissoes.json").write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf8")
 
 
 def main():
@@ -171,6 +213,7 @@ def main():
                   respostas_http=Counter(str(i["http"]) for i in exceptions.values() if i.get("http")),
                   alcance="Metadados das respostas arquivadas e do índice consultado no corte. Efeitos por dispositivo e redações históricas exigem conferência própria.")
     (OUT / "cobertura.json").write_text(json.dumps(resumo, ensure_ascii=False, indent=2) + "\n", encoding="utf8")
+    verificar_remissoes(state)
     print(json.dumps(resumo, ensure_ascii=False))
 
 

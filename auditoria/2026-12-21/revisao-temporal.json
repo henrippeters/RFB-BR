@@ -1,0 +1,135 @@
+{
+  "consulta": "2026-12-21",
+  "corte": "a6dbe89c013e972715d1a636b88bd4b3bb2584a599de960f06b64aede6cb22b9",
+  "vinculos": [
+    {
+      "id": 109471,
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/109471/visao/original",
+      "http": 200,
+      "sha256": "4aad1a4b9ca131cbbf1b2ca6a47b4ab908458cfb70402131837a853b792b65bf",
+      "publicacao": "1979-10-02",
+      "ato": "Instrução Normativa SRF nº 58, de 28 de setembro de 1979",
+      "conflito": "A sequência consultada no anexo passa de 057 para 059. A ficha indica 058. Referência incerta. A unicidade no índice SRF por número e ano não confirma a identidade.",
+      "alcance": "Estoque de bebidas em 06/10/1979. Referência material, sem fixar vigência geral.",
+      "inicio_especifico": null,
+      "termo_final": null
+    },
+    {
+      "id": 110490,
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/110490/visao/original",
+      "http": 200,
+      "sha256": "c5c36b7b4e6c7ec8d8f9bfe5fc99a2518c8061870c87e7c17d834b2086e75a34",
+      "publicacao": "1969-10-08",
+      "ato": "Instrução Normativa SRF nº 4, de 12 de setembro de 1969",
+      "conflito": "Art. 58 cita 07/10/1969. A ficha aponta 12/09/1969. Referência incerta. A unicidade no índice SRF por número e ano não confirma a identidade.",
+      "alcance": "Item I. Disciplina do imposto de importação desde a publicação indicada no SIJUT.",
+      "inicio_especifico": "1969-10-08",
+      "termo_final": null
+    },
+    {
+      "id": 110672,
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/110672/visao/original",
+      "http": 200,
+      "sha256": "0e848b7408b2f0c0fbd27d011f9b045315ff85b171fa23154d7692c39c7b682f",
+      "publicacao": "1974-10-30",
+      "ato": "Instrução Normativa SRF nº 33, de 17 de setembro de 1974",
+      "conflito": "Art. 58 cita 29/10/1974. A ficha aponta 17/09/1974. Referência incerta. A unicidade no índice SRF por número e ano não confirma a identidade.",
+      "alcance": "Item I. Uso dos formulários de declaração de importação.",
+      "inicio_especifico": "1975-01-02",
+      "termo_final": null
+    },
+    {
+      "id": 110674,
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/110674/visao/original",
+      "http": 200,
+      "sha256": "10f20dc07772bad28d5758b823257d862360978af94d6fc5286684d62958150d",
+      "publicacao": "1974-12-16",
+      "ato": "Instrução Normativa SRF nº 40, de 19 de novembro de 1974",
+      "conflito": "Art. 58 cita 18/11/1974. A ficha aponta 19/11/1974. Referência incerta. A unicidade no índice SRF por número e ano não confirma a identidade.",
+      "alcance": "Item IV. Início expresso dos itens anteriores.",
+      "inicio_especifico": "1975-01-02",
+      "termo_final": null
+    },
+    {
+      "id": 108811,
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/108811/visao/original",
+      "http": 200,
+      "sha256": "794ad158db6ac9c9bd92381fd836a886afe1a52ec16a381721767e8129129fab",
+      "publicacao": "1981-04-27",
+      "ato": "Instrução Normativa SRF nº 30, de 24 de abril de 1981",
+      "conflito": "O anexo registra 030 de 24/07/1981. A ficha aponta 24/04/1981. Referência incerta. A unicidade no índice SRF por número e ano não confirma a identidade.",
+      "alcance": "Item III. Internações de partes e peças de reposição.",
+      "inicio_especifico": "1981-05-01",
+      "termo_final": null
+    },
+    {
+      "id": 107665,
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/107665/visao/original",
+      "http": 200,
+      "sha256": "1b4ea5ce41c36abc28e6c3220e3e7ff92ee2cbc47fbb2678ae2e4cfe61a78ff2",
+      "publicacao": "1983-04-07",
+      "ato": "Instrução Normativa SRF nº 26, de 5 de abril de 1983",
+      "conflito": "Art. 58 cita 07/04/1983. A ficha aponta 05/04/1983. Referência incerta. A unicidade no índice SRF por número e ano não confirma a identidade. A data citada coincide com a publicação, não com a assinatura.",
+      "alcance": "Exceção ao subitem 1.1 da IN 21/1983. Data citada pelo revogador coincide com a publicação. Sem termo final confirmado.",
+      "inicio_especifico": null,
+      "termo_final": null
+    }
+  ],
+  "reconsultas": [
+    {
+      "preferida": {
+        "id": 20333,
+        "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/20333/visao/vigente",
+        "http": 406,
+        "sha256": "06149b6c9d0b0fc504ef746ed5f9b93df84d2b13652a1934e25506a0544a37f0"
+      },
+      "mensagem": "A visão solicitada não está disponível para este ato. Consulte a visão original",
+      "original": {
+        "id": 20333,
+        "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/20333/visao/original",
+        "http": 200,
+        "sha256": "e9658ac24ceb355fb56db0fe396d0797c07c885e91ed296cbb9a1dc0c97a9480",
+        "publicacao": "1992-07-27"
+      },
+      "hash_original_reproduzido": true,
+      "visao": "exclusiva"
+    },
+    {
+      "preferida": {
+        "id": 136029,
+        "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/136029/visao/vigente",
+        "http": 406,
+        "sha256": "ca78a560311655c594c4333249365507d837843db73b66f214a663361699187a"
+      },
+      "mensagem": "A visão solicitada não está disponível para este ato. Consulte a visão original",
+      "original": {
+        "id": 136029,
+        "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/136029/visao/original",
+        "http": 200,
+        "sha256": "f5473bc2e58afb71ebed3887063410628c44946366d8464a9b0dee8eacecdb78",
+        "publicacao": "2024-02-15"
+      },
+      "hash_original_reproduzido": true,
+      "visao": "exclusiva"
+    },
+    {
+      "preferida": {
+        "id": 149682,
+        "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/149682/visao/vigente",
+        "http": 406,
+        "sha256": "9576eec703e0e43a911670a41883a48e390fe48924ad66d41969f664faee8e47"
+      },
+      "mensagem": "A visão solicitada não está disponível para este ato. Consulte a visão original",
+      "original": {
+        "id": 149682,
+        "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/149682/visao/original",
+        "http": 200,
+        "sha256": "0b7c8ca44dcd9931612c0c39bf107eb5ee75cf207731e5af6c096b355be7f198",
+        "publicacao": "2026-03-03"
+      },
+      "hash_original_reproduzido": true,
+      "visao": "exclusiva"
+    }
+  ],
+  "limite": "As três consultas complementam o relatório de 899 originais exclusivos. A resposta 406 orienta consultar o original. Não estabelece vigência."
+}

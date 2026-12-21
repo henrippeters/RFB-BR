@@ -1,6 +1,6 @@
 {
   "consulta": "2026-12-17",
-  "escopo": "26 divergências de marcador. 20 referências com identificação correspondente, das quais uma aguarda a primeira publicação. Seis vínculos divergentes permanecem sem data atribuída. A data do comando não comprova vigência ininterrupta. Marcadores originais preservados.",
+  "escopo": "26 divergências de marcador. 20 referências identificadas com data do comando. Seis vínculos incertos sem termo final automático. A data do comando não comprova vigência ininterrupta. Marcadores originais preservados.",
   "fichas": [
     {
       "id": 48126,
@@ -83,12 +83,27 @@
       "ato": "Portaria SRRF04 nº 232, de 8 de abril de 2020",
       "revogador": 137751,
       "dispositivos": "Arts. 6º e 7º",
-      "publicacao_conferida": "2024-05-02",
-      "data_comando": null,
-      "observacao": "A edição de 02/05/2024 contém a revogação. O SIJUT menciona republicação. A primeira publicação ainda deve ser identificada.",
+      "publicacao_conferida": "2024-04-02",
+      "data_comando": "2024-04-02",
+      "observacao": "Portaria SRRF04 644. DOU de 02/04/2024, seção 1, p. 35, arts. 6º e 7º conferidos no DOU e SIJUT. Nova publicação indicada em 05/04/2024, p. 54. O hash de página arquivado refere-se a 02/05/2024, p. 55. A republicação mantém ambos os comandos.",
       "paginas_sha256": [
         "bc15aeea09fb024593b64f6ce47ccf770005b87a2989671ff05a79ca2ec1c9e8"
-      ]
+      ],
+      "primeira_publicacao": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=35&data=02/04/2024&captchafield=firstAccess",
+      "original": {
+        "id": 136995,
+        "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/136995/visao/original",
+        "http": 200,
+        "sha256": "6fdbc19af9fecf53cbbbbe5407dbe7131be6f3d16d4f9d7df7d3c8824124e102",
+        "publicacao": "2024-04-02"
+      },
+      "republicacao": {
+        "id": 137751,
+        "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/137751/visao/original",
+        "http": 200,
+        "sha256": "1e859967e7ca2947b8bf9dbba30f6dcc91f3712679366059e8062e81a3e0ac6f",
+        "publicacao": "2024-05-02"
+      }
     },
     {
       "id": 14106,

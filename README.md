@@ -38,3 +38,9 @@ Use o [corte do índice](cobertura.json) para verificar a data da consulta e o t
 - O [lote do DOU](auditoria/dou/conferencia-25.json) distingue publicações resumidas, edições históricas aguardadas e inteiros teores conferidos. Uma página com ementa conta para a cobertura de PDF e mantém aberta a busca da decisão integral.
 
 Para reproduzir a conferência de um índice reconciliado no dia, execute `python conferir_acervo.py` e `python conferir_temporal.py` na raiz do repositório. O primeiro valida os arquivos locais. O segundo consulta o SIJUT e grava as evidências no diretório temporal.
+
+### Conferência de 21/12/2026
+
+O [confronto com o DOU](auditoria/2026-12-17/revogacoes-dou.json) identifica 20 comandos em 26 divergências cadastrais. A [revisão complementar](auditoria/2026-12-21/revisao-temporal.json) preserva seis vínculos sem termo final comprovado e documenta as três reconsultas de versão após falhas de conexão. As datas por dispositivo têm alcance limitado ao texto indicado.
+
+A validação temporal compara as remissões com os originais do SIJUT e grava o resultado em `auditoria/temporal/remissoes.json`. Uma versão local com hash diferente requer confronto próprio. Acompanhe as pendências de inteiro teor no [relatório de integridade](auditoria/temporal/integridade.json).
