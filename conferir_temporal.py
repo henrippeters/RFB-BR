@@ -57,12 +57,26 @@ def consultar(ident):
                        arquivo=str(arquivo), sha256=sha)
 
 
+def ler_original(url, registro, limite):
+    """Uma única repetição em caso de falha de transporte transitória."""
+    import time
+    for tentativa in range(2):
+        try:
+            with urllib.request.urlopen(url, timeout=limite) as response:
+                return response.read()
+        except OSError as exc:
+            code = getattr(exc, "code", None)
+            if tentativa or code not in (None, 408, 500, 502, 503, 504):
+                raise
+            registro["primeira_falha_original"] = str(exc)
+            time.sleep(3)
+
+
 def conferir_ficha(ident, rec, row):
     # Uma ficha com ementa permite comparar o cadastro mesmo sem o corpo da decisão.
     url = f"{BASE}/{ident}/visao/original"
     try:
-        with urllib.request.urlopen(url, timeout=30) as response:
-            raw = response.read()
+        raw = ler_original(url, rec, 30)
         doc = json.loads(raw)
         if str(doc["idAto"]) != ident or not doc.get("internet") or not doc.get("publicado"):
             raise ValueError("Ficha pública divergente")
@@ -103,8 +117,7 @@ def verificar_remissoes(state):
         if local == ref["sha256"]:
             return dict(rec, resultado="hash_local_coincidente")
         try:
-            with urllib.request.urlopen(url, timeout=20) as response:
-                raw = response.read()
+            raw = ler_original(url, rec, 20)
             doc = json.loads(raw)
             sha = hashlib.sha256(raw).hexdigest()
             ok = (doc.get("idAto") == dest and doc.get("internet") and doc.get("publicado")
@@ -113,7 +126,12 @@ def verificar_remissoes(state):
         except (OSError, ValueError, AttributeError) as exc:
             return dict(rec, resultado="falha_consulta", erro=str(exc))
     with ThreadPoolExecutor(max_workers=2) as pool:
-        rows = list(pool.map(verificar, (x for x in lote["fichas"] if "id_para_consulta" in x)))
+        itens = [x for x in lote["fichas"] if "id_para_consulta" in x]
+        rows = []
+        for row in pool.map(verificar, itens):
+            rows.append(row)
+            if len(rows) % 25 == 0 or len(rows) == len(itens):
+                print(f"Remissões: {len(rows)}/{len(itens)}", flush=True)
     report = dict(totais=Counter(x["resultado"] for x in rows), fichas=rows,
                   alcance="Identidade do original referenciado. Conferir separadamente alterações e efeitos da versão local.")
     (OUT / "remissoes.json").write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf8")
@@ -190,6 +208,7 @@ def main():
                                          fonte_preferida=f"https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/{ident}/visao/vigente")
             lines.append(json.dumps(rec, ensure_ascii=False, separators=(",", ":")))
         by_year[path.stem] = len(lines)
+        print(f"Índice {path.stem}: {len(seen)} atos examinados", flush=True)
         (OUT / (path.stem + ".jsonl.gz")).write_bytes(gzip.compress(("\n".join(lines) + "\n").encode(), mtime=0))
     if len(seen) != cobertura["registros_unicos"] or len(seen) != cobertura["total_consulta"]:
         raise ValueError("Cobertura incompleta")
@@ -213,6 +232,7 @@ def main():
                   respostas_http=Counter(str(i["http"]) for i in exceptions.values() if i.get("http")),
                   alcance="Metadados das respostas arquivadas e do índice consultado no corte. Efeitos por dispositivo e redações históricas exigem conferência própria.")
     (OUT / "cobertura.json").write_text(json.dumps(resumo, ensure_ascii=False, indent=2) + "\n", encoding="utf8")
+    print("Verificando remissões", flush=True)
     verificar_remissoes(state)
     print(json.dumps(resumo, ensure_ascii=False))
 
