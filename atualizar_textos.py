@@ -170,10 +170,15 @@ def main():
     if not keys:
         print("Fila do dia concluída.")
         return
+    # Concluir chamadas em voo e publicar antes que um lote lento consuma a janela.
+    deadline = time.monotonic() + 900
+    processed = set()
     with ThreadPoolExecutor(max_workers=4) as pool:
         queue = iter(keys)
         pending = {}
         def submit_next():
+            if (pending or processed) and time.monotonic() >= deadline:
+                return
             key = next(queue, None)
             if key is not None:
                 pending[pool.submit(attempt, key)] = key
@@ -186,6 +191,7 @@ def main():
             for task in finished:
                 key = pending.pop(task)
                 record, err = task.result()
+                processed.add(key)
                 meta = state.setdefault(key, {})
                 if key in recovery_keys:
                     meta["recuperacao_v2"] = TODAY
@@ -220,9 +226,11 @@ def main():
         "interrupcao_da_fonte": blocked,
     }
     save(ROOT / "cobertura-textos.json", (json.dumps(coverage, indent=2) + "\n").encode())
-    print(f"{ok} respostas documentais arquivadas neste lote de {min(len(rows), args.limite)}")
+    print(f"{ok} respostas arquivadas, {len(processed)} tentativas e {len(keys)-len(processed)} itens não iniciados no lote.")
+    if not blocked and len(processed) < len(keys):
+        print("Janela de 15 minutos encerrada. Itens sem tentativa permanecem elegíveis.")
     if blocked: raise SystemExit('Lote interrompido pela fonte: ' + blocked)
-    if not ok and not all(state[key].get("erro") == "Sem segmentos de texto na resposta" for key in keys):
+    if not ok and not all(state[key].get("erro") == "Sem segmentos de texto na resposta" for key in processed):
         raise SystemExit("Nenhum texto obtido. Conferir o relatorio de falhas.")
 if __name__ == "__main__":
     main()
