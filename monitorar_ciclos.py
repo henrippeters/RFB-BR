@@ -1,0 +1,66 @@
+"""Resumo de ciclos agendados e pendências. Sem promoção automática do acervo."""
+import datetime as dt
+import json
+import os
+import urllib.request
+from pathlib import Path
+from zoneinfo import ZoneInfo
+
+TZ = ZoneInfo('America/Sao_Paulo')
+JOBS = ('indice.yml', 'temporal.yml', 'vigencia-296.yml')
+
+def check(runs, today):
+    reports = []
+    for delta in range(4):
+        day = today - dt.timedelta(days=delta)
+        states = {}
+        for job in JOBS:
+            group = [r for r in runs if r['event']=='schedule' and r['path'].endswith('/'+job)
+                     and dt.datetime.fromisoformat(r['created_at'].replace('Z','+00:00')).astimezone(TZ).date()==day]
+            states[job] = [r.get('conclusion') or r['status'] for r in group]
+        reports.append((day, states, all(v and set(v)=={'success'} for v in states.values())))
+    return reports
+
+def main():
+    def read(path):
+        return json.loads(Path(path).read_bytes())
+    runs = []
+    for page in range(1, 5):
+        url = f"https://api.github.com/repos/{os.environ['GITHUB_REPOSITORY']}/actions/runs?event=schedule&per_page=100&page={page}"
+        req = urllib.request.Request(url, headers={'Authorization':'Bearer '+os.environ['GH_TOKEN']})
+        with urllib.request.urlopen(req,timeout=40) as response:
+            rows = json.load(response)['workflow_runs']
+        runs.extend(rows)
+        if len(rows)<100:
+            break
+    today = dt.datetime.now(TZ).date()
+    reports = check(runs, today)
+    integrity = read('auditoria/temporal/integridade.json')
+    coverage = read('auditoria/temporal/cobertura.json')
+    index = read('cobertura.json')
+    refs = read('auditoria/temporal/remissoes.json')
+    pending = set(integrity['pendentes_inteiro_teor'])
+    external = read('auditoria/2026-12-21/excecoes-externas.json')['fichas']
+    known = {r['id'] for r in external}
+    issues = [r['id'] for r in refs['fichas'] if r['resultado'] not in ('original_confirmado','hash_local_coincidente')]
+    lines = ['## RFB-BR · ciclos por data de início em Brasília', 'Apenas agendamentos. Hoje é parcial.','']
+    for day, states, ok in reports:
+        lines.append(f"- {day} · "+' / '.join(job+' '+(', '.join(v) or 'sem execução') for job,v in states.items()))
+    lines += ['',f"Três dias anteriores completos e sem falhas: {all(r[2] for r in reports[1:])}",
+              f"Índice {index['consulta']} · corte temporal {coverage['data_corte']} · diferença {index['diferenca']}",
+              f"Exceções de versão: {coverage['resultados_reconsulta']}",
+              f"Remissões para revisão: {issues}",
+              f"Erros de integridade: {len(integrity['erros'])}",
+              f"Novas lacunas: {sorted(pending-known)}",
+              f"Saíram da lista de pendências e exigem comprovação: {sorted(known-pending)}"]
+    for dep in sorted({r['dependencia'] for r in external}):
+        lines.append(f"- {dep} · {sorted(r['id'] for r in external if r['dependencia']==dep and r['id'] in pending)}")
+    lines.append('Cobertura técnica não certifica efeitos jurídicos. Verificar os vínculos históricos e dispositivos em aberto.')
+    result = '\n'.join(lines)
+    print(result)
+    Path(os.environ['GITHUB_STEP_SUMMARY']).write_text(result+'\n',encoding='utf8')
+    if pending-known or issues or integrity['erros'] or index['diferenca'] or coverage['resultados_reconsulta'].get('sem_resposta_util') or index['consulta']!=coverage['data_corte']:
+        print('::warning::Há divergências ou consultas pendentes. Consulte o resumo do ciclo.')
+
+if __name__ == '__main__':
+    main()

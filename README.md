@@ -52,3 +52,9 @@ O [confronto das 175 remissões](auditoria/2026-12-21/confronto-175.json) verifi
 A [análise por dispositivo](auditoria/2026-12-21/efeitos-dispositivos.json) cobre 21 eventos da amostra inicial e 13 eventos associados às sete diferenças. Inclui os anexos da Portaria SRRF07 75 e os seis vínculos históricos incertos. Conserve as datas cadastrais, a publicação, a vigência e os prazos de efeitos em campos distintos. Consulte também a [primeira publicação e a republicação da Portaria ALF/PGA 62](auditoria/2026-12-21/portaria-62.json).
 
 A [reconciliação do lote](auditoria/2026-12-21/reconciliacao-remissoes.json) documenta a recuperação do destino 117960 após falha de conexão e as duas cópias suplementares. O relatório diário pode voltar a sinalizar diferenças de hash entre visões. Para este corte, compare os hashes por ID e visão antes de classificar uma diferença como alteração de redação.
+
+### Acompanhamento da manutenção
+
+O [resumo dos ciclos](https://github.com/henrippeters/RFB-BR/actions/workflows/monitorar-ciclos.yml) separa a data em curso dos três dias completos anteriores, no horário de Brasília. Considera somente agendamentos do índice, da cobertura temporal e da vigência dos 296 atos. Cada dia precisa ter pelo menos uma execução de cada rotina e todas devem concluir com sucesso. A execução do monitor apenas produz o relatório.
+
+As [22 exceções de inteiro teor](auditoria/2026-12-21/excecoes-externas.json) estão separadas por dependência externa. A lista de referência permanece imutável e é comparada com a auditoria diária. A saída de um ID da lista requer conferência da cópia, dos anexos e da identidade. As [cláusulas de dezembro](auditoria/2026-12-21/efeitos-dezembro.json) distinguem vigência, efeitos, condições e prazos. O lote não cobre todo o acervo.
