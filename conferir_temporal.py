@@ -152,7 +152,9 @@ def main():
     if len(seen) != cobertura["registros_unicos"] or len(seen) != cobertura["total_consulta"]:
         raise ValueError("Cobertura incompleta")
     with ThreadPoolExecutor(max_workers=3) as pool:
-        for ident, res in pool.map(preferred, sorted(exceptions, key=int)):
+        for pos, (ident, res) in enumerate(pool.map(preferred, sorted(exceptions, key=int)), 1):
+            if pos % 50 == 0 or pos == len(exceptions):
+                print(f"Reconsultas SIJUT: {pos}/{len(exceptions)}", flush=True)
             item = exceptions[ident]
             item.update(res)
             if res["resultado"] == "sijut_indica_original" and item["exclusiva"] is True:

@@ -15,7 +15,7 @@ concurrency:
 jobs:
   conferir:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 330
     env:
       GH_TOKEN: ${{ github.token }}
     steps:
@@ -38,7 +38,7 @@ jobs:
           report["commit"] = subprocess.check_output(["git", "rev-parse", "HEAD"], text=True).strip()
           Path("auditoria/temporal/integridade.json").write_text(json.dumps(report, indent=2) + "\n")
           PY
-      - run: python3 conferir_temporal.py
+      - run: python3 -u conferir_temporal.py
       - name: Publicar relatório e evidências
         run: |
           git config user.name github-actions[bot]
