@@ -4,10 +4,10 @@
   "totais": {
     "veiculo_indeterminado": 1,
     "pagina_localizada": 158,
-    "pagina_pendente": 5,
-    "localizado_com_divergencia": 11
+    "pagina_pendente": 3,
+    "localizado_com_divergencia": 13
   },
-  "pdfs_distintos": 148,
+  "pdfs_distintos": 150,
   "metodo": "Vincular id e sha256_sijut à fonte original na base. Provas em ordem de leitura pelo SHA-256 no manifesto auditoria/2026-12-17/provas-dou.json. A paginação impressa pode diferir do parâmetro pagina. Quando indicado, blocos_coincidentes conta blocos de 27 caracteres normalizados em outros segmentos além da cláusula de vigência coincidente, após cabeçalho com número e data. Nos demais, confronto dirigido de cabeçalhos, órgão e conteúdo em extração de texto ou fac-símile. Divergências ficam abertas para revisão temporal.",
   "veiculo": {
     "id": 104354,
@@ -696,7 +696,14 @@
       "ato": "Portaria DRF/LIM nº 133, de 18 de novembro de 2011",
       "sha256_sijut": "47adbcdbc109ec915d2e29063177027169bb3a50a4b31eff8e9ef4e9b43110eb",
       "publicacao_sijut": "2011-11-18",
-      "resultado": "pagina_pendente"
+      "resultado": "localizado_com_divergencia",
+      "edicao": "2011-11-30",
+      "secao": 1,
+      "pagina_inicial": 24,
+      "provas": [
+        "38477a67220f87836cb86a81c684d24a0747f45cc7326755c9f47f05dc15b878"
+      ],
+      "observacao": "Publicação localizada em 30/11/2011."
     },
     {
       "id": 69073,
@@ -2348,7 +2355,14 @@
       "ato": "Portaria Derat/SPO nº 350, de 10 de outubro de 2012",
       "sha256_sijut": "27ca96b6ad32ea4a0bad9323e231c746991c20264eebb297dd7cfb0905a9428a",
       "publicacao_sijut": "2012-10-11",
-      "resultado": "pagina_pendente"
+      "resultado": "localizado_com_divergencia",
+      "edicao": "2012-10-17",
+      "secao": 1,
+      "pagina_inicial": 109,
+      "provas": [
+        "102bc0679e457d22aa28d3f50a07c97426d1ee04f5326c37f124eb9305c89044"
+      ],
+      "observacao": "Publicação localizada em 17/10/2012."
     },
     {
       "id": 69446,

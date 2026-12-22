@@ -1189,7 +1189,8 @@
     "sha256": "38477a67220f87836cb86a81c684d24a0747f45cc7326755c9f47f05dc15b878",
     "tipo": "conferencia_publicacao",
     "ids_sijut": [
-      69124
+      69124,
+      69072
     ],
     "confronto": "Ver auditoria/efeitos/2026-12-22-referencias-212-e-9.json"
   },
@@ -2988,6 +2989,16 @@
     "ids_sijut": [
       69447,
       69467
+    ],
+    "confronto": "auditoria/efeitos/2026-12-22-dou-175.json"
+  },
+  {
+    "fonte": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=1&pagina=109&data=17/10/2012&captchafield=firstAccess",
+    "bytes": 48833,
+    "sha256": "102bc0679e457d22aa28d3f50a07c97426d1ee04f5326c37f124eb9305c89044",
+    "tipo": "conferencia_publicacao",
+    "ids_sijut": [
+      69444
     ],
     "confronto": "auditoria/efeitos/2026-12-22-dou-175.json"
   }
