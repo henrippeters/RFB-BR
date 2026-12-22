@@ -39,20 +39,38 @@ def search(page=1, start=None, end=None, size=1000):
                 raise
             time.sleep(2 ** attempt)
 
+def pages(start, end, size):
+    response = search(start=start, end=end, size=size)
+    expected = response["quantidadeTotal"]
+    if response["quantidadePaginas"] < 1 and expected:
+        raise ValueError("Resposta sem páginas para período não vazio")
+    for page in range(1, response["quantidadePaginas"] + 1):
+        if page > 1:
+            response = search(page, start, end, size)
+        if response["quantidadeTotal"] != expected:
+            raise ValueError(f"Total mudou durante a consulta de {start} a {end}")
+        yield expected, response["atos"]
+
 def collect(period):
     first, last = period
     start, end = "01/01/" + str(first), "31/12/" + str(last)
-    response = search(start=start, end=end)
-    expected = response["quantidadeTotal"]
-    records = {}
-    for page in range(1, response["quantidadePaginas"] + 1):
-        if page > 1:
-            response = search(page, start, end)
-        for act in response["atos"]:
-            record = {k: act.get(k) for k in ("idAto", "numeroAto", "anoAto", "dataAto",
-                      "dataPublicacao", "tipoAto", "orgaos", "ementa", "vigente",
-                      "resumoRevogado", "revigorado", "resumoRevigorado", "urlVisualizacao")}
-            records[act["idAto"]] = record
+    for size in (1000, 250):
+        records = {}
+        expected = 0
+        try:
+            for expected, acts in pages(start, end, size):
+                for act in acts:
+                    record = {k: act.get(k) for k in ("idAto", "numeroAto", "anoAto", "dataAto",
+                              "dataPublicacao", "tipoAto", "orgaos", "ementa", "vigente",
+                              "resumoRevogado", "revigorado", "resumoRevigorado", "urlVisualizacao")}
+                    records[act["idAto"]] = record
+            break
+        except OSError as exc:
+            if size == 250 or (isinstance(exc, urllib.error.HTTPError) and
+                               exc.code not in {408, 429, 500, 502, 503, 504}):
+                raise
+            print(f"{first}-{last} indisponível ({exc}). Reiniciando só este período em páginas de 250.", flush=True)
+            time.sleep(15)
     if len(records) != expected:
         raise ValueError(f"{first}-{last}: {len(records)} de {expected}")
     folder = ROOT / "indice"

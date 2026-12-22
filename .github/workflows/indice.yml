@@ -28,7 +28,7 @@ jobs:
           git clone --depth 1 --branch main "https://github.com/$GITHUB_REPOSITORY.git" .
       - name: Reconciliar o índice oficial uma vez por dia
         run: |
-          if [[ "$(jq -r '.consulta // empty' cobertura.json 2>/dev/null || true)" != "$(date +%F)" || "$(jq -r '.diferenca' cobertura.json 2>/dev/null || true)" != 0 || "$GITHUB_EVENT_NAME" != schedule ]]; then
+          if [[ "$(jq -r '.consulta // empty' cobertura.json 2>/dev/null || true)" != "$(date +%F)" || "$(jq -r '.diferenca' cobertura.json 2>/dev/null || true)" != 0 || "$GITHUB_EVENT_NAME" == workflow_dispatch ]]; then
             python3 atualizar_indice.py
           fi
       - name: Publicar índice reconciliado
