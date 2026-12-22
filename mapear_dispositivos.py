@@ -79,7 +79,28 @@ def validar_clausula(doc, row, hits):
                 inicio_cadastral=doc.get("dataVigenciaInicio"), motivos=reasons,
                 resultado="revisar" if reasons else "clausula_e_cadastro_coincidentes")
 
+def carregar_revisoes():
+    base = Path("auditoria/efeitos")
+    fontes = [
+        ("refis-efeitos-individuais.json", "linhas"),
+        ("refis-insubsistencias.json", "linhas"),
+        ("2026-12-22-dou-175.json", "referencias"),
+    ]
+    itens = {}
+    for nome, chave in fontes:
+        for item in json.loads((base/nome).read_bytes())[chave]:
+            if chave == "referencias" and "cadastro_documental" not in item:
+                continue
+            ident = str(item["id"])
+            if ident in itens or not re.fullmatch("[a-f0-9]{64}", item["sha256_sijut"]):
+                raise ValueError("Referência de revisão inválida: " + ident)
+            itens[ident] = (item["sha256_sijut"], nome)
+    return itens
+
+
 def main():
+    revisoes = carregar_revisoes()
+    cruzamento, motivos, grupos = Counter(), Counter(), Counter()
     OUT.mkdir(parents=True, exist_ok=True)
     state = json.loads(Path("coleta-textos.json").read_bytes())
     index = json.loads(Path("cobertura.json").read_bytes())
@@ -94,6 +115,10 @@ def main():
             seen.add(ident)
             meta = state.get(ident, {})
             sha = meta.get("sha256")
+            revisao = revisoes.get(ident)
+            vinculada = bool(revisao and sha == revisao[0])
+            if revisao:
+                cruzamento["mesmo_hash" if vinculada else "conferir_outra_versao"] += 1
             if not sha:
                 totals["sem_redacao_segmentada"] += 1
                 continue
@@ -116,16 +141,28 @@ def main():
             record = dict(id=int(ident), arquivo=str(path), sha256=sha,
                           visao=doc.get("visao"), publicacao=doc.get("dataPublicacao"),
                           fonte=row.get("urlVisualizacao"), segmentos=hits)
+            if vinculada:
+                record["referencia_revisao_parcial"] = "auditoria/efeitos/" + revisao[1]
             check = validar_clausula(doc, row, hits)
             if check:
                 record["conferencia_publicacao"] = check
                 totals[check["resultado"]] += 1
+                if check["resultado"] == "revisar":
+                    motivos.update(check["motivos"])
+                    grupos[" + ".join(sorted(set(check["motivos"])))] += 1
+                    if vinculada:
+                        cruzamento["revisar_com_evidencia_parcial"] += 1
             lines.append(json.dumps(record, ensure_ascii=False, separators=(",",":"))+"\n")
         (OUT/(part.stem+".jsonl.gz")).write_bytes(gzip.compress("".join(lines).encode(),compresslevel=5,mtime=0))
         print(part.stem, len(lines), flush=True)
     if index["diferenca"] or len(seen)!=index["registros_unicos"] or len(seen)!=index["total_consulta"] or not seen:
         raise ValueError("Corte incompleto")
-    report = dict(corte_indice=index["consulta"], indexados=len(seen), totais=totals,
+    cruzamento["fora_do_indice"] = len(set(revisoes) - seen)
+    if sum(grupos.values()) != totals["revisar"]:
+        raise ValueError("Contagem de revisões inconsistente")
+    report = dict(motivos_sobrepostos=motivos, grupos_exclusivos=grupos,
+                  refis_revisoes_parciais=cruzamento,
+                  corte_indice=index["consulta"], indexados=len(seen), totais=totals,
                   sinais_sobrepostos=categories,
                   alcance="Conferência de cláusulas expressas de entrada na publicação com a ficha, o índice e a referência bibliográfica do SIJUT. Não confere o fac-símile nem determina aplicabilidade. Triagem por expressões. Artigo indicativo pode pertencer a citação. Conferir fonte, contexto, anexos, alterações e trechos tachados. Não determina vigência.")
     (OUT/"resumo.json").write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\n",encoding="utf8")
