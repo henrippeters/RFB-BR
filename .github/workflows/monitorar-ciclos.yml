@@ -26,5 +26,5 @@ jobs:
         run: |
           gh auth setup-git
           git clone --sparse --filter=blob:none --depth 1 --branch main "https://github.com/$GITHUB_REPOSITORY.git" .
-          git sparse-checkout set --no-cone /monitorar_ciclos.py /cobertura.json /auditoria/temporal/integridade.json /auditoria/temporal/cobertura.json /auditoria/efeitos/reconciliacao-26.json /auditoria/temporal/pendencias-cadastrais.json /auditoria/temporal/remissoes.json /auditoria/2026-12-21/excecoes-externas.json
+          git sparse-checkout set --no-cone /monitorar_ciclos.py /cobertura.json /auditoria/temporal/integridade.json /auditoria/temporal/cobertura.json /auditoria/efeitos/reconciliacao-26.json /auditoria/temporal/pendencias-cadastrais.json /auditoria/temporal/remissoes.json /auditoria/efeitos/prioridade-orgao-2026-12-22.json /auditoria/2026-12-21/excecoes-externas.json
       - run: python3 monitorar_ciclos.py

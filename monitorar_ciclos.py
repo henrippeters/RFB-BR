@@ -106,7 +106,18 @@ def main():
     pending = set(integrity['pendentes_inteiro_teor'])
     external = read('auditoria/2026-12-21/excecoes-externas.json')['fichas']
     known = {r['id'] for r in external}
-    issues = [r['id'] for r in refs['fichas'] if r['resultado'] not in ('original_confirmado','hash_local_coincidente')]
+    equivalencias = read('auditoria/efeitos/prioridade-orgao-2026-12-22.json')['destinos']
+    issues, prioridades = [], []
+    for x in refs['fichas']:
+        if x['resultado'] in ('original_confirmado','hash_local_coincidente'):
+            continue
+        par = equivalencias.get(str(x['destino']))
+        if (x['resultado']=='revisar_destino' and par and
+            x.get('sha256_original_esperado') == par['anterior'] and
+            x.get('sha256_reconsulta') == par['atual']):
+            prioridades.append(x['id'])
+        else:
+            issues.append(x['id'])
     lines = ['## RFB-BR · ciclos por data de início em Brasília', 'Apenas agendamentos. Hoje é parcial.','']
     for day, states, ok in reports:
         lines.append(f"- {day} · "+' / '.join(job+' '+(', '.join(v) or 'sem execução') for job,v in states.items()))
@@ -133,6 +144,7 @@ def main():
     lines += ['',f"Três dias anteriores completos e sem falhas: {all(r[2] for r in reports[1:])}",
               f"Índice {index['consulta']} · corte temporal {coverage['data_corte']} · diferença {index['diferenca']}",
               f"Exceções de versão: {coverage['resultados_reconsulta']}",
+              f"Remissões com mudança exclusiva da prioridade do órgão comprovada por par de hashes: {len(prioridades)}",
               f"Remissões para revisão: {issues}",
               f"Erros de integridade: {len(integrity['erros'])}",
               f"Novas lacunas: {sorted(pending-known)}",
