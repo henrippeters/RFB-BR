@@ -42,15 +42,40 @@ def alertas(reports, today, index, coverage, integrity, refs):
         avisos.append('Cobertura de remissões incompleta.')
     return avisos
 
+def fetch(path):
+    url = f"https://api.github.com/repos/{os.environ['GITHUB_REPOSITORY']}/{path}"
+    req = urllib.request.Request(url, headers={'Authorization':'Bearer '+os.environ['GH_TOKEN']})
+    with urllib.request.urlopen(req,timeout=40) as response:
+        return json.load(response)
+
+def age(now, stamp):
+    return int((now-dt.datetime.fromisoformat(stamp.replace('Z','+00:00'))).total_seconds()//60)
+
+def active(rows, now, published):
+    notes, warnings = [], []
+    elapsed = age(now, published)
+    notes.append(f"Última alteração da cobertura temporal em {published} · {elapsed} min")
+    if elapsed > 36*60:
+        warnings.append('Cobertura temporal sem nova publicação há mais de 36 horas.')
+    for r in rows:
+        job = r['path'].split('/')[-1]
+        if job not in JOBS+('dispositivos.yml',) or r['status']=='completed':
+            continue
+        running = r['status']=='in_progress'
+        start = (r.get('run_started_at') if running else None) or r['created_at']
+        minutes = age(now, start)
+        note = f"{job} #{r['id']} · {r['event']} · {r['status']} · {minutes} min"
+        notes.append(note)
+        if minutes >= (120 if running else 60):
+            warnings.append('Verificar duração ou fila de '+note)
+    return notes, warnings
+
 def main():
     def read(path):
         return json.loads(Path(path).read_bytes())
     runs = []
     for page in range(1, 5):
-        url = f"https://api.github.com/repos/{os.environ['GITHUB_REPOSITORY']}/actions/runs?event=schedule&per_page=100&page={page}"
-        req = urllib.request.Request(url, headers={'Authorization':'Bearer '+os.environ['GH_TOKEN']})
-        with urllib.request.urlopen(req,timeout=40) as response:
-            rows = json.load(response)['workflow_runs']
+        rows = fetch(f'actions/runs?event=schedule&per_page=100&page={page}')['workflow_runs']
         runs.extend(rows)
         if len(rows)<100:
             break
@@ -68,6 +93,12 @@ def main():
     for day, states, ok in reports:
         lines.append(f"- {day} · "+' / '.join(job+' '+(', '.join(v) or 'sem execução') for job,v in states.items()))
     avisos = alertas(reports, today, index, coverage, integrity, refs)
+    latest = fetch('commits?sha=main&path=auditoria/temporal/cobertura.json&per_page=1')
+    live = fetch('actions/runs?branch=main&per_page=100')['workflow_runs']
+    notes, warnings = active(live, dt.datetime.now(TZ), latest[0]['commit']['committer']['date'])
+    lines += ['', '### Publicação e execuções abertas entre as últimas 100 da principal', '']
+    lines.extend('- '+note for note in notes)
+    avisos.extend(warnings)
     for aviso in avisos:
         print('::warning::'+aviso)
         lines.append('- '+aviso)

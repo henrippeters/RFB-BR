@@ -1,5 +1,7 @@
 name: Resumo dos ciclos e exceções externas
 on:
+  schedule:
+    - cron: '39 */3 * * *'
   workflow_dispatch:
   workflow_run:
     workflows: ["Validar cobertura temporal do índice"]
