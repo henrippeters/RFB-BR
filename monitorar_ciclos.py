@@ -70,6 +70,24 @@ def active(rows, now, published):
             warnings.append('Verificar duração ou fila de '+note)
     return notes, warnings
 
+def reconciliar(rows, base, corte):
+    docs = {r['id']:r for r in base}
+    vistos, confirmados, bloqueados, novos = set(), [], [], []
+    for row in rows:
+        i = row['id']
+        ref = docs.get(i)
+        if i in vistos:
+            raise ValueError('Pendência duplicada '+str(i))
+        vistos.add(i)
+        if (not ref or row['consulta'] != corte or row['situacao'] != 'marcador_divergente_entre_coletas'
+            or str(row['indice']) != ref['indice'] or row['ficha'] is not ref['ficha_original']):
+            novos.append(i)
+        elif ref['decisao']=='revogacao_documentada' and ref['data_comando'] and ref['data_comando'] <= corte and ref['paginas_sha256']:
+            confirmados.append(i)
+        else:
+            bloqueados.append(i)
+    return confirmados, bloqueados, novos, sorted(set(docs)-vistos)
+
 def main():
     def read(path):
         return json.loads(Path(path).read_bytes())
@@ -93,6 +111,13 @@ def main():
     for day, states, ok in reports:
         lines.append(f"- {day} · "+' / '.join(job+' '+(', '.join(v) or 'sem execução') for job,v in states.items()))
     avisos = alertas(reports, today, index, coverage, integrity, refs)
+    rows = read('auditoria/temporal/pendencias-cadastrais.json')
+    base = read('auditoria/efeitos/reconciliacao-26.json')['fichas']
+    ok_ids, incertos, novos, ausentes = reconciliar(rows, base, coverage['data_corte'])
+    lines += [f"Conflitos cadastrais brutos {len(rows)} · revogações documentadas {len(ok_ids)}",
+              f"Identidade histórica pendente, sem termo final inferido {incertos}"]
+    if novos or ausentes or len(rows) != coverage['cobertura_cadastral'].get('marcador_divergente_entre_coletas',0):
+        avisos.append(f'Rever alterações cadastrais. Novas ou divergentes {novos} e ausentes {ausentes}.')
     latest = fetch('commits?sha=main&path=auditoria/temporal/cobertura.json&per_page=1')
     live = fetch('actions/runs?branch=main&per_page=100')['workflow_runs']
     notes, warnings = active(live, dt.datetime.now(TZ), latest[0]['commit']['committer']['date'])
