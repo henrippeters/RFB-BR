@@ -45,7 +45,39 @@
       ],
       "alcance": "Estoque de bebidas em 06/10/1979. Referência material, sem fixar vigência geral.",
       "inicio_especifico": null,
-      "termo_final": null
+      "termo_final": null,
+      "vinculo_sijut": {
+        "consulta": "2026-12-21",
+        "id": 109471,
+        "revogador": 14331,
+        "anotacao_revogacao": 252371,
+        "remissao_reciproca": 252369,
+        "segmento_revogador": 105185,
+        "sha256_original": "4aad1a4b9ca131cbbf1b2ca6a47b4ab908458cfb70402131837a853b792b65bf",
+        "sha256_revogador": "19e4a2d472e57593a0fe8df096b0137203eb28a2e7442bc8cc7162477733d5ba",
+        "resultado": "remissao_reciproca_confirmada",
+        "limite": "Conflito textual em aberto. O vínculo cadastral não corrige a publicação."
+      },
+      "efeitos_especificos": [
+        {
+          "id_segmento": 2134876,
+          "sha256_texto_integra": "9f55970b6d4e96637c5af163ec5f783d18c5fb024d5bd168fa5c3889de855a90",
+          "alcance": "Referência para apuração do estoque de bebidas",
+          "valor_temporal": "1979-10-06"
+        },
+        {
+          "id_segmento": 2134880,
+          "sha256_texto_integra": "6573dce375650fc8201cb8466a45b0ab073729eb0f6478fd370f1505b0c94f6b",
+          "alcance": "Item 2. Data limite de apresentação da relação e da guia quitada",
+          "valor_temporal": "1979-10-15"
+        },
+        {
+          "id_segmento": 2134884,
+          "sha256_texto_integra": "28b41ad1f53a1d89b9cd2c1c72edcbcafd4480bdef5b173799a65e44bcc569c4",
+          "alcance": "Item 3. Aplicação dos selos em três dias contados do recebimento",
+          "valor_temporal": "P3D"
+        }
+      ]
     },
     {
       "id": 109529,
@@ -108,7 +140,27 @@
       ],
       "alcance": "Item I. Disciplina do imposto de importação desde a publicação indicada no SIJUT.",
       "inicio_especifico": "1969-10-08",
-      "termo_final": null
+      "termo_final": null,
+      "vinculo_sijut": {
+        "consulta": "2026-12-21",
+        "id": 110490,
+        "revogador": 14175,
+        "anotacao_revogacao": 256117,
+        "remissao_reciproca": 256116,
+        "segmento_revogador": 102856,
+        "sha256_original": "c5c36b7b4e6c7ec8d8f9bfe5fc99a2518c8061870c87e7c17d834b2086e75a34",
+        "sha256_revogador": "41b0f5c0ffcf4650f29969e7a428c53becc44d3b4cde1b57d81a573c7ea884b1",
+        "resultado": "remissao_reciproca_confirmada",
+        "limite": "Conflito textual em aberto. O vínculo cadastral não corrige a publicação."
+      },
+      "efeitos_especificos": [
+        {
+          "id_segmento": 2151550,
+          "sha256_texto_integra": "1a2f254f75ef4ededc9e06e6a6c23491b7000f9b9bb858d07da49cc433736218",
+          "alcance": "Item I. Início vinculado à publicação indicada pelo SIJUT",
+          "valor_temporal": "1969-10-08"
+        }
+      ]
     },
     {
       "id": 110672,
@@ -131,7 +183,27 @@
       ],
       "alcance": "Item I. Uso dos formulários de declaração de importação.",
       "inicio_especifico": "1975-01-02",
-      "termo_final": null
+      "termo_final": null,
+      "vinculo_sijut": {
+        "consulta": "2026-12-21",
+        "id": 110672,
+        "revogador": 14175,
+        "anotacao_revogacao": 256113,
+        "remissao_reciproca": 256112,
+        "segmento_revogador": 102856,
+        "sha256_original": "0e848b7408b2f0c0fbd27d011f9b045315ff85b171fa23154d7692c39c7b682f",
+        "sha256_revogador": "41b0f5c0ffcf4650f29969e7a428c53becc44d3b4cde1b57d81a573c7ea884b1",
+        "resultado": "remissao_reciproca_confirmada",
+        "limite": "Conflito textual em aberto. O vínculo cadastral não corrige a publicação."
+      },
+      "efeitos_especificos": [
+        {
+          "id_segmento": 2154328,
+          "sha256_texto_integra": "6664d23923234bde867a034f5429ec09510fca71de2c2c31b40d812c9de234fb",
+          "alcance": "Item I. Uso dos novos formulários no desembaraço aduaneiro",
+          "valor_temporal": "1975-01-02"
+        }
+      ]
     },
     {
       "id": 110674,
@@ -154,7 +226,27 @@
       ],
       "alcance": "Item IV. Início expresso dos itens anteriores.",
       "inicio_especifico": "1975-01-02",
-      "termo_final": null
+      "termo_final": null,
+      "vinculo_sijut": {
+        "consulta": "2026-12-21",
+        "id": 110674,
+        "revogador": 14175,
+        "anotacao_revogacao": 256115,
+        "remissao_reciproca": 256114,
+        "segmento_revogador": 102856,
+        "sha256_original": "10f20dc07772bad28d5758b823257d862360978af94d6fc5286684d62958150d",
+        "sha256_revogador": "41b0f5c0ffcf4650f29969e7a428c53becc44d3b4cde1b57d81a573c7ea884b1",
+        "resultado": "remissao_reciproca_confirmada",
+        "limite": "Conflito textual em aberto. O vínculo cadastral não corrige a publicação."
+      },
+      "efeitos_especificos": [
+        {
+          "id_segmento": 2154375,
+          "sha256_texto_integra": "7a55472439fc90458081f1baaf9b015942fe46a666b7881d68a4dc4f08f193c6",
+          "alcance": "Item IV. Início dos itens anteriores e revogação expressa da IN SRF 21 de 22/04/1970",
+          "valor_temporal": "1975-01-02"
+        }
+      ]
     },
     {
       "id": 111365,
@@ -211,7 +303,33 @@
       ],
       "alcance": "Item III. Internações de partes e peças de reposição.",
       "inicio_especifico": "1981-05-01",
-      "termo_final": null
+      "termo_final": null,
+      "vinculo_sijut": {
+        "consulta": "2026-12-21",
+        "id": 108811,
+        "revogador": 14331,
+        "anotacao_revogacao": 250793,
+        "remissao_reciproca": 250791,
+        "segmento_revogador": 105185,
+        "sha256_original": "794ad158db6ac9c9bd92381fd836a886afe1a52ec16a381721767e8129129fab",
+        "sha256_revogador": "19e4a2d472e57593a0fe8df096b0137203eb28a2e7442bc8cc7162477733d5ba",
+        "resultado": "remissao_reciproca_confirmada",
+        "limite": "Conflito textual em aberto. O vínculo cadastral não corrige a publicação."
+      },
+      "efeitos_especificos": [
+        {
+          "id_segmento": 2122841,
+          "sha256_texto_integra": "cbb36a90fdd6101e6b6d625788a8478c08ce3ab5abe88943833cb877be01a7eb",
+          "alcance": "Item 1.6. Mês de referência da base inicial de cálculo",
+          "valor_temporal": "1981-04"
+        },
+        {
+          "id_segmento": 2122843,
+          "sha256_texto_integra": "ee94564758f98ccba6525b3a55fe7bd4fb88d345f10a0642ef1073462eb1e185",
+          "alcance": "Item III. Aplicação às internações de partes e peças de reposição a partir desta data",
+          "valor_temporal": "1981-05-01"
+        }
+      ]
     },
     {
       "id": 107665,
@@ -234,7 +352,27 @@
       ],
       "alcance": "Exceção ao subitem 1.1 da IN 21/1983. Data citada pelo revogador coincide com a publicação. Sem termo final confirmado.",
       "inicio_especifico": null,
-      "termo_final": null
+      "termo_final": null,
+      "vinculo_sijut": {
+        "consulta": "2026-12-21",
+        "id": 107665,
+        "revogador": 14175,
+        "anotacao_revogacao": 256119,
+        "remissao_reciproca": 256118,
+        "segmento_revogador": 102856,
+        "sha256_original": "1b4ea5ce41c36abc28e6c3220e3e7ff92ee2cbc47fbb2678ae2e4cfe61a78ff2",
+        "sha256_revogador": "41b0f5c0ffcf4650f29969e7a428c53becc44d3b4cde1b57d81a573c7ea884b1",
+        "resultado": "remissao_reciproca_confirmada",
+        "limite": "Conflito textual em aberto. O vínculo cadastral não corrige a publicação."
+      },
+      "efeitos_especificos": [
+        {
+          "id_segmento": 2104508,
+          "sha256_texto_integra": "2ec77befc8355ad209d75008f5bbd545ce68fd0280bde5b9fde5ac849e77736e",
+          "alcance": "Exceção ao subitem 1.1 da IN SRF 21/1983 para os incisos IV e V do art. 15 do DL 37/1966. Sem data expressa.",
+          "valor_temporal": null
+        }
+      ]
     },
     {
       "id": 108504,

@@ -114,6 +114,9 @@ def main():
     rows = read('auditoria/temporal/pendencias-cadastrais.json')
     base = read('auditoria/efeitos/reconciliacao-26.json')['fichas']
     ok_ids, incertos, novos, ausentes = reconciliar(rows, base, coverage['data_corte'])
+    links = [r['id'] for r in base if r['id'] in incertos and
+             r.get('vinculo_sijut',{}).get('resultado') == 'remissao_reciproca_confirmada']
+    lines.append(f"Remissões recíprocas documentadas entre os pendentes {len(links)}/{len(incertos)}")
     lines += [f"Conflitos cadastrais brutos {len(rows)} · revogações documentadas {len(ok_ids)}",
               f"Identidade histórica pendente, sem termo final inferido {incertos}"]
     if novos or ausentes or len(rows) != coverage['cobertura_cadastral'].get('marcador_divergente_entre_coletas',0):
