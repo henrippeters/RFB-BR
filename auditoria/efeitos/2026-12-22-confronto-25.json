@@ -1,0 +1,428 @@
+{
+  "corte": "2026-12-21",
+  "analise": "2026-12-22",
+  "commit_inventario": "8057d7f73d5a6acb8059f5c19c26075677534ebd04c2ce8436f515bf470f933a",
+  "total": 20611,
+  "motivo_principal": {
+    "referencia_dou_inconclusiva": 212,
+    "revisar_historico_ou_integridade": 5282,
+    "outra_clausula_temporal": 15092,
+    "datas_divergentes": 20,
+    "segmento_vinculado_ou_inseguro": 5
+  },
+  "prioridade": [
+    "datas_divergentes",
+    "referencia_dou_inconclusiva",
+    "segmento_vinculado_ou_inseguro",
+    "revisar_historico_ou_integridade",
+    "outra_clausula_temporal"
+  ],
+  "metodo": "Uma vez por ato. Nas 15.092 ocorrências com outra cláusula como único motivo, a data da cláusula expressa coincide com a ficha, o índice e a referência bibliográfica. Permanecem os demais efeitos. Nos 25 casos abaixo, a comparação com o DOU se restringe à cláusula original. Lista vazia de páginas indica confronto não concluído. Não substituir o cadastro nem presumir aplicação atual.",
+  "confrontos": [
+    {
+      "id": 14729,
+      "ato": "Instrução Normativa SRF nº 111, de 23 de dezembro de 1994",
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/14729/visao/original",
+      "sha256": "849debf8b222a745a02382c0ce4454f8d0340db79e980f80c03ad59acdf22982",
+      "publicacao": "1994-12-30",
+      "inicio_cadastral": "1995-12-30",
+      "segmento_inventario": 111752,
+      "segmento_original": 111752,
+      "clausula_original": "Art. 2º Esta Instrução Normativa entra em vigor na data de sua publicação.",
+      "dou": [],
+      "resultado": "revisar"
+    },
+    {
+      "id": 25737,
+      "ato": "Portaria MF nº 260, de 5 de maio de 1994",
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/25737/visao/original",
+      "sha256": "35881303e0f5ec55f3dad6a8c601e64d5775c89824cfb352d508c6cbbb1009c7",
+      "publicacao": "1994-05-06",
+      "inicio_cadastral": "1994-05-10",
+      "segmento_inventario": 236201,
+      "segmento_original": 236201,
+      "clausula_original": "Art. 3º Esta Portaria entra em vigor na data de sua publicação.",
+      "dou": [],
+      "resultado": "revisar"
+    },
+    {
+      "id": 49306,
+      "ato": "Instrução Normativa SRF nº 25, de 18 de março de 1997",
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/49306/visao/original",
+      "sha256": "7e895010e3911c04735514619080f3f3fdc7b48258370e3617ef0189de162c65",
+      "publicacao": "1997-04-09",
+      "inicio_cadastral": "1997-05-22",
+      "segmento_inventario": 1382183,
+      "segmento_original": 1382183,
+      "clausula_original": "Art. 6º Esta Instrução Normativa entra em vigor na data de sua publicação.",
+      "dou": [],
+      "resultado": "revisar"
+    },
+    {
+      "id": 61417,
+      "ato": "Portaria SRF nº 2083, de 3 de novembro de 1998",
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/61417/visao/original",
+      "sha256": "8546229aa304eef347ea599544738ee118124d572bb0ae948c91a7c8fcceb372",
+      "publicacao": "1998-11-12",
+      "inicio_cadastral": "1998-11-13",
+      "segmento_inventario": 1501864,
+      "segmento_original": 1501864,
+      "clausula_original": "Art. 2o Esta Portaria entra em vigor na data de sua publicação.",
+      "dou": [],
+      "resultado": "revisar"
+    },
+    {
+      "id": 14929,
+      "ato": "Instrução Normativa SRF nº 139, de 22 de novembro de 1999",
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/14929/visao/original",
+      "sha256": "89a9f1f82cb07b9e43fccfcc5e57116ba7e394e6f1be2bb4efbeca37c0c41d09",
+      "publicacao": "1999-11-24",
+      "inicio_cadastral": "1999-11-24",
+      "segmento_inventario": 114198,
+      "segmento_original": 114198,
+      "clausula_original": "Art. 4o Esta Instrução Normativa entra em vigor na data de sua publicação.",
+      "dou": [],
+      "resultado": "revisar"
+    },
+    {
+      "id": 13010,
+      "ato": "Instrução Normativa SRF nº 10, de 31 de janeiro de 2000",
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/13010/visao/original",
+      "sha256": "08ef89bd5657b77ef4373f54af09a698ca70604c40066c21e5d303309065a35e",
+      "publicacao": "2000-02-09",
+      "inicio_cadastral": "2000-02-07",
+      "segmento_inventario": 88872,
+      "segmento_original": 88872,
+      "clausula_original": "Art. 9º Esta Instrução Normativa entra em vigor na data de sua publicação.",
+      "dou": [],
+      "resultado": "revisar"
+    },
+    {
+      "id": 65220,
+      "ato": "Instrução Normativa SRF nº 234, de 29 de outubro de 2002",
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/65220/visao/original",
+      "sha256": "48956d41703b164c2981efc52c273e9f55ceb6eb26152ca7946b5753c185f46c",
+      "publicacao": "2002-11-06",
+      "inicio_cadastral": "2002-11-07",
+      "segmento_inventario": 1540980,
+      "segmento_original": 1540980,
+      "clausula_original": "Art. 5º Esta Instrução Normativa entra em vigor na data de sua publicação.",
+      "dou": [
+        {
+          "fonte": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=1&pagina=27&data=06/11/2002&captchafield=firstAccess",
+          "sha256": "283ee25ddc071cf267d1bb3986d39464cf03ec9709fb6bcc8437a6d92af29d5e"
+        }
+      ],
+      "resultado": "Cláusula de publicação localizada no DOU. Preservar divergência cadastral."
+    },
+    {
+      "id": 112331,
+      "ato": "Resolução CGSIM nº 3, de 1º de julho de 2009",
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/112331/visao/original",
+      "sha256": "0fbecd57a1a4a7d4d12800a54b9af1670830938907417ca4dfe457fbc89c2dbd",
+      "publicacao": "2009-07-08",
+      "inicio_cadastral": "2020-09-12",
+      "segmento_inventario": 2183422,
+      "segmento_original": 2183422,
+      "clausula_original": "Art. 2º Esta Resolução entra em vigor na data de sua publicação.",
+      "dou": [
+        {
+          "fonte": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=2&pagina=36&data=08/07/2009&captchafield=firstAccess",
+          "sha256": "820285fbd107bd46001b31cd04d1136a8566557cade143ddc316b6cafbbcc3c5"
+        }
+      ],
+      "resultado": "Cláusula de publicação localizada no DOU. Preservar divergência cadastral."
+    },
+    {
+      "id": 15977,
+      "ato": "Instrução Normativa RFB nº 1012, de 25 de fevereiro de 2010",
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/15977/visao/original",
+      "sha256": "42335965ef6e43c3f33d8c8a2d4fd306b745dc24b5339e950d47d8f27e64b74b",
+      "publicacao": "2010-02-26",
+      "inicio_cadastral": "2010-02-25",
+      "segmento_inventario": 127927,
+      "segmento_original": 127927,
+      "clausula_original": "Art. 5º Esta Instrução Normativa entra em vigor na data de sua publicação.",
+      "dou": [
+        {
+          "fonte": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=1&pagina=17&data=26/02/2010&captchafield=firstAccess",
+          "sha256": "bc4512838545670a1c902939b3e847582e46d57bb7efcca528ea4f8d52f761d7"
+        }
+      ],
+      "resultado": "Cláusula de publicação localizada no DOU. Preservar divergência cadastral."
+    },
+    {
+      "id": 38595,
+      "ato": "Portaria MF nº 234, de 12 de março de 2010",
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/38595/visao/original",
+      "sha256": "dbb8ab33a2e1f03700755f088b1e79ce953dc9910d72931cfb96ad572037c275",
+      "publicacao": "2010-03-22",
+      "inicio_cadastral": "2012-03-22",
+      "segmento_inventario": 1237338,
+      "segmento_original": 1237338,
+      "clausula_original": "Art. 3º Esta Portaria entra em vigor na data de sua publicação.",
+      "dou": [],
+      "resultado": "revisar"
+    },
+    {
+      "id": 36349,
+      "ato": "Ato Declaratório Executivo Coana nº 12, de 6 de setembro de 2011",
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/36349/visao/original",
+      "sha256": "37f5d20c80db75363fcbbf21452c237fb1d1ef2da81765a3aa63264f1b17c95b",
+      "publicacao": "2011-09-14",
+      "inicio_cadastral": "2011-09-28",
+      "segmento_inventario": 756539,
+      "segmento_original": 756539,
+      "clausula_original": "Art. 3º Este Ato Declaratório entra em vigor na data de sua publicação.",
+      "dou": [
+        {
+          "fonte": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=1&pagina=24&data=14/09/2011&captchafield=firstAccess",
+          "sha256": "296524ce9f6aac398c1d4143e5dec93aa6f5b2072b2c87778758a9a3be2c34a2"
+        }
+      ],
+      "resultado": "Cláusula de publicação localizada no DOU. Preservar divergência cadastral."
+    },
+    {
+      "id": 69169,
+      "ato": "Portaria DRF/VIT nº 117, de 20 de junho de 2012",
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69169/visao/original",
+      "sha256": "662c1584470c1f495368279b2352eb3c9ffc8e0ec15625a3b70f1a80a09d2617",
+      "publicacao": "2012-06-22",
+      "inicio_cadastral": "2012-06-26",
+      "segmento_inventario": 1579283,
+      "segmento_original": 1579283,
+      "clausula_original": "Art.2º Esta Portaria entra em vigor na data de sua publicação.",
+      "dou": [],
+      "resultado": "revisar"
+    },
+    {
+      "id": 69333,
+      "ato": "Portaria DRF/SBC nº 63, de 22 de junho de 2012",
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69333/visao/original",
+      "sha256": "0df5caeb05319500604423a19bdae5c173c0a8f2d761c5ddfe2994cad7ee6699",
+      "publicacao": "2012-06-26",
+      "inicio_cadastral": "2015-11-10",
+      "segmento_inventario": 1580231,
+      "segmento_original": 1580231,
+      "clausula_original": "Art. 2º Esta Portaria entra em vigor na data de sua publicação.",
+      "dou": [],
+      "resultado": "revisar"
+    },
+    {
+      "id": 48918,
+      "ato": "Ato Declaratório Executivo Codac nº 71, de 27 de dezembro de 2013",
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/48918/visao/original",
+      "sha256": "46e82a84a409cb2060934ee738531cd47f49ef4a8d2c7a120cc9979d1356c3ce",
+      "publicacao": "2013-12-30",
+      "inicio_cadastral": "2014-01-02",
+      "segmento_inventario": 1378617,
+      "segmento_original": 1378617,
+      "clausula_original": "Art. 2º Este Ato Declaratório Executivo entra em vigor na data de sua publicação.",
+      "dou": [
+        {
+          "fonte": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=1&pagina=735&data=30/12/2013&captchafield=firstAccess",
+          "sha256": "97890dc004abffb0c2c3a6919422d618682f35d5c0fd53e208fe413f156344ae"
+        }
+      ],
+      "resultado": "Cláusula de publicação localizada no DOU. Preservar divergência cadastral."
+    },
+    {
+      "id": 97827,
+      "ato": "Ato Declaratório Executivo DRF/RJ1 nº 210, de 14 de dezembro de 2018",
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/97827/visao/original",
+      "sha256": "d1334134ec0bd341de4ba0a497907abffd6136886f08352619fafb2ce5aa7537",
+      "publicacao": "2018-12-31",
+      "inicio_cadastral": "2019-01-02",
+      "segmento_inventario": 1955286,
+      "segmento_original": 1955286,
+      "clausula_original": "Art. 4º - Este Ato Declaratório entra em vigor na data de sua publicação no Diário Oficial da União.",
+      "dou": [
+        {
+          "fonte": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=82&data=31/12/2018&captchafield=firstAccess",
+          "sha256": "a3bc717b58ea3870c9d5e466754e4033e314309ec7628bbcd31251d508247fc3"
+        }
+      ],
+      "resultado": "Cláusula de publicação localizada no DOU. Preservar divergência cadastral."
+    },
+    {
+      "id": 107839,
+      "ato": "Resolução CGSN nº 152, de 18 de março de 2020",
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/107839/visao/original",
+      "sha256": "5bd359c4bc97f2535b530004a330bd5c5408a859f2ff1f5f4b5198f1bcefca0a",
+      "publicacao": "2020-03-18",
+      "inicio_cadastral": "2020-03-19",
+      "segmento_inventario": 2107142,
+      "segmento_original": 2107142,
+      "clausula_original": "Art. 2º Esta Resolução entra em vigor na data de sua publicação.",
+      "dou": [
+        {
+          "fonte": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=603&pagina=1&data=18/03/2020&captchafield=firstAccess",
+          "sha256": "451c7582b2e0c52e69d0d2b712ee8e44e026a5f1999544ae9ab751d3370ebe48"
+        }
+      ],
+      "resultado": "Cláusula de publicação localizada no DOU. Preservar divergência cadastral."
+    },
+    {
+      "id": 107840,
+      "ato": "Portaria ME nº 103, de 17 de março de 2020",
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/107840/visao/original",
+      "sha256": "9d42c7c444e6d6e2aacf050cf18e2ff93a33118de200bb61038ecb1b43ce42d4",
+      "publicacao": "2020-03-18",
+      "inicio_cadastral": "2020-03-19",
+      "segmento_inventario": 2107155,
+      "segmento_original": 2107155,
+      "clausula_original": "Art. 4º Esta Portaria entra em vigor na data de sua publicação.",
+      "dou": [
+        {
+          "fonte": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=602&pagina=1&data=18/03/2020&captchafield=firstAccess",
+          "sha256": "af773e2e0855c86d49684fad726bd87e61119c00feba6f585ea3d2a7668c4a70"
+        }
+      ],
+      "resultado": "Cláusula de publicação localizada no DOU. Preservar divergência cadastral."
+    },
+    {
+      "id": 119663,
+      "ato": "Ato Declaratório Executivo DRF/SAO nº 60, de 3 de agosto de 2021",
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/119663/visao/original",
+      "sha256": "ff598db05288523520d3ccf1b0a179fe49cd19b9d2e5e2ea7222c5de64ab0572",
+      "publicacao": "2021-08-04",
+      "inicio_cadastral": "2021-08-04",
+      "segmento_inventario": 2282586,
+      "segmento_original": 2282586,
+      "clausula_original": "Art. 3° Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União.",
+      "dou": [
+        {
+          "fonte": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=135&data=04/08/2021&captchafield=firstAccess",
+          "sha256": "37c1496e097c095203ea3899c8a0a754200e55a49c8c524f2c484f3c88c22840"
+        }
+      ],
+      "resultado": "Cláusula original localizada no DOU. Conferir eventos posteriores."
+    },
+    {
+      "id": 123035,
+      "ato": "Portaria CGSNSE nº 81, de 18 de fevereiro de 2022",
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/123035/visao/original",
+      "sha256": "5a28377165c03b83b949ed03f4455320f945d8d746b10c0491a396563de06472",
+      "publicacao": "2022-02-18",
+      "inicio_cadastral": "2022-02-21",
+      "segmento_inventario": 2325078,
+      "segmento_original": 2325078,
+      "clausula_original": "Art. 2º Esta Portaria entra em vigor na data de sua publicação.&nbsp;&nbsp;",
+      "dou": [
+        {
+          "fonte": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=600&pagina=1&data=18/02/2022&captchafield=firstAccess",
+          "sha256": "f36d282f94217618cdbdc7e1678c067e84d0f60c787ca3c0b901475f4fbf1ed6"
+        }
+      ],
+      "resultado": "Cláusula de publicação localizada no DOU. Preservar divergência cadastral."
+    },
+    {
+      "id": 132611,
+      "ato": "Ato Declaratório Executivo DRF/MNS nº 73, de 9 de agosto de 2023",
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/132611/visao/original",
+      "sha256": "fa3a516b086ec22caa12e0c6a5f5659f47ca0fc5816c1846b79cf79ffbeb13b1",
+      "publicacao": "2023-08-10",
+      "inicio_cadastral": "2023-08-10",
+      "segmento_inventario": 2461055,
+      "segmento_original": 2457255,
+      "clausula_original": "Art. 3º Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União.",
+      "dou": [
+        {
+          "fonte": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=34&data=10/08/2023&captchafield=firstAccess",
+          "sha256": "bb3bc190aa1b574905155e4af01c2b5bf1779c18a17c573aa9269854395dbe7a"
+        }
+      ],
+      "resultado": "Cláusula original localizada no DOU. Conferir eventos posteriores. Numeração da primeira publicação distinta do segmento do inventário."
+    },
+    {
+      "id": 138136,
+      "ato": "Ato Declaratório Executivo IRF/CGZ nº 11, de 27 de setembro de 2023",
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/138136/visao/original",
+      "sha256": "0e5e3f3e6ddec2e164bf2be1067f06f7a295f4fab17ccc8819c5d864dcc65e66",
+      "publicacao": "2024-05-20",
+      "inicio_cadastral": "2024-05-20",
+      "segmento_inventario": 2524737,
+      "segmento_original": 2524737,
+      "clausula_original": "Art. 2º - Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União.",
+      "dou": [
+        {
+          "fonte": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=33&data=20/05/2024&captchafield=firstAccess",
+          "sha256": "045cbb85c25239b4cdb9c1c00be8d05566943387a8425cf004aa53c65d4592c7"
+        }
+      ],
+      "resultado": "Cláusula original localizada no DOU. Conferir eventos posteriores."
+    },
+    {
+      "id": 141874,
+      "ato": "Portaria MF nº 1801, de 12 de novembro de 2024",
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/141874/visao/original",
+      "sha256": "5846ff9334bf7bfea0a20bfe9f51583f71c93a8f58a3f8e14bb7bd28f728765e",
+      "publicacao": "2024-11-13",
+      "inicio_cadastral": "2024-12-03",
+      "segmento_inventario": 2579246,
+      "segmento_original": 2579246,
+      "clausula_original": "Art. 5º Esta Portaria entra em vigor na data de sua publicação.",
+      "dou": [
+        {
+          "fonte": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=69&data=13/11/2024&captchafield=firstAccess",
+          "sha256": "5049af178893d648e5f4a148f467418e836b8d909aaa2db7878d0dc39c87c18e"
+        }
+      ],
+      "resultado": "Cláusula de publicação localizada no DOU. Preservar divergência cadastral."
+    },
+    {
+      "id": 143134,
+      "ato": "Ato Declaratório Executivo DRF/MAC nº 1, de 26 de fevereiro de 2025",
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/143134/visao/original",
+      "sha256": "b64a886525a56ea1551adcf9aac056e3835ce60b790ebe1fba286d7e78d32962",
+      "publicacao": "2025-03-07",
+      "inicio_cadastral": "2025-03-07",
+      "segmento_inventario": 2626505,
+      "segmento_original": 2597100,
+      "clausula_original": "Art. 2º Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União.",
+      "dou": [
+        {
+          "fonte": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=72&data=07/03/2025&captchafield=firstAccess",
+          "sha256": "b3c22e5825135e4351cd307bc647c2f14e18aee35300e03a967b69eb370455a3"
+        }
+      ],
+      "resultado": "Cláusula original localizada no DOU. Conferir eventos posteriores. Numeração da primeira publicação distinta do segmento do inventário."
+    },
+    {
+      "id": 152743,
+      "ato": "Portaria Carf nº 2325, de 5 de agosto de 2026",
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/152743/visao/original",
+      "sha256": "74aa8dc6003413e6f097488c722bfb394075c570fbee01f50c713734adc725ff",
+      "publicacao": "2026-08-06",
+      "inicio_cadastral": "2026-08-07",
+      "segmento_inventario": 2721395,
+      "segmento_original": 2721395,
+      "clausula_original": "Art. 21. Esta Portaria entra em vigor na data de sua publicação no Diário Oficial da União.",
+      "dou": [
+        {
+          "fonte": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=601&pagina=4&data=06/08/2026&captchafield=firstAccess",
+          "sha256": "b0fa63a682cfa9b8816105aadad497b03a4c4951582314db97f51e4636bf7835"
+        }
+      ],
+      "resultado": "Cláusula de publicação localizada no DOU. Preservar divergência cadastral."
+    },
+    {
+      "id": 153913,
+      "ato": "Portaria PGFN nº 2970, de 29 de setembro de 2026",
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/153913/visao/original",
+      "sha256": "b9986160d7f46d6d3d8b6edc37b82deecd25c920bf46cf9e66e2ccd5d8a05efc",
+      "publicacao": "2026-10-01",
+      "inicio_cadastral": "2026-10-02",
+      "segmento_inventario": 2739007,
+      "segmento_original": 2739007,
+      "clausula_original": "Art. 22. Esta Portaria entra em vigor na data de sua publicação.",
+      "dou": [
+        {
+          "fonte": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=602&pagina=4&data=01/10/2026&captchafield=firstAccess",
+          "sha256": "b1dfd005f93a71ade3ca9642eb7b4a40e3838e578bdb82321ad98cb6f981ddca"
+        }
+      ],
+      "resultado": "Cláusula de publicação localizada no DOU. Preservar divergência cadastral."
+    }
+  ]
+}
