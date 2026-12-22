@@ -60,3 +60,9 @@ O [resumo dos ciclos](https://github.com/henrippeters/RFB-BR/actions/workflows/m
 As [22 exceções de inteiro teor](auditoria/2026-12-21/excecoes-externas.json) estão separadas por dependência externa. A lista de referência permanece imutável e é comparada com a auditoria diária. A saída de um ID da lista requer conferência da cópia, dos anexos e da identidade. As [cláusulas de dezembro](auditoria/2026-12-21/efeitos-dezembro.json) distinguem vigência, efeitos, condições e prazos. O lote não cobre todo o acervo.
 
 O [confronto de dezembro](auditoria/2026-12-21/efeitos-dezembro.json) registra também as datas do portal CGIBS e os hashes dos Atos Técnicos Conjuntos 15 a 17 e das Portarias Conjuntas 16 e 17. A aprovação de documentação técnica não estabelece por si só a obrigatoriedade de uso de um sistema por uma operação específica. Para créditos presumidos de 2027, consultar o evento de referência de cada dispositivo e os anexos correspondentes.
+
+### Dispositivos com relevância temporal
+
+O [inventário diário](auditoria/dispositivos/resumo.json) verifica a identidade e o hash das redações disponíveis e localiza expressões de vigência, efeitos, transição, revogação e prazo. Os arquivos anuais JSONL compactados em gzip guardam a posição no vetor original (a partir de 1), o identificador do segmento e o SHA-256 do campo textoIntegra em UTF-8. O mesmo ID pode ter mais de uma versão. O artigo indicado pode pertencer a uma citação. A ausência de expressão ou de corpo segmentado não determina a vigência.
+
+A [revisão da IN 2352](auditoria/efeitos/2026/IN-2352.json) vincula o comando de revogação à redação inicial e às alterações intermediárias. A [Portaria 397](auditoria/efeitos/2026/SRRF06-397.json) distingue vigência, suspensão local e prazo sem data substitutiva expressa. As páginas estão no [manifesto do DOU](auditoria/2026-12-17/provas-dou.json).

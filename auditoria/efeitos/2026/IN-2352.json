@@ -24,6 +24,254 @@
     }
   ],
   "pendencias": [
-    "Reconferir as redações históricas de cada dispositivo no SIJUT e no exemplar do DOU antes de substituir textos das normas afetadas."
-  ]
+    "O SIJUT mantém texto visível no art. 357 da IN 2121 mesmo com vínculo expresso de revogação. Não inferir vigência da visibilidade. Datas de cancelamento individual dependem do caso."
+  ],
+  "revisao": "2026-12-21",
+  "paginas_dou": {
+    "11": "b7fb5d294b2be579f703291717da5e7a4e250eeb1bf62c8bcca7b807e39fda9f",
+    "12": "4b5763bf734f2b736c5a04126af51ff0090d082c1a80cbcc58e2782a03047ca7",
+    "14": "8e7b279b862d38d249efb4f42984591bb704b4d986d9de8e7c6edeae71125d1e",
+    "25": "fd2e1709764b74edd54d3a7684d1fc3eebdc79f8c1fc2cb7b197ca8d7e87b76d",
+    "35": "4bc0be474d3cb5500601cd245f6c3146be77c7ce932cf70d240731a5828b9bfc",
+    "37": "0ea911fd421ab466d49330bdb146687d880229bd83294d97e0366df80ba84899",
+    "68": "18b9162d860762d68f2e5b287718edad6ce84f7e9761b59a4f07b24767e6a231",
+    "75": "dc284698060253ddecb0c171551106bdb364703a31b1f01c5761836d38d617c1",
+    "77": "346d0fe0750fcb9c8ec3cc0af3b0b46972f8578a2b2ca9bb8489494721036c4c",
+    "85": "cc3b4d18d8a0c100ac32e1839d19ef861411682a7910a8ac7f27c23c3d2f3bb2",
+    "86": "2879449231d41277287d6e9ce1faea289452dd21c78b4c4b0d6421c2dbd7cad4",
+    "87": "3cb3c777d4da6140ed8d04e513984f4e28d3220b2a085349ac05a29b8ff23e85",
+    "88": "fe9b6e04c287b4234ab73c76a5d716f34a3ae19b9df4a5e3fa447cbe28dcb84a",
+    "90": "0665c956ba1dee856f3b8b1da14451008aadc5c1c386bf3112ea279d84f0eb80",
+    "114": "e0cf494d9d627aaf53e819c3b9680045f6c50d742b388d701ad187d0a1e69ca0",
+    "136": "9d09223dea93080ab595c76b6a97c9617a004214abefba7275cbe9dc9ef46ee5",
+    "142": "31b2a146e24c266d39accc04f6682224d892fce4e18d7d33a3f4ee8b9e9e7eb3"
+  },
+  "fontes_sijut": [
+    {
+      "id": 154937,
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/154937/visao/original",
+      "sha256": "0acf51033c8944aa7d0696178e8a1427019490650d06764dae863be624f4899b",
+      "publicacao": "2026-12-04"
+    },
+    {
+      "id": 154937,
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/154937/visao/vigente",
+      "sha256": "f25b3ef53a4f2e9c3b5b7e9c71e23627d35b116ba1b689111326e3320b4dff8f",
+      "publicacao": "2026-12-04"
+    },
+    {
+      "id": 127905,
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/127905/visao/original",
+      "sha256": "9e36aab408163dbc2032e0d0e0c33e5fba3fb6a6bea81f8f0bf5fa4e8ed4b01a",
+      "publicacao": "2022-12-20"
+    },
+    {
+      "id": 127905,
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/127905/visao/vigente",
+      "sha256": "0ccb960bf2448845c7eae3c897961d35d45876dbdb8df9b79e911ba01548e5fe",
+      "publicacao": "2022-12-20"
+    },
+    {
+      "id": 43351,
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/43351/visao/original",
+      "sha256": "de2b4f30c8e82dcc262bd021530155f030b121a7b7933ed4bb57387a50564098",
+      "publicacao": "2013-07-01"
+    },
+    {
+      "id": 43351,
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/43351/visao/vigente",
+      "sha256": "7da45c7b0d73710415e5c33ea31cbcbc3db6802468e52a5a65ce5b41725982f9",
+      "publicacao": "2013-07-01"
+    },
+    {
+      "id": 129136,
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/129136/visao/original",
+      "sha256": "80d4d95e2897d0f55209f19cefe6fc83b28497812404fc9a0cbc57c5ba8f0574",
+      "publicacao": "2023-02-24"
+    },
+    {
+      "id": 144058,
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/144058/visao/original",
+      "sha256": "9a93d0485e7b5a404623cd08235154477e819f2fd0bd5dac9c019217d96ba468",
+      "publicacao": "2025-04-30"
+    },
+    {
+      "id": 132085,
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/132085/visao/original",
+      "sha256": "ca2e660461ebe49f4bef6e79c7e1640b61b8215443b78d746032f1b4f01da6a1",
+      "publicacao": "2023-07-18"
+    }
+  ],
+  "confronto": "78 segmentos visíveis da IN 2352 localizados nas páginas 11 e 12 da seção 1-B. Para os textos anteriores, 15 segmentos em 13 dispositivos, incluindo dois incisos subordinados. Comparação alfanumérica NFKC após retirar HTML. Hash de segmento em UTF-8 após retirar HTML, decodificar entidades e unir espaços. Os hashes de fonte identificam a resposta bruta.",
+  "dispositivos": [
+    {
+      "id": 127905,
+      "segmento": 2399026,
+      "artigo": "357",
+      "pagina_original": 68,
+      "sha256_texto_original": "722c5c3ddd03030a5df936925bb463fc9b61b6cccfba72e369bcba5b02f5994e",
+      "segmento_revogador": 2753466,
+      "revogacao_expressa": "2026-12-04",
+      "intermediaria": {
+        "alterador": 144058,
+        "segmento": 2608835,
+        "inicio": "30/04/2025",
+        "pagina_alteracao": 136,
+        "pagina_vigencia": 142,
+        "sha256_texto": "d32374919271a174cf06cfa40eb2e5c33550fbbd49bb79b560c8c4406576fef3"
+      }
+    },
+    {
+      "id": 127905,
+      "segmento": 2399619,
+      "artigo": "467",
+      "pagina_original": 75,
+      "sha256_texto_original": "fe58f04102b6e6eff8b322c9165034cf012fe265c7d4400803ee922fe9a5ebd2",
+      "segmento_revogador": 2753467,
+      "revogacao_expressa": "2026-12-04"
+    },
+    {
+      "id": 127905,
+      "segmento": 2399845,
+      "artigo": "515",
+      "pagina_original": 77,
+      "sha256_texto_original": "dbc38fedc10e80fc65512b77e59ba0853cdb3bf7104044bef28dba6b19bfdc4d",
+      "segmento_revogador": 2753468,
+      "revogacao_expressa": "2026-12-04"
+    },
+    {
+      "id": 127905,
+      "segmento": 2400489,
+      "artigo": "612",
+      "pagina_original": 85,
+      "sha256_texto_original": "f59c5411a389643e3e67f53f3797375eebde28da36a9144b8cd701f4216661c1",
+      "segmento_revogador": 2753469,
+      "revogacao_expressa": "2026-12-04"
+    },
+    {
+      "id": 127905,
+      "segmento": 2400589,
+      "artigo": "636",
+      "pagina_original": 86,
+      "sha256_texto_original": "49ed19278e264cc798d0693450cfa8386fb0d9d3032e1ae6a56007895ba7f3e8",
+      "segmento_revogador": 2753470,
+      "revogacao_expressa": "2026-12-04"
+    },
+    {
+      "id": 127905,
+      "segmento": 2400706,
+      "artigo": "654",
+      "pagina_original": 87,
+      "sha256_texto_original": "fb0d892ee098e3ee2e589abfb71d244802a5ff58883c77ca2125cc545adc0648",
+      "segmento_revogador": 2753471,
+      "revogacao_expressa": "2026-12-04"
+    },
+    {
+      "id": 127905,
+      "segmento": 2400781,
+      "artigo": "669",
+      "pagina_original": 88,
+      "sha256_texto_original": "d55768c7146ec9b6e50cbfd2377e68607d0fe2e870ba9d8c8d569e7d9edd3ba5",
+      "segmento_revogador": 2753472,
+      "revogacao_expressa": "2026-12-04"
+    },
+    {
+      "id": 127905,
+      "segmento": 2400782,
+      "artigo": "670",
+      "pagina_original": 88,
+      "sha256_texto_original": "328330621445690b4a0bc78b9b397d5e30a408fa0f0bb913c3e3f298e92f1303",
+      "segmento_revogador": 2753472,
+      "revogacao_expressa": "2026-12-04",
+      "intermediaria": {
+        "alterador": 132085,
+        "segmento": 2450468,
+        "inicio": "18/07/2023",
+        "pagina_alteracao": 35,
+        "pagina_vigencia": 37,
+        "sha256_texto": "c8cd3327db97f494f2755c205476efdb3433446aed91c8ce7b30578f23880f19"
+      }
+    },
+    {
+      "id": 127905,
+      "segmento": 2400783,
+      "artigo": "671",
+      "pagina_original": 88,
+      "sha256_texto_original": "f6e07733511de4cef5b1b478fd972000b8bcbcb804c45895b63d7cc39cb61364",
+      "segmento_revogador": 2753472,
+      "revogacao_expressa": "2026-12-04"
+    },
+    {
+      "id": 127905,
+      "segmento": 2400934,
+      "artigo": "710",
+      "pagina_original": 90,
+      "sha256_texto_original": "10649abf7ed7258dfbd12f64e5e2dd0241c08fafa06a1075248712a71f101b47",
+      "segmento_revogador": 2753473,
+      "revogacao_expressa": "2026-12-04"
+    },
+    {
+      "id": 43351,
+      "segmento": 1312448,
+      "artigo": "15",
+      "pagina_original": 25,
+      "sha256_texto_original": "40850e6b931d5eec8b320d25dd6c2bed7dba3a7e0ae0936d2a5bcdd790bd717b",
+      "segmento_revogador": 2753475,
+      "revogacao_expressa": "2026-12-04"
+    },
+    {
+      "id": 43351,
+      "segmento": 1312457,
+      "artigo": "17 § 1º",
+      "pagina_original": 25,
+      "sha256_texto_original": "71b17026621fd1832b16fb6792095ab23a0ffb376a3c478ac5312350650ddaca",
+      "segmento_revogador": 2753476,
+      "revogacao_expressa": "2026-12-04"
+    },
+    {
+      "id": 43351,
+      "segmento": 1312458,
+      "artigo": "17 § 1º I",
+      "pagina_original": 25,
+      "sha256_texto_original": "6ece9f9129321e3894a3127ff09346951e41eb8771cb81c64e62beb6faf1a351",
+      "segmento_revogador": 2753476,
+      "revogacao_expressa": "2026-12-04"
+    },
+    {
+      "id": 43351,
+      "segmento": 1312459,
+      "artigo": "17 § 1º II",
+      "pagina_original": 25,
+      "sha256_texto_original": "f74f8d5100b397729ffe3e11c807f686bc6ace6078b66a264b3e1d8e93aded54",
+      "segmento_revogador": 2753476,
+      "revogacao_expressa": "2026-12-04"
+    },
+    {
+      "id": 43351,
+      "segmento": 1312460,
+      "artigo": "17 § 2º",
+      "pagina_original": 25,
+      "sha256_texto_original": "b7bd8f8a4808e5ea0c40b7ec0e898e42f2655cfb062e1f66a8877a9b1716f0ca",
+      "segmento_revogador": 2753476,
+      "revogacao_expressa": "2026-12-04",
+      "intermediaria": {
+        "alterador": 129136,
+        "segmento": 2416030,
+        "inicio": "01/03/2023",
+        "pagina_alteracao": 14,
+        "pagina_vigencia": 14,
+        "sha256_texto": "29b6c8c89c6c484a3416545265a07c1c5e8ff982764eee1984d0fa61f37d1da2"
+      }
+    }
+  ],
+  "regras": {
+    "10": "Até sessenta dias desde o protocolo, em caráter preferencial. Interrupção por instrução insuficiente ou complementação. Suspensão enquanto faltar manifestação favorável do art. 9º. Não calcular data final sem os eventos do processo.",
+    "3 § 2º": "Validade de trinta dias para comprovação dos requisitos dos incisos I a VIII. Não confundir com prazo de decisão.",
+    "8 parágrafo único": "Coabilitação acompanha os procedimentos, requisitos, efeitos e hipóteses de cancelamento da habilitação.",
+    "14 I": "A pedido, observar a data indicada no despacho decisório.",
+    "14 II": "Aplicar a legislação específica quando cabível.",
+    "14 III": "De ofício e sem regra específica, considerar o fato motivador.",
+    "14 §§ 1º e 2º": "Perda do benefício a partir dos efeitos do cancelamento. Recolhimento dos valores indevidos sujeito à disciplina aplicável.",
+    "15 e 16": "Revogações parciais na publicação. Preservar o caput do art. 17 da IN 1370."
+  }
 }
