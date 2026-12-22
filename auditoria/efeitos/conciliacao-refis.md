@@ -1,0 +1,30 @@
+# Conciliação das 13 referências do Refis
+
+[Confronto, hashes e URLs das páginas](2026-12-22-dou-175.json)
+
+O campo cadastro_documental preserva a leitura do DOU ao lado do cadastro recebido. As datas da edição localizada são a base da cláusula de entrada em vigor nos 13 casos. A coluna de efeitos traz apenas as datas expressas no art. 1º ou no quadro respectivo. Um traço não autoriza presumir retroatividade.
+
+| SIJUT | Ato no DOU | Publicação SIJUT | Edição do DOU | Página inicial | Efeito específico |
+|---|---|---|---|---|---|
+| [69050](https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69050/visao/original) | 2012-11-06 | 2012-11-08 | [2012-11-08](https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=1&pagina=17&data=08/11/2012&captchafield=firstAccess) | 17 | — |
+| [69061](https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69061/visao/original) | 2012-08-24 | 2012-08-30 | [2012-08-30](https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=1&pagina=28&data=30/08/2012&captchafield=firstAccess) | 28 | 2012-02-01 |
+| [69065](https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69065/visao/original) | 2012-10-05 | 2012-10-05 | [2012-10-08](https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=1&pagina=38&data=08/10/2012&captchafield=firstAccess) | 38 | — |
+| [69072](https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69072/visao/original) | 2011-11-18 | 2011-11-18 | [2011-11-30](https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=1&pagina=24&data=30/11/2011&captchafield=firstAccess) | 24 | 2011-12-01 |
+| [69127](https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69127/visao/original) | 2011-11-14 | 2011-12-16 | [2011-12-16](https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=1&pagina=61&data=16/12/2011&captchafield=firstAccess) | 61 | — |
+| [69129](https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69129/visao/original) | 2011-11-14 | 2011-12-16 | [2011-12-16](https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=1&pagina=61&data=16/12/2011&captchafield=firstAccess) | 61 | — |
+| [69170](https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69170/visao/original) | 2012-01-07 | 2012-02-09 | [2012-02-09](https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=1&pagina=20&data=09/02/2012&captchafield=firstAccess) | 20 | 2012-03-01 |
+| [69224](https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69224/visao/original) | 2012-02-01 | 2012-02-03 | [2012-02-03](https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=1&pagina=45&data=03/02/2012&captchafield=firstAccess) | 45 | — |
+| [69235](https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69235/visao/original) | 2012-07-26 | 2012-07-30 | [2012-07-30](https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=1&pagina=63&data=30/07/2012&captchafield=firstAccess) | 63 | 2012-08-01 |
+| [69301](https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69301/visao/original) | 2012-06-22 | 2012-06-26 | [2012-06-25](https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=1&pagina=28&data=25/06/2012&captchafield=firstAccess) | 28 | — |
+| [69309](https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69309/visao/original) | 2012-07-20 | 2012-07-24 | [2012-07-24](https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=1&pagina=18&data=24/07/2012&captchafield=firstAccess) | 18 | 2006-10-01 |
+| [69323](https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69323/visao/original) | 2012-08-03 | 2012-08-29 | [2012-08-29](https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=1&pagina=29&data=29/08/2012&captchafield=firstAccess) | 29 | 2012-09-01 |
+| [69444](https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69444/visao/original) | 2012-10-10 | 2012-10-11 | [2012-10-17](https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=1&pagina=109&data=17/10/2012&captchafield=firstAccess) | 109 | 2011-09-01 |
+
+A referência 69309 mantém duas denominações porque o cabeçalho do DOU indica Ato Declaratório Executivo e o art. 2º usa Portaria. A referência 69301 exige considerar também a nulidade expressa no art. 2º.
+
+## Comprovantes a obter
+
+- [Resolução CTSI/RFB nº 1, de 19 de março de 2013](https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/104354/visao/original) — SIJUT informa só a data de 19/03/2013. O anexo trata de produtos da Suari e não identifica o veículo. Exigir comprovante de publicação antes de aplicar o art. 3º. Identificar veículo, edição e página. Não presumir DOU ou BP.
+- [Portaria SRF nº 1, de 2 de janeiro de 2002](https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/20264/visao/original) — Nota SIJUT da própria Portaria identifica Boletim Central nº 4 de 07/01/2002. Art. 6º vincula vigência à publicação. Art. 4º da Portaria RFB 10.463/2007 remete a BP nº 01/02 e prevê revogação formal sem interrupção da força normativa. Preservar a diferença das citações. Confirmar o exemplar e a página do boletim. Não atribuir página do DOU.
+- [Portaria RFB nº 10463, de 1º de junho de 2007](https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/30779/visao/original) — Art. 5º vincula o início à publicação. A referência do preâmbulo ao DOU de 09/01/2001 é de outro ato. A Portaria RFB 165/2008, arts. 4º e 5º, revoga a 10.463 e prevê vigência na assinatura em 25/01/2008. A determinação de publicação no Boletim de Serviço refere-se à 165. Edição e página do ato de 2007.
+- [Instrução Normativa SRF nº 123, de 28 de dezembro de 2000](https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/52184/visao/original) — Art. 16 da IN SRF 110/2001 confirma revogação formal sem interrupção da força normativa. Art. 15 da revogadora vincula início à publicação. DOU de 04/01/2002, seção 1, p. 22. Página original da IN 123/2000 de 28/12/2000.

@@ -5,10 +5,10 @@
     "veiculo_indeterminado": 1,
     "pagina_localizada": 158,
     "pagina_pendente": 3,
-    "localizado_com_divergencia": 13
+    "divergencia_conciliada_por_fonte": 13
   },
   "pdfs_distintos": 150,
-  "metodo": "Vincular id e sha256_sijut à fonte original na base. Provas em ordem de leitura pelo SHA-256 no manifesto auditoria/2026-12-17/provas-dou.json. A paginação impressa pode diferir do parâmetro pagina. Quando indicado, blocos_coincidentes conta blocos de 27 caracteres normalizados em outros segmentos além da cláusula de vigência coincidente, após cabeçalho com número e data. Nos demais, confronto dirigido de cabeçalhos, órgão e conteúdo em extração de texto ou fac-símile. Divergências ficam abertas para revisão temporal.",
+  "metodo": "Vincular id e sha256_sijut à fonte original na base. Provas em ordem de leitura pelo SHA-256 no manifesto auditoria/2026-12-17/provas-dou.json. A paginação impressa pode diferir do parâmetro pagina. Quando indicado, blocos_coincidentes conta blocos de 27 caracteres normalizados em outros segmentos além da cláusula de vigência coincidente, após cabeçalho com número e data. Nos demais, confronto dirigido de cabeçalhos, órgão e conteúdo em extração de texto ou fac-símile. As 13 divergências têm cadastro documental separado dos valores originais. A data do cabeçalho não substitui a data da edição. Marco da cláusula calculado para a publicação localizada, sujeito a retificação ou prova de edição anterior. Nulo no art. 1º significa que não foi atribuída data específica. A conciliação não altera o cadastro da Receita.",
   "veiculo": {
     "id": 104354,
     "anexo": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/104354/anexo/54319",
@@ -21,7 +21,13 @@
       "ato": "Resolução CTSI/RFB nº 1, de 19 de março de 2013",
       "sha256_sijut": "a3e08ec9791b0c3a67cdc42f31f592b79d477f9175def60127f6c1a1f4e93924",
       "publicacao_sijut": "2013-03-19",
-      "resultado": "veiculo_indeterminado"
+      "resultado": "veiculo_indeterminado",
+      "revisao_documental": {
+        "classificacao": "veiculo_indeterminado",
+        "prova": "SIJUT informa só a data de 19/03/2013. O anexo trata de produtos da Suari e não identifica o veículo. Exigir comprovante de publicação antes de aplicar o art. 3º.",
+        "pendencia": "Identificar veículo, edição e página. Não presumir DOU ou BP.",
+        "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/104354/visao/original"
+      }
     },
     {
       "id": 13548,
@@ -107,7 +113,13 @@
       "ato": "Portaria SRF nº 1, de 2 de janeiro de 2002",
       "sha256_sijut": "227c22bed793fc19997b957298ab8be2caf33c3a8f39a6a1a1645ad7a2edc2ad",
       "publicacao_sijut": "2002-01-07",
-      "resultado": "pagina_pendente"
+      "resultado": "pagina_pendente",
+      "revisao_documental": {
+        "classificacao": "boletim_identificado_sem_fac_simile",
+        "prova": "Nota SIJUT da própria Portaria identifica Boletim Central nº 4 de 07/01/2002. Art. 6º vincula vigência à publicação. Art. 4º da Portaria RFB 10.463/2007 remete a BP nº 01/02 e prevê revogação formal sem interrupção da força normativa. Preservar a diferença das citações.",
+        "pendencia": "Confirmar o exemplar e a página do boletim. Não atribuir página do DOU.",
+        "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/20264/visao/original"
+      }
     },
     {
       "id": 20808,
@@ -179,7 +191,16 @@
       "ato": "Portaria RFB nº 10463, de 1º de junho de 2007",
       "sha256_sijut": "97a71b8689de087d971a051fa46c33739bf4829bdde5192f55c2d20681dfe238",
       "publicacao_sijut": "2007-06-01",
-      "resultado": "pagina_pendente"
+      "resultado": "pagina_pendente",
+      "revisao_documental": {
+        "classificacao": "veiculo_original_a_confirmar",
+        "prova": "Art. 5º vincula o início à publicação. A referência do preâmbulo ao DOU de 09/01/2001 é de outro ato. A Portaria RFB 165/2008, arts. 4º e 5º, revoga a 10.463 e prevê vigência na assinatura em 25/01/2008. A determinação de publicação no Boletim de Serviço refere-se à 165.",
+        "revogador": 24142,
+        "sha256_revogador": "0230ac3cb9d565fae1727ca0145633a3513591329eb7dc5b226a28adb4db645f",
+        "pendencia": "Edição e página do ato de 2007.",
+        "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/30779/visao/original",
+        "fonte_revogador": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/24142/visao/original"
+      }
     },
     {
       "id": 36369,
@@ -255,7 +276,17 @@
       "ato": "Instrução Normativa SRF nº 123, de 28 de dezembro de 2000",
       "sha256_sijut": "d31fc6538835fffb9d331a89ca8e9179dbcabc21e2a32235057b2c225acc5480",
       "publicacao_sijut": "2000-12-29",
-      "resultado": "pagina_pendente"
+      "resultado": "pagina_pendente",
+      "revisao_documental": {
+        "classificacao": "revogacao_confirmada_original_pendente",
+        "prova": "Art. 16 da IN SRF 110/2001 confirma revogação formal sem interrupção da força normativa. Art. 15 da revogadora vincula início à publicação. DOU de 04/01/2002, seção 1, p. 22.",
+        "dou_revogador": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=1&pagina=22&data=04/01/2002&captchafield=firstAccess",
+        "revogador": 14723,
+        "sha256_revogador": "3fba673a118cc66b2a0a11e40f447de16d742f70403dbb4ff9c50de326f0da4a",
+        "pendencia": "Página original da IN 123/2000 de 28/12/2000.",
+        "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/52184/visao/original",
+        "fonte_revogador": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/14723/visao/original"
+      }
     },
     {
       "id": 58603,
@@ -419,14 +450,31 @@
       "ato": "Portaria DRF/VIT nº 176, de 29 de outubro de 2012",
       "sha256_sijut": "39498ab9dd22f62e252891e1dbd9b8afb08acfbab0402331f6a9cedb0b02d1c1",
       "publicacao_sijut": "2012-11-08",
-      "resultado": "localizado_com_divergencia",
+      "resultado": "divergencia_conciliada_por_fonte",
       "edicao": "2012-11-08",
       "secao": 1,
       "pagina_inicial": 17,
       "provas": [
         "e154887d85b5749945339b73135ecdd326da803c54ed653a7c7870ea73736082"
       ],
-      "observacao": "Data do ato no DOU 06/11/2012."
+      "observacao": "Data do ato no DOU 06/11/2012.",
+      "cadastro_documental": {
+        "fonte_sijut": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69050/visao/original",
+        "segmentos": [
+          1578214
+        ],
+        "data_ato_dou": "2012-11-06",
+        "tipo_cabecalho_dou": "Portaria",
+        "tipo_sijut": "Portaria",
+        "publicacao_dou": "2012-11-08",
+        "artigo_vigencia": 2,
+        "inicio_pela_clausula_de_publicacao": "2012-11-08",
+        "efeito_art_1": "insubsistência da exclusão",
+        "data_especifica_art_1": null,
+        "paginas": [
+          "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=1&pagina=17&data=08/11/2012&captchafield=firstAccess"
+        ]
+      }
     },
     {
       "id": 69052,
@@ -543,14 +591,31 @@
       "ato": "Portaria DRF/CTA nº 141, de 28 de agosto de 2012",
       "sha256_sijut": "b1b8a67753b3da39404b198589da01bae7a67cce1e2c96c4604ea1a4dd0539c2",
       "publicacao_sijut": "2012-08-30",
-      "resultado": "localizado_com_divergencia",
+      "resultado": "divergencia_conciliada_por_fonte",
       "edicao": "2012-08-30",
       "secao": 1,
       "pagina_inicial": 28,
       "provas": [
         "9cdae731215fda8b18958ea303cf73bc58b61db84b2233ab79f616769f4ba63f"
       ],
-      "observacao": "Data do ato no DOU 24/08/2012."
+      "observacao": "Data do ato no DOU 24/08/2012.",
+      "cadastro_documental": {
+        "fonte_sijut": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69061/visao/original",
+        "segmentos": [
+          1578279
+        ],
+        "data_ato_dou": "2012-08-24",
+        "tipo_cabecalho_dou": "Portaria",
+        "tipo_sijut": "Portaria",
+        "publicacao_dou": "2012-08-30",
+        "artigo_vigencia": 2,
+        "inicio_pela_clausula_de_publicacao": "2012-08-30",
+        "efeito_art_1": "exclusão do Refis",
+        "data_especifica_art_1": "2012-02-01",
+        "paginas": [
+          "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=1&pagina=28&data=30/08/2012&captchafield=firstAccess"
+        ]
+      }
     },
     {
       "id": 69062,
@@ -598,14 +663,31 @@
       "ato": "Portaria DRF/CTA nº 156, de 5 de outubro de 2012",
       "sha256_sijut": "c0a6145a2ebfa7b360c0032e81ffd1ceca0388d9820ea55ad69c928f25de42df",
       "publicacao_sijut": "2012-10-05",
-      "resultado": "localizado_com_divergencia",
+      "resultado": "divergencia_conciliada_por_fonte",
       "edicao": "2012-10-08",
       "secao": 1,
       "pagina_inicial": 38,
       "provas": [
         "6fb2b861ca80e0aa3b5c88a43f86d493f95eb3af9c3861ea37c2d0d5a71f215c"
       ],
-      "observacao": "Publicação localizada em 08/10/2012."
+      "observacao": "Publicação localizada em 08/10/2012.",
+      "cadastro_documental": {
+        "fonte_sijut": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69065/visao/original",
+        "segmentos": [
+          1578300
+        ],
+        "data_ato_dou": "2012-10-05",
+        "tipo_cabecalho_dou": "Portaria",
+        "tipo_sijut": "Portaria",
+        "publicacao_dou": "2012-10-08",
+        "artigo_vigencia": 2,
+        "inicio_pela_clausula_de_publicacao": "2012-10-08",
+        "efeito_art_1": "insubsistência da exclusão",
+        "data_especifica_art_1": null,
+        "paginas": [
+          "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=1&pagina=38&data=08/10/2012&captchafield=firstAccess"
+        ]
+      }
     },
     {
       "id": 69066,
@@ -696,14 +778,31 @@
       "ato": "Portaria DRF/LIM nº 133, de 18 de novembro de 2011",
       "sha256_sijut": "47adbcdbc109ec915d2e29063177027169bb3a50a4b31eff8e9ef4e9b43110eb",
       "publicacao_sijut": "2011-11-18",
-      "resultado": "localizado_com_divergencia",
+      "resultado": "divergencia_conciliada_por_fonte",
       "edicao": "2011-11-30",
       "secao": 1,
       "pagina_inicial": 24,
       "provas": [
         "38477a67220f87836cb86a81c684d24a0747f45cc7326755c9f47f05dc15b878"
       ],
-      "observacao": "Publicação localizada em 30/11/2011."
+      "observacao": "Publicação localizada em 30/11/2011.",
+      "cadastro_documental": {
+        "fonte_sijut": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69072/visao/original",
+        "segmentos": [
+          1578337
+        ],
+        "data_ato_dou": "2011-11-18",
+        "tipo_cabecalho_dou": "Portaria",
+        "tipo_sijut": "Portaria",
+        "publicacao_dou": "2011-11-30",
+        "artigo_vigencia": 2,
+        "inicio_pela_clausula_de_publicacao": "2011-11-30",
+        "efeito_art_1": "exclusão do Refis",
+        "data_especifica_art_1": "2011-12-01",
+        "paginas": [
+          "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=1&pagina=24&data=30/11/2011&captchafield=firstAccess"
+        ]
+      }
     },
     {
       "id": 69073,
@@ -850,28 +949,62 @@
       "ato": "Portaria DRF/CTA nº 204, de 14 de dezembro de 2011",
       "sha256_sijut": "51e8a551872773728a4ed3c789b2b166fa36ac207c6ffa7bf68ea226922ddea1",
       "publicacao_sijut": "2011-12-16",
-      "resultado": "localizado_com_divergencia",
+      "resultado": "divergencia_conciliada_por_fonte",
       "edicao": "2011-12-16",
       "secao": 1,
       "pagina_inicial": 61,
       "provas": [
         "38f0bd3b1664762a4800e41e9cb868e06ae08ebaf8ea50561512a0fffbb3b03a"
       ],
-      "observacao": "Cabeçalho coletivo de 14/11/2011."
+      "observacao": "Cabeçalho coletivo de 14/11/2011.",
+      "cadastro_documental": {
+        "fonte_sijut": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69127/visao/original",
+        "segmentos": [
+          1578938
+        ],
+        "data_ato_dou": "2011-11-14",
+        "tipo_cabecalho_dou": "Portaria",
+        "tipo_sijut": "Portaria",
+        "publicacao_dou": "2011-12-16",
+        "artigo_vigencia": 2,
+        "inicio_pela_clausula_de_publicacao": "2011-12-16",
+        "efeito_art_1": "insubsistência da exclusão",
+        "data_especifica_art_1": null,
+        "paginas": [
+          "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=1&pagina=61&data=16/12/2011&captchafield=firstAccess"
+        ]
+      }
     },
     {
       "id": 69129,
       "ato": "Portaria DRF/CTA nº 203, de 14 de dezembro de 2011",
       "sha256_sijut": "35ade5ef266fe022ee49365a8ef332715772fa2a407adc0594368e3863894a8f",
       "publicacao_sijut": "2011-12-16",
-      "resultado": "localizado_com_divergencia",
+      "resultado": "divergencia_conciliada_por_fonte",
       "edicao": "2011-12-16",
       "secao": 1,
       "pagina_inicial": 61,
       "provas": [
         "38f0bd3b1664762a4800e41e9cb868e06ae08ebaf8ea50561512a0fffbb3b03a"
       ],
-      "observacao": "Cabeçalho coletivo de 14/11/2011."
+      "observacao": "Cabeçalho coletivo de 14/11/2011.",
+      "cadastro_documental": {
+        "fonte_sijut": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69129/visao/original",
+        "segmentos": [
+          1578948
+        ],
+        "data_ato_dou": "2011-11-14",
+        "tipo_cabecalho_dou": "Portaria",
+        "tipo_sijut": "Portaria",
+        "publicacao_dou": "2011-12-16",
+        "artigo_vigencia": 2,
+        "inicio_pela_clausula_de_publicacao": "2011-12-16",
+        "efeito_art_1": "insubsistência da exclusão",
+        "data_especifica_art_1": null,
+        "paginas": [
+          "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=1&pagina=61&data=16/12/2011&captchafield=firstAccess"
+        ]
+      }
     },
     {
       "id": 69131,
@@ -1281,14 +1414,31 @@
       "ato": "Portaria DRF/LON nº 8, de 7 de fevereiro de 2012",
       "sha256_sijut": "0a255da8b0c50484db2a9d2fc7524ecfc528af8729e6430e512aa5bf04fe4b58",
       "publicacao_sijut": "2012-02-09",
-      "resultado": "localizado_com_divergencia",
+      "resultado": "divergencia_conciliada_por_fonte",
       "edicao": "2012-02-09",
       "secao": 1,
       "pagina_inicial": 20,
       "provas": [
         "41dbe54460973c58f6be5f129977beecbeb0e1de3f731e7a8bf717ad365719ed"
       ],
-      "observacao": "Londrina em 07/01/2012 segundo o DOU. Distinguir de Blumenau na mesma página."
+      "observacao": "Londrina em 07/01/2012 segundo o DOU. Distinguir de Blumenau na mesma página.",
+      "cadastro_documental": {
+        "fonte_sijut": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69170/visao/original",
+        "segmentos": [
+          1579288
+        ],
+        "data_ato_dou": "2012-01-07",
+        "tipo_cabecalho_dou": "Portaria",
+        "tipo_sijut": "Portaria",
+        "publicacao_dou": "2012-02-09",
+        "artigo_vigencia": 2,
+        "inicio_pela_clausula_de_publicacao": "2012-02-09",
+        "efeito_art_1": "exclusão do Refis",
+        "data_especifica_art_1": "2012-03-01",
+        "paginas": [
+          "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=1&pagina=20&data=09/02/2012&captchafield=firstAccess"
+        ]
+      }
     },
     {
       "id": 69172,
@@ -1628,14 +1778,31 @@
       "ato": "Portaria DRF/JOA nº 3, de 5 de janeiro de 2012",
       "sha256_sijut": "176406750e18755a0b5bcf655b8102aace0506e66fc20fb253445c70a13b5c16",
       "publicacao_sijut": "2012-02-03",
-      "resultado": "localizado_com_divergencia",
+      "resultado": "divergencia_conciliada_por_fonte",
       "edicao": "2012-02-03",
       "secao": 1,
       "pagina_inicial": 45,
       "provas": [
         "bde9dfa82c4a68c609db55f9147bcb06b29de4b13bf6be2f64db01bd4ca06bc5"
       ],
-      "observacao": "Joaçaba em 01/02/2012 no DOU."
+      "observacao": "Joaçaba em 01/02/2012 no DOU.",
+      "cadastro_documental": {
+        "fonte_sijut": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69224/visao/original",
+        "segmentos": [
+          1579624
+        ],
+        "data_ato_dou": "2012-02-01",
+        "tipo_cabecalho_dou": "Portaria",
+        "tipo_sijut": "Portaria",
+        "publicacao_dou": "2012-02-03",
+        "artigo_vigencia": 2,
+        "inicio_pela_clausula_de_publicacao": "2012-02-03",
+        "efeito_art_1": "insubsistência da exclusão",
+        "data_especifica_art_1": null,
+        "paginas": [
+          "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=1&pagina=45&data=03/02/2012&captchafield=firstAccess"
+        ]
+      }
     },
     {
       "id": 69225,
@@ -1739,14 +1906,31 @@
       "ato": "Portaria DRF/SAO nº 53, de 26 de julho de 2013",
       "sha256_sijut": "18ed62ecfc81d7b8cfee26ce323d5e3404aa12fffd3a7095ecf43c478f77a748",
       "publicacao_sijut": "2012-07-30",
-      "resultado": "localizado_com_divergencia",
+      "resultado": "divergencia_conciliada_por_fonte",
       "edicao": "2012-07-30",
       "secao": 1,
       "pagina_inicial": 63,
       "provas": [
         "d634c9c628c98f3a3dae5355a908f624d75072cea67ae1c36fd49f5ba23a7c3b"
       ],
-      "observacao": "Data do ato no DOU 26/07/2012."
+      "observacao": "Data do ato no DOU 26/07/2012.",
+      "cadastro_documental": {
+        "fonte_sijut": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69235/visao/original",
+        "segmentos": [
+          1579688
+        ],
+        "data_ato_dou": "2012-07-26",
+        "tipo_cabecalho_dou": "Portaria",
+        "tipo_sijut": "Portaria",
+        "publicacao_dou": "2012-07-30",
+        "artigo_vigencia": 2,
+        "inicio_pela_clausula_de_publicacao": "2012-07-30",
+        "efeito_art_1": "exclusão do Refis",
+        "data_especifica_art_1": "2012-08-01",
+        "paginas": [
+          "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=1&pagina=63&data=30/07/2012&captchafield=firstAccess"
+        ]
+      }
     },
     {
       "id": 69236,
@@ -1934,14 +2118,32 @@
       "ato": "Portaria DRF/VCA nº 12, de 22 de junho de 2012",
       "sha256_sijut": "58eaff677f090df85739ffee806b3b79f4cc065eddcb6b9d2c198a5dd2ed6696",
       "publicacao_sijut": "2012-06-26",
-      "resultado": "localizado_com_divergencia",
+      "resultado": "divergencia_conciliada_por_fonte",
       "edicao": "2012-06-25",
       "secao": 1,
       "pagina_inicial": 28,
       "provas": [
         "0a5a5c31d7de110b75d93e8721bb9e694d41d5ec0c3bea9f42d1798da2fa70fb"
       ],
-      "observacao": "Publicação localizada em 25/06/2012."
+      "observacao": "Publicação localizada em 25/06/2012.",
+      "cadastro_documental": {
+        "fonte_sijut": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69301/visao/original",
+        "segmentos": [
+          1580059
+        ],
+        "data_ato_dou": "2012-06-22",
+        "tipo_cabecalho_dou": "Portaria",
+        "tipo_sijut": "Portaria",
+        "publicacao_dou": "2012-06-25",
+        "artigo_vigencia": 3,
+        "inicio_pela_clausula_de_publicacao": "2012-06-25",
+        "efeito_art_1": "insubsistência da exclusão",
+        "data_especifica_art_1": null,
+        "paginas": [
+          "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=1&pagina=28&data=25/06/2012&captchafield=firstAccess"
+        ],
+        "art_2": "Declara nula a Portaria DRF/VCA 10/2012."
+      }
     },
     {
       "id": 69302,
@@ -2046,14 +2248,32 @@
       "ato": "Portaria DRF/VAR nº 19, de 20 de julho de 2012",
       "sha256_sijut": "89d7c4abc9c934215c1e11dd8f82fe6039cbd5b080e39dbcbec642ef42016adb",
       "publicacao_sijut": "2012-07-24",
-      "resultado": "localizado_com_divergencia",
+      "resultado": "divergencia_conciliada_por_fonte",
       "edicao": "2012-07-24",
       "secao": 1,
       "pagina_inicial": 18,
       "provas": [
         "4670adf74f629b636a3bd2680c31fdb728f97536346dc4c44ef2674d1631f218"
       ],
-      "observacao": "Cabeçalho de Ato Declaratório Executivo no DOU. Cadastro como Portaria."
+      "observacao": "Cabeçalho de Ato Declaratório Executivo no DOU. Cadastro como Portaria.",
+      "cadastro_documental": {
+        "fonte_sijut": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69309/visao/original",
+        "segmentos": [
+          1580106
+        ],
+        "data_ato_dou": "2012-07-20",
+        "tipo_cabecalho_dou": "Ato Declaratório Executivo",
+        "tipo_sijut": "Portaria",
+        "publicacao_dou": "2012-07-24",
+        "artigo_vigencia": 2,
+        "inicio_pela_clausula_de_publicacao": "2012-07-24",
+        "efeito_art_1": "exclusão do Refis",
+        "data_especifica_art_1": "2006-10-01",
+        "paginas": [
+          "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=1&pagina=18&data=24/07/2012&captchafield=firstAccess"
+        ],
+        "ressalva": "O próprio art. 2º diz Portaria. Manter ambos os tipos na busca. Data da tabela 01/10/06 normalizada para 2006."
+      }
     },
     {
       "id": 69310,
@@ -2102,7 +2322,7 @@
       "ato": "Portaria DRF/GUA nº 93, de 3 de setembro de 2012",
       "sha256_sijut": "867a9d9a4a46f8015493b42a496c5581f78addd2f176ffed2ff11dfe02df444d",
       "publicacao_sijut": "2012-08-29",
-      "resultado": "localizado_com_divergencia",
+      "resultado": "divergencia_conciliada_por_fonte",
       "edicao": "2012-08-29",
       "secao": 1,
       "pagina_inicial": 29,
@@ -2110,7 +2330,25 @@
         "5a717e6a2dba480bd5133075bd546c58741d17333e96786c8e7e9538815640c0",
         "9b7a047c6886663e0754ffd286f8d124ff6118cab0b51e7e6b1617c534751a88"
       ],
-      "observacao": "Data do ato no DOU 03/08/2012. Continuação na página 30."
+      "observacao": "Data do ato no DOU 03/08/2012. Continuação na página 30.",
+      "cadastro_documental": {
+        "fonte_sijut": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69323/visao/original",
+        "segmentos": [
+          1580180
+        ],
+        "data_ato_dou": "2012-08-03",
+        "tipo_cabecalho_dou": "Portaria",
+        "tipo_sijut": "Portaria",
+        "publicacao_dou": "2012-08-29",
+        "artigo_vigencia": 2,
+        "inicio_pela_clausula_de_publicacao": "2012-08-29",
+        "efeito_art_1": "exclusão do Refis",
+        "data_especifica_art_1": "2012-09-01",
+        "paginas": [
+          "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=1&pagina=29&data=29/08/2012&captchafield=firstAccess",
+          "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=1&pagina=30&data=29/08/2012&captchafield=firstAccess"
+        ]
+      }
     },
     {
       "id": 69326,
@@ -2355,14 +2593,31 @@
       "ato": "Portaria Derat/SPO nº 350, de 10 de outubro de 2012",
       "sha256_sijut": "27ca96b6ad32ea4a0bad9323e231c746991c20264eebb297dd7cfb0905a9428a",
       "publicacao_sijut": "2012-10-11",
-      "resultado": "localizado_com_divergencia",
+      "resultado": "divergencia_conciliada_por_fonte",
       "edicao": "2012-10-17",
       "secao": 1,
       "pagina_inicial": 109,
       "provas": [
         "102bc0679e457d22aa28d3f50a07c97426d1ee04f5326c37f124eb9305c89044"
       ],
-      "observacao": "Publicação localizada em 17/10/2012."
+      "observacao": "Publicação localizada em 17/10/2012.",
+      "cadastro_documental": {
+        "fonte_sijut": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/69444/visao/original",
+        "segmentos": [
+          1580948
+        ],
+        "data_ato_dou": "2012-10-10",
+        "tipo_cabecalho_dou": "Portaria",
+        "tipo_sijut": "Portaria",
+        "publicacao_dou": "2012-10-17",
+        "artigo_vigencia": 2,
+        "inicio_pela_clausula_de_publicacao": "2012-10-17",
+        "efeito_art_1": "exclusão do Refis",
+        "data_especifica_art_1": "2011-09-01",
+        "paginas": [
+          "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=1&pagina=109&data=17/10/2012&captchafield=firstAccess"
+        ]
+      }
     },
     {
       "id": 69446,
