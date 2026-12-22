@@ -1,4 +1,15 @@
 {
+  "analise_adicional": {
+    "atos_com_segmentos_adicionais": 18402,
+    "segmentos_prazo_ou_marco": 22920,
+    "atos_sem_segmento_adicional_sinalizado": 2209,
+    "segmentos_efeito_sem_padrao_de_data_unica": 5553,
+    "segmentos_transicao_ou_ressalva": 2561,
+    "segmentos_segmento_inseguro": 1750,
+    "segmentos_data_expressa_revisar_contexto": 648,
+    "segmentos_data_expressa_em_artigo": 10,
+    "atos_com_data_expressa_em_artigo": 10
+  },
   "motivos_sobrepostos": {
     "outra_clausula_temporal": 18402,
     "referencia_dou_inconclusiva": 214,
@@ -46,5 +57,5 @@
     "efeitos": 35149,
     "transicao": 10955
   },
-  "alcance": "Conferência de cláusulas expressas de entrada na publicação com a ficha, o índice e a referência bibliográfica do SIJUT. Não confere o fac-símile nem determina aplicabilidade. Triagem por expressões. Artigo indicativo pode pertencer a citação. Conferir fonte, contexto, anexos, alterações e trechos tachados. Não determina vigência."
+  "alcance": "Conferência de cláusulas expressas de entrada na publicação com a ficha, o índice e a referência bibliográfica do SIJUT. Não confere o fac-símile nem determina aplicabilidade. Datas mencionadas são comparadas à publicação, sem inferir destinatário, ocorrência de condições ou início dos efeitos do ato inteiro. Triagem por expressões. Artigo indicativo pode pertencer a citação. Conferir fonte, contexto, anexos, alterações e trechos tachados. Não determina vigência."
 }
