@@ -1,6 +1,7 @@
 """Inventaria evidência temporal por ID no índice público do SIJUT."""
 import datetime as dt
 import gzip
+import faulthandler
 import hashlib
 import json
 import urllib.error
@@ -76,7 +77,7 @@ def conferir_ficha(ident, rec, row):
     # Uma ficha com ementa permite comparar o cadastro mesmo sem o corpo da decisão.
     url = f"{BASE}/{ident}/visao/original"
     try:
-        raw = ler_original(url, rec, 30)
+        raw = ler_original(url, rec, 12)
         doc = json.loads(raw)
         if str(doc["idAto"]) != ident or not doc.get("internet") or not doc.get("publicado"):
             raise ValueError("Ficha pública divergente")
@@ -117,7 +118,7 @@ def verificar_remissoes(state):
         if local == ref["sha256"]:
             return dict(rec, resultado="hash_local_coincidente")
         try:
-            raw = ler_original(url, rec, 20)
+            raw = ler_original(url, rec, 12)
             doc = json.loads(raw)
             sha = hashlib.sha256(raw).hexdigest()
             ok = (doc.get("idAto") == dest and doc.get("internet") and doc.get("publicado")
@@ -138,6 +139,8 @@ def verificar_remissoes(state):
 
 
 def main():
+    faulthandler.dump_traceback_later(600, repeat=True)
+    print("Iniciando validação temporal", DAY, flush=True)
     OUT.mkdir(parents=True, exist_ok=True)
     state = json.loads(Path("coleta-textos.json").read_bytes())
     cobertura = json.loads(Path("cobertura.json").read_bytes())
@@ -152,6 +155,7 @@ def main():
     fichas_dou = {item["id"]: item for item in json.loads(
         Path("auditoria/dou/conferencia-25.json").read_bytes())["fichas"]}
     for path in sorted(Path("indice").glob("*.jsonl")):
+        print("Abrindo", path.stem, flush=True)
         lines = []
         for line in path.read_text(encoding="utf8").splitlines():
             row = json.loads(line)
@@ -189,7 +193,10 @@ def main():
                            publicacao_ficha=doc.get("dataPublicacao"), historico=hist)
             if status != "marcador_e_inicio_disponiveis":
                 rec["situacao_antes_da_reconsulta"] = status
+                print("Conferindo ficha", ident, flush=True)
                 status = conferir_ficha(ident, rec, row) or status
+                if rec.get("falha_reconsulta"):
+                    print("::warning::Falha cadastral "+ident, flush=True)
             rec["cobertura_cadastral"] = status
             if status not in {"marcador_e_inicio_disponiveis", "cadastro_reconciliado_em_reconsulta"}:
                 dou = fichas_dou.get(int(ident), {})
@@ -212,8 +219,19 @@ def main():
         (OUT / (path.stem + ".jsonl.gz")).write_bytes(gzip.compress(("\n".join(lines) + "\n").encode(), mtime=0))
     if len(seen) != cobertura["registros_unicos"] or len(seen) != cobertura["total_consulta"]:
         raise ValueError("Cobertura incompleta")
+    # Limitar pendências simultâneas e impedir que o pool continue a submeter
+    # centenas de consultas quando o serviço está indisponível.
+    fila = sorted(exceptions, key=int)
+    falhas = 0
     with ThreadPoolExecutor(max_workers=3) as pool:
-        for pos, (ident, res) in enumerate(pool.map(preferred, sorted(exceptions, key=int)), 1):
+        def lotes():
+            for offset in range(0, len(fila), 12):
+                print("SIJUT, início do lote", offset+1, flush=True)
+                yield from pool.map(preferred, fila[offset:offset+12])
+        for pos, (ident, res) in enumerate(lotes(), 1):
+            falhas = falhas+1 if res["resultado"]=="sem_resposta_util" else 0
+            if falhas >= 12:
+                raise RuntimeError("SIJUT sem resposta útil em 12 consultas consecutivas. Corte anterior preservado.")
             if pos % 50 == 0 or pos == len(exceptions):
                 print(f"Reconsultas SIJUT: {pos}/{len(exceptions)}", flush=True)
             item = exceptions[ident]
@@ -235,6 +253,7 @@ def main():
     print("Verificando remissões", flush=True)
     verificar_remissoes(state)
     print(json.dumps(resumo, ensure_ascii=False))
+    faulthandler.cancel_dump_traceback_later()
 
 
 if __name__ == "__main__":
