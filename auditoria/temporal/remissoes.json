@@ -1,6 +1,7 @@
 {
   "totais": {
-    "original_confirmado": 175,
+    "original_confirmado": 3,
+    "revisar_destino": 172,
     "hash_local_coincidente": 5
   },
   "fichas": [
@@ -8,7 +9,7 @@
       "id": 28611,
       "destino": 28610,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/28610/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "9ce8f3efc394e1d8847857d0c1bfb49dba577bef4901c9aebcc71a1af08e6e6e",
       "sha256_original_esperado": "abb91c278d214b3b5a03c5ab199ba794724c5364ebab9417a6840ece30ebf258",
       "sha256_reconsulta": "abb91c278d214b3b5a03c5ab199ba794724c5364ebab9417a6840ece30ebf258",
@@ -18,7 +19,7 @@
       "id": 28612,
       "destino": 28610,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/28610/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "9ce8f3efc394e1d8847857d0c1bfb49dba577bef4901c9aebcc71a1af08e6e6e",
       "sha256_original_esperado": "abb91c278d214b3b5a03c5ab199ba794724c5364ebab9417a6840ece30ebf258",
       "sha256_reconsulta": "abb91c278d214b3b5a03c5ab199ba794724c5364ebab9417a6840ece30ebf258",
@@ -28,17 +29,17 @@
       "id": 103010,
       "destino": 102819,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/102819/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "caf813dd39f87fd18ec9cefd73e78a9f91bea3f032560b52c1e8fe670aa56126",
       "sha256_original_esperado": "40dd5c4e4e92c9bac953d03f3ed529f3bc12efd7624ad0f6ed8d03fffe8d3e0a",
-      "sha256_reconsulta": "40dd5c4e4e92c9bac953d03f3ed529f3bc12efd7624ad0f6ed8d03fffe8d3e0a",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "3407f6a96085a48ba5885144b7049e537a3b44dc4d7f1f8690066a6fe5cd3e35",
+      "resultado": "revisar_destino"
     },
     {
       "id": 119039,
       "destino": 101651,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/101651/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "1f428bf2b5e7c6f0aa12889cf5c56247939cc0d28fe98447dd001d01ae180dee",
       "sha256_original_esperado": "1f428bf2b5e7c6f0aa12889cf5c56247939cc0d28fe98447dd001d01ae180dee",
       "resultado": "hash_local_coincidente"
@@ -47,447 +48,447 @@
       "id": 108306,
       "destino": 107216,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/107216/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "2d35f4642a759f5f8cbc0610ade7604eaf61adda84d348ed691c5960709d4eea",
       "sha256_original_esperado": "d31424d5f5c3786539ed85d00bec1bedf5c3e1622447e5794676c6cff5080ad0",
-      "sha256_reconsulta": "d31424d5f5c3786539ed85d00bec1bedf5c3e1622447e5794676c6cff5080ad0",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "1b8b55c6f90357eb6704f065dc3fddc7b8ace41aa84cde54c5b7c6836288338c",
+      "resultado": "revisar_destino"
     },
     {
       "id": 108307,
       "destino": 107217,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/107217/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "49a9b20387414961ef78a346873508fe5cf14f6be2a3f670b5b65aebc47a3336",
       "sha256_original_esperado": "0666d67261380b93a5df74c606fe901e5160a27d73c12f60bbddfbe43c3d39f7",
-      "sha256_reconsulta": "0666d67261380b93a5df74c606fe901e5160a27d73c12f60bbddfbe43c3d39f7",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "35317dbb2d77b757b15e5718f5884a60c9bd507af951ea5cab529a77360d0c13",
+      "resultado": "revisar_destino"
     },
     {
       "id": 108308,
       "destino": 107218,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/107218/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "34df72dd35daa1e1b32a910f9402f2427be3448cfc4ec0ad47b39691f65a5f81",
       "sha256_original_esperado": "e6280b3e493c2e2f94a08eb54397316baa98bb5f4e2969bac4f45cf72609dfe2",
-      "sha256_reconsulta": "e6280b3e493c2e2f94a08eb54397316baa98bb5f4e2969bac4f45cf72609dfe2",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "65e32bd7359c6cb9e42b37dd2f16ccaa5acfa933649a6697e3639a55d97b53e6",
+      "resultado": "revisar_destino"
     },
     {
       "id": 115023,
       "destino": 114889,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/114889/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "f91e9f2608e0aaea8bdae94bbf93ab6e68477075e4483cf2003b11d3d6471495",
       "sha256_original_esperado": "8fe6e9954e85d2877d014fec13d358e04b9f8248c5c381e1a88c5c41de481024",
-      "sha256_reconsulta": "8fe6e9954e85d2877d014fec13d358e04b9f8248c5c381e1a88c5c41de481024",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "4478fc5baa6369501a6c61974fe0e6264fa366de99699d8477449efbf9fbf19c",
+      "resultado": "revisar_destino"
     },
     {
       "id": 115024,
       "destino": 114890,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/114890/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "5cbd346f9ac13fffacb4cb21b67239f07cbbfe9d6861037742d493c7228c7fd9",
       "sha256_original_esperado": "ec965b77551349ad5fb9faa2345194dbe3f95c0e88cde039eb6d10ff9f2889c3",
-      "sha256_reconsulta": "ec965b77551349ad5fb9faa2345194dbe3f95c0e88cde039eb6d10ff9f2889c3",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "4d98c7da76d8b5bb8e155bf8786d977f5d3dbd2347ec9d2f49340244a9955ed3",
+      "resultado": "revisar_destino"
     },
     {
       "id": 115025,
       "destino": 114891,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/114891/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "4ebe6739f1776c9f1abf5695f809ec9db68f0fe0829ada793ad88f8ade888cc1",
       "sha256_original_esperado": "3d2391a3406c0742afe6216cb93c5116f77a19391d23be7185fb664cd1ee12fa",
-      "sha256_reconsulta": "3d2391a3406c0742afe6216cb93c5116f77a19391d23be7185fb664cd1ee12fa",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "29907bc161a315327e0fd5edf52642619c71fe55c71dbdc4a684f48e43e07455",
+      "resultado": "revisar_destino"
     },
     {
       "id": 115026,
       "destino": 114892,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/114892/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "2fb5f2bb92a8bc5a3344acdcf2df0d1e4df4ed79a0695bd09a003c568cf2dc24",
       "sha256_original_esperado": "f1ccaf1ad39dcfbe11bc1839a712509184beda2176e11c26ec6d811e8680fea2",
-      "sha256_reconsulta": "f1ccaf1ad39dcfbe11bc1839a712509184beda2176e11c26ec6d811e8680fea2",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "1fb0e5feb8e37a7f8b7ab41c5c2c6436cd9ae2688f46dd8ac463d5786ca18482",
+      "resultado": "revisar_destino"
     },
     {
       "id": 115027,
       "destino": 114893,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/114893/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "b8f4e20c667f013197c9b1a18a394a65d13a8c7914a07f457dde4903c9b74b7e",
       "sha256_original_esperado": "94f1a8e436a0d8d628e9a5481b1bb77dee4267645e0f3345f7e5c27fe4871aec",
-      "sha256_reconsulta": "94f1a8e436a0d8d628e9a5481b1bb77dee4267645e0f3345f7e5c27fe4871aec",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "beb6ef29e2a4abd26319a856b4fb5450ef85d2d63b8ba6a9efa700777ed8ae9b",
+      "resultado": "revisar_destino"
     },
     {
       "id": 115028,
       "destino": 114894,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/114894/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "ae159f387813995aee309d1e3c646b5ef1a7b368fe4584290f1030b9dc7e0d9b",
       "sha256_original_esperado": "09baea947a5520613ad491685f9190d129139da8ac823115ef55aeddad3622a5",
-      "sha256_reconsulta": "09baea947a5520613ad491685f9190d129139da8ac823115ef55aeddad3622a5",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "210bcef9f571e6db1bae6c836d98a6a56cb4e82a4d5360f0333a166c46dc0351",
+      "resultado": "revisar_destino"
     },
     {
       "id": 115029,
       "destino": 114895,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/114895/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "d2531075a735ec44be7d1364f5348cd8a9f30c319d4c716743d4f9473615b846",
       "sha256_original_esperado": "aa7bb7c6a73c887668bd2d41bd2369a87ecc90d702914dc8287c0792a0ebc6f2",
-      "sha256_reconsulta": "aa7bb7c6a73c887668bd2d41bd2369a87ecc90d702914dc8287c0792a0ebc6f2",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "df54cb66fedb460d53c3966a71c5e610bc336480810ddedc2c5b57619d59c792",
+      "resultado": "revisar_destino"
     },
     {
       "id": 115030,
       "destino": 114896,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/114896/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "559e488636c658df0c238eab754325905d42234c78b4edb8cccaf4502e5bd7bf",
       "sha256_original_esperado": "28e258071b6aab71d6490aa19602c604e20ede8d73e2983d298a13df48b225ba",
-      "sha256_reconsulta": "28e258071b6aab71d6490aa19602c604e20ede8d73e2983d298a13df48b225ba",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "00b2aeb72c079813cfc027fef7a325af4a33fe0c0f76da4b54056c11555c9a37",
+      "resultado": "revisar_destino"
     },
     {
       "id": 115031,
       "destino": 114897,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/114897/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "d787eff5376ce9031a192f5731ef5e6ee99c8d2a9f5569fce04d52858bd75764",
       "sha256_original_esperado": "2bb95b6ad63b4027783dd7615ed7cc0de368d970824200e691f4b4ce9ce988b8",
-      "sha256_reconsulta": "2bb95b6ad63b4027783dd7615ed7cc0de368d970824200e691f4b4ce9ce988b8",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "6aed51e8cbf2ae172b473d5f04ec7491c22574c49c19c02262fbd18f9434b54e",
+      "resultado": "revisar_destino"
     },
     {
       "id": 115252,
       "destino": 115230,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/115230/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "52eefe9afa4c6612f749946ee09bead2b352c9f693c4a24813261dbbb204edb1",
       "sha256_original_esperado": "f24389b1164dcdd3beb1e84a6bb7ab6319ec834e9911bd5bbb9f88c5fe7d5c40",
-      "sha256_reconsulta": "f24389b1164dcdd3beb1e84a6bb7ab6319ec834e9911bd5bbb9f88c5fe7d5c40",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "002ce35e3e2547f84fd76dd2bbc62f6040427cbed9a0017ead0093412d33720e",
+      "resultado": "revisar_destino"
     },
     {
       "id": 115326,
       "destino": 115313,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/115313/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "5fbdf32f769f246af4ea6a16256ece23ee549da5a8e15dc0926c458b037850bd",
       "sha256_original_esperado": "a7e2ee72d4119e01f5c45f769268d06c8284be4b39356be02e467cff093a6988",
-      "sha256_reconsulta": "a7e2ee72d4119e01f5c45f769268d06c8284be4b39356be02e467cff093a6988",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "4d689c8e99a8c471f06e0c95c60b243a0be5fabdad0b6dd81e9c11ca5a492501",
+      "resultado": "revisar_destino"
     },
     {
       "id": 115327,
       "destino": 115314,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/115314/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "df29886434783c073078215e7a04a2685b3c1ff20b74b592befe6cc2a66dc87f",
       "sha256_original_esperado": "bc01d1cf8e854ee63480e42d746372cffffa2bc9a429571f51919594a9c5f767",
-      "sha256_reconsulta": "bc01d1cf8e854ee63480e42d746372cffffa2bc9a429571f51919594a9c5f767",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "a9867739f70872705606578319d19cbdc7ff1a0715fdded72a760b68863ac6b3",
+      "resultado": "revisar_destino"
     },
     {
       "id": 115328,
       "destino": 115315,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/115315/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "dc47e08de2005a2738674c868fc69bca4e707d42675530863c62c5dd49712954",
       "sha256_original_esperado": "fed80f0d8831b072afee91d01a451fff5c230f73e8c1ecf1b8ee0140435ed5d4",
-      "sha256_reconsulta": "fed80f0d8831b072afee91d01a451fff5c230f73e8c1ecf1b8ee0140435ed5d4",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "5b14c91ac3e4b7b33b85bdd9531a7745782b172846020372a738c98ba8f14935",
+      "resultado": "revisar_destino"
     },
     {
       "id": 115342,
       "destino": 115318,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/115318/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "7e397b6070098de61a0e6a10826741514646cef08c015b38c2761560cbf9fe9c",
       "sha256_original_esperado": "3c1d18ef6a86dc92f3da614b491c891e0e3ffa45991f2833657e67456e6b6a09",
-      "sha256_reconsulta": "3c1d18ef6a86dc92f3da614b491c891e0e3ffa45991f2833657e67456e6b6a09",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "fe9a1e11a042b6f73a1252cb219f2b9429f134ce4e087afd16e2d6c4d904d70e",
+      "resultado": "revisar_destino"
     },
     {
       "id": 115343,
       "destino": 115319,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/115319/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "dc499715d7d3da41f3e4a1da0db99ea25a881667a64fc1af51f5fb07d45460b6",
       "sha256_original_esperado": "75eed87b1bce0f28518aa950c756b3ed68a9a4deff0f35a4832378af306fafe2",
-      "sha256_reconsulta": "75eed87b1bce0f28518aa950c756b3ed68a9a4deff0f35a4832378af306fafe2",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "db40ab539fe888ff6a59396ab3de70bf9a52b3ef02e5ac76000f0b7cff166264",
+      "resultado": "revisar_destino"
     },
     {
       "id": 115674,
       "destino": 115639,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/115639/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "68703c7c8508ccef429332540896b297ef5bce5b8615c1b88c88668f5016082e",
       "sha256_original_esperado": "45eda0329dd17030f692643012846c730b26d338d752bad896ad773923dd46b7",
-      "sha256_reconsulta": "45eda0329dd17030f692643012846c730b26d338d752bad896ad773923dd46b7",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "11eb9abe9a32707a31b830ad7fbc97d65ba86ba918dc51904bbfb3374ea2390d",
+      "resultado": "revisar_destino"
     },
     {
       "id": 115854,
       "destino": 115775,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/115775/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "554c443fac8df9f04761235b079abb63c9b8f36ad519ba2410b20f204c8d9c09",
       "sha256_original_esperado": "16f397cd07a470ba66f399c0bd2ee06cd222ca3df754aaf9162cc75ca93b50ee",
-      "sha256_reconsulta": "16f397cd07a470ba66f399c0bd2ee06cd222ca3df754aaf9162cc75ca93b50ee",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "a49062468b1db07675a69a1aded7be7ca38b8633cc429dbd69ae8e7b7ba22aca",
+      "resultado": "revisar_destino"
     },
     {
       "id": 116325,
       "destino": 116324,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/116324/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "5dbe3f550342aaee42d4f5c345f8cf1ea48cbd80a5b30bf9f14b3031f6687cbe",
       "sha256_original_esperado": "34ced96d20aee17b1b9b175f1cccf27a9a15adda46d679b642c5af7ae80e03f6",
-      "sha256_reconsulta": "34ced96d20aee17b1b9b175f1cccf27a9a15adda46d679b642c5af7ae80e03f6",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "e76fc45c60a57198a90a6635ce02c0e9fea462a2792a0676aadf179ea3537c51",
+      "resultado": "revisar_destino"
     },
     {
       "id": 116441,
       "destino": 116381,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/116381/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "3b15342b66693e402eb9c10864440a7066a29a44efb2339baaba7c41a608738a",
       "sha256_original_esperado": "97809867678edc781be44eb8f2d0e7f3ea53964f2f950f29e988cec887e283ef",
-      "sha256_reconsulta": "97809867678edc781be44eb8f2d0e7f3ea53964f2f950f29e988cec887e283ef",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "af2f1b22370b9448c1e0528f1d0b7031353698d3766a7ab7b5aa862db3e49d43",
+      "resultado": "revisar_destino"
     },
     {
       "id": 116442,
       "destino": 116382,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/116382/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "b54287e23ca316fd619c0b77026a2ce19ec352ea90213bbf5ce5533391db345e",
       "sha256_original_esperado": "9a7142330eb8f3cbe0788bae2d8629b90ad81f6934282ba581bc61ea87cc9629",
-      "sha256_reconsulta": "9a7142330eb8f3cbe0788bae2d8629b90ad81f6934282ba581bc61ea87cc9629",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "c1b56e558cefb580f29da5e3c2436f8cb4c4946b884cee68daf1e8a5d20593ec",
+      "resultado": "revisar_destino"
     },
     {
       "id": 116443,
       "destino": 116383,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/116383/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "06793dd8f1c9f9cff9ce13fe14b429fcbaf3e05ad10588ced794a1c91030fb97",
       "sha256_original_esperado": "f1f4d08c8b5940e23402bb479cdd9f416d9972b49058d2f550eb3a9b05a06b49",
-      "sha256_reconsulta": "f1f4d08c8b5940e23402bb479cdd9f416d9972b49058d2f550eb3a9b05a06b49",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "dbc18f987c006c1f22ef4d1ad2f8fee535addb9d0868ed4a51e97138548b5966",
+      "resultado": "revisar_destino"
     },
     {
       "id": 116444,
       "destino": 116384,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/116384/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "ace4b01a022c909d1974397a324b8ec20560afcb2fc6c228b2e200607fad74d6",
       "sha256_original_esperado": "64b1cf8689275ad519df8157a9f9e11904467d66f0d869e6872ec99401325018",
-      "sha256_reconsulta": "64b1cf8689275ad519df8157a9f9e11904467d66f0d869e6872ec99401325018",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "4a0cacfa3d5846cce51526c38cb9ddbb26c67d747d5c6c5d5cf74889509b1b47",
+      "resultado": "revisar_destino"
     },
     {
       "id": 116445,
       "destino": 116385,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/116385/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "66de3f516f71bae4a69c1c1de6d9d8549b369b80ef20cac62ea94e8dcec7fac7",
       "sha256_original_esperado": "158e6edaef473a688d342aad07546d75234161ae01a865d887ed7af7cfed411c",
-      "sha256_reconsulta": "158e6edaef473a688d342aad07546d75234161ae01a865d887ed7af7cfed411c",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "3715b58adce2ff03b843eef710fdf264991e0672879bf358f52edfc75f762df7",
+      "resultado": "revisar_destino"
     },
     {
       "id": 116446,
       "destino": 116386,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/116386/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "bb0f7a55d28eb460ac52ae5081f29165a8a7c98ca1bc6c017f1c68ab265a52ba",
       "sha256_original_esperado": "8feffac53026ac0348bdf0aac215d67417e2ee38c9d4d317fa7ec146fbe3167c",
-      "sha256_reconsulta": "8feffac53026ac0348bdf0aac215d67417e2ee38c9d4d317fa7ec146fbe3167c",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "0858b668a9d4b715240e1a44b65bef58a9a0fd0a9af83fe8d3401c1a01dc2601",
+      "resultado": "revisar_destino"
     },
     {
       "id": 116448,
       "destino": 116388,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/116388/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "db95e85ea52b293f1e6666fc4106f0efaaee8e05cf3170fcf7935ff36a5f0051",
       "sha256_original_esperado": "aef765c5cdc8b8c2539831c17211aba310278ec84776c341523c28a5b60b1552",
-      "sha256_reconsulta": "aef765c5cdc8b8c2539831c17211aba310278ec84776c341523c28a5b60b1552",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "cb4436a95850e835a9978177d4a1f0178bfc28c45c434a2225ac7ee7e30030c4",
+      "resultado": "revisar_destino"
     },
     {
       "id": 116449,
       "destino": 116389,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/116389/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "a33a6d9e1f95f07262496247beba37029ddf894fb84e45b1d22bf2d85a3ac83c",
       "sha256_original_esperado": "c717b79548f65f3a6fc2885e2b71c617dc4903aeaa7535b288e86c36e05d33b6",
-      "sha256_reconsulta": "c717b79548f65f3a6fc2885e2b71c617dc4903aeaa7535b288e86c36e05d33b6",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "66da174b327379b5d8a41d2e4bb6027b4c9eb73b7c2a5e54268e8ff9091e6e9c",
+      "resultado": "revisar_destino"
     },
     {
       "id": 116450,
       "destino": 116390,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/116390/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "76452417b14f6b55aea7ae9bcf44302be8daecf0c6347d153cbb8d4fb57c9bec",
       "sha256_original_esperado": "755e01fe9eb454e3c54e3c187d7b5a8d12a29aaf764510dbc09e3f56a6bb4336",
-      "sha256_reconsulta": "755e01fe9eb454e3c54e3c187d7b5a8d12a29aaf764510dbc09e3f56a6bb4336",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "482773222f18a4fcce40b4f82fdae7d86eb8b8c40bd7f47baba5c4d15057a7d8",
+      "resultado": "revisar_destino"
     },
     {
       "id": 116451,
       "destino": 116391,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/116391/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "65b060d1693493b7f367c1ca346a9d7b4d06283af493db93b05ec893eb7b574c",
       "sha256_original_esperado": "c7ec1328f267fee99c4c5dd75e1e20e051ee5cad06f079678945e2dcad0ec195",
-      "sha256_reconsulta": "c7ec1328f267fee99c4c5dd75e1e20e051ee5cad06f079678945e2dcad0ec195",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "35d1ded5e432ef941b853b65e0dae98b010e8f56a42d3e04f6752758def518aa",
+      "resultado": "revisar_destino"
     },
     {
       "id": 116453,
       "destino": 116387,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/116387/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "f12e46f708f1d21fae472568a929505b3a42c231f11a3c9ac985dd31e7b573de",
       "sha256_original_esperado": "57adf28d98a21a2d637827216e740717c536ebd8ca9bf27df784cbd67d2316fa",
-      "sha256_reconsulta": "57adf28d98a21a2d637827216e740717c536ebd8ca9bf27df784cbd67d2316fa",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "732c5275385cd5a34fb730c04004b13da71f13073f1454e0ac7b5e58447613ef",
+      "resultado": "revisar_destino"
     },
     {
       "id": 116481,
       "destino": 116480,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/116480/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "86805cc90e11bca523dae1474d55fbece13588455fef19e72101ea5ef4380e22",
       "sha256_original_esperado": "0310883d33ea2d6a1ef3d4371e1cbbb3031575b0b414ae241f6a1939cf0d7f6d",
-      "sha256_reconsulta": "0310883d33ea2d6a1ef3d4371e1cbbb3031575b0b414ae241f6a1939cf0d7f6d",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "f2f82b9df3be44fd74928f306616a9758f00b3741ba5c1cd44f5ebc278410edc",
+      "resultado": "revisar_destino"
     },
     {
       "id": 116544,
       "destino": 116507,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/116507/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "7321d127367363adc984acb2a8c4b4823269872cc6a62198aec5d695dfc76880",
       "sha256_original_esperado": "a5b44195c933d6c944093e787b486a807d83317d220802c46525d638cb338e64",
-      "sha256_reconsulta": "a5b44195c933d6c944093e787b486a807d83317d220802c46525d638cb338e64",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "43697b6ed8d933e2096a100545d3341939e4e53e8aab68054971f1496ac97005",
+      "resultado": "revisar_destino"
     },
     {
       "id": 116596,
       "destino": 116478,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/116478/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "f428db5845494353bd384dfd536c0bd0798b26c2a84eae353d71cd5d513fc7a4",
       "sha256_original_esperado": "f6ae972fa806e3717c271b0623a9372af7072e9c6b894d1774c18ee20f707452",
-      "sha256_reconsulta": "f6ae972fa806e3717c271b0623a9372af7072e9c6b894d1774c18ee20f707452",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "ef8c8125c861d6478bcd9e8a458aa9c3171ae37ab48cd7e00ba47c5318b589f7",
+      "resultado": "revisar_destino"
     },
     {
       "id": 116657,
       "destino": 116464,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/116464/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "654e86b7fc2da8f1df0a99c1c1974fda28c8ca04b5aa7081b0a7ab1a7ff5f80f",
       "sha256_original_esperado": "b65e5b6f8a4121b56dc959d811de492c2f8a942fc288e5dda4c36f9b1d9283b1",
-      "sha256_reconsulta": "b65e5b6f8a4121b56dc959d811de492c2f8a942fc288e5dda4c36f9b1d9283b1",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "e6bc5fa43108deb449c2e1b4c15f793a978bb6bc1ea69927f522233fcd49f6c1",
+      "resultado": "revisar_destino"
     },
     {
       "id": 116844,
       "destino": 115862,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/115862/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "d553603b82eaa98e577de709cde6e270e866e7182df19b13717ee39f0ce010b2",
       "sha256_original_esperado": "a807754d39882c28fb357ad40dde8b5c04b07c9fdb7e9c816fbbe43fe45858f3",
-      "sha256_reconsulta": "a807754d39882c28fb357ad40dde8b5c04b07c9fdb7e9c816fbbe43fe45858f3",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "5d0e3d22afdbb6dac904a0353dfed8128a7b5b7b22bc67a2a2b9129833a891fc",
+      "resultado": "revisar_destino"
     },
     {
       "id": 116845,
       "destino": 115863,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/115863/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "8461bb97025c861cc3c6543724710144efeb9e7fe616ca4c2334b1ed8ded445e",
       "sha256_original_esperado": "27f89b2bd4dea33e51d890cb20c4d58417c0c43bd0db486615e3bf622bdf316e",
-      "sha256_reconsulta": "27f89b2bd4dea33e51d890cb20c4d58417c0c43bd0db486615e3bf622bdf316e",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "83c36ae0d1da1aead096fd6df56d0ac5824f9c299185f8df33db92dade68c81a",
+      "resultado": "revisar_destino"
     },
     {
       "id": 116846,
       "destino": 115864,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/115864/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "d2b8dc0e22313225d5af4764057d64eb9e69c72616fc3727162a262ac460b70e",
       "sha256_original_esperado": "d46827530dedb7a256bb5e870c42259440fa58d3d97b9f7d16d5ea20cdad52da",
-      "sha256_reconsulta": "d46827530dedb7a256bb5e870c42259440fa58d3d97b9f7d16d5ea20cdad52da",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "cbfbb76189402f34417d3fd0cbce48201841322558a466db8e6b67827632e7cc",
+      "resultado": "revisar_destino"
     },
     {
       "id": 116847,
       "destino": 115865,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/115865/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "7496970f24b79ff8131ca038110446c65ef2f2a6c301201e6d3e48b59efffc14",
       "sha256_original_esperado": "d2265850eb46b93911d74cf6defb8b1aee267c75d4d5893e8fad692abbcdcf74",
-      "sha256_reconsulta": "d2265850eb46b93911d74cf6defb8b1aee267c75d4d5893e8fad692abbcdcf74",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "da3885860a049393ba134ad119a0be10d01ac5365d013e67572084572f0daa9d",
+      "resultado": "revisar_destino"
     },
     {
       "id": 116848,
       "destino": 116309,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/116309/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "82fc01683a400bc7815deadb102eb694d3c99c0d1b06f6723b2604fb5da5c33a",
       "sha256_original_esperado": "110f0eaf2c776983689369c93adf3669af3bb61399f183b2f6db38a31df72008",
-      "sha256_reconsulta": "110f0eaf2c776983689369c93adf3669af3bb61399f183b2f6db38a31df72008",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "6a2da15df45e258887a72f46e91851b5ccaf49907e6cb956042d1d4cd2fe56f1",
+      "resultado": "revisar_destino"
     },
     {
       "id": 116849,
       "destino": 116748,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/116748/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "b8d22e609df64e1bcc234b780db83f46392de87690c8aee570acc31543faeab0",
       "sha256_original_esperado": "ec3972ae5d4f9c3f877aad5bc4f0db6e20453f6202b9c88ef864c08e1a26219c",
-      "sha256_reconsulta": "ec3972ae5d4f9c3f877aad5bc4f0db6e20453f6202b9c88ef864c08e1a26219c",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "77080eceabf5bc1119d04ac9b6b5ca9c8c97a198ae114a5f0083881d6d30de30",
+      "resultado": "revisar_destino"
     },
     {
       "id": 117022,
       "destino": 116944,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/116944/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "eb996ffc19df3e34e1fcf32b6e4f6c9a841f0dfc92b55c88340b2dfcce52ea93",
       "sha256_original_esperado": "48d5403e99046323118d3c45d3b44840db1f6907515c40ea5503bf82d7154184",
-      "sha256_reconsulta": "48d5403e99046323118d3c45d3b44840db1f6907515c40ea5503bf82d7154184",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "bfc86871bc4a8042afe4a10858ba2325b6933af1efc412d1833e166079eb04a0",
+      "resultado": "revisar_destino"
     },
     {
       "id": 117037,
       "destino": 116945,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/116945/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "855aa6e4aa22b19dba5b292c40dc80ab8e971af58155b9d58dd8767e2b8bc3b5",
       "sha256_original_esperado": "1d030ba0e7f829dfa202ac81c6981125914d869370660272acd8e85dbe5d47d4",
-      "sha256_reconsulta": "1d030ba0e7f829dfa202ac81c6981125914d869370660272acd8e85dbe5d47d4",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "fa90a9a1114e47fffdf492c256ae98ed8fc8f79c9ef6746e562aa7d6b62acf52",
+      "resultado": "revisar_destino"
     },
     {
       "id": 117893,
       "destino": 117846,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/117846/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "698db456a4dca9093a4866eeee5fbb6a4c9eff7f9d98acdf10c7f9cdf7f6eecf",
       "sha256_original_esperado": "698db456a4dca9093a4866eeee5fbb6a4c9eff7f9d98acdf10c7f9cdf7f6eecf",
       "resultado": "hash_local_coincidente"
@@ -496,149 +497,147 @@
       "id": 117972,
       "destino": 117961,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/117961/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "0b20dc16798caa16beb238337d2c92c1554ec61132eb06f5edf43fffe9bc343f",
       "sha256_original_esperado": "ae74389aad067720813aebee4790269f1f6f80e5a13f4f4b84245beaf84873df",
-      "sha256_reconsulta": "ae74389aad067720813aebee4790269f1f6f80e5a13f4f4b84245beaf84873df",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "77946af4207c2ebc44ae20a306e344feef4995b650d1ecf436f2f7195a564044",
+      "resultado": "revisar_destino"
     },
     {
       "id": 118011,
       "destino": 117959,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/117959/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "a1ddb9fdb793b73de70c75d013d04415da9734553119833c57ebcbeccceec29c",
       "sha256_original_esperado": "c18ccdd3df6bd28e381b9f3e8cce94fc38349bc7ce1df0a2d96e8ddab8c527cf",
-      "sha256_reconsulta": "c18ccdd3df6bd28e381b9f3e8cce94fc38349bc7ce1df0a2d96e8ddab8c527cf",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "768bfbcf72b7c904189f7b7ac8154ca5d772c19f368403bcfd0fd9818d8e2791",
+      "resultado": "revisar_destino"
     },
     {
       "id": 118019,
       "destino": 117958,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/117958/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "5412de349a9dddd2150bb5664d892a83fb472c0ce9dc672837124622584b73f7",
       "sha256_original_esperado": "3551e50d74327d1709cf72584822b577d8ad52e1838d82cc27b134fbcaa62b6c",
-      "sha256_reconsulta": "3551e50d74327d1709cf72584822b577d8ad52e1838d82cc27b134fbcaa62b6c",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "0ec49e2f1b51a6ad913a05afaa98338d267152bf335a5205118cf15b7592d0ba",
+      "resultado": "revisar_destino"
     },
     {
       "id": 118021,
       "destino": 117960,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/117960/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "7df5398ac91e1112b39bc7d0fe2136f8fa258839354b724b7f7dbae8db889fc9",
       "sha256_original_esperado": "9c913323ffb2ec338cbe21653fcf512febecf899c5e660f9e32fba0f66b57269",
-      "resultado": "original_confirmado",
-      "primeira_falha": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
-      "sha256_reconsulta": "9c913323ffb2ec338cbe21653fcf512febecf899c5e660f9e32fba0f66b57269",
-      "reconsulta_complementar": true
+      "sha256_reconsulta": "1832d2c6e239b2947074826a033b9e99ef35301c64f2e3b41905ec9026653291",
+      "resultado": "revisar_destino"
     },
     {
       "id": 118361,
       "destino": 117929,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/117929/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "f2b6a47f9acc4004e197f228703af9732441ef0c690073bb692d755a642642bb",
       "sha256_original_esperado": "29e47c683de71a2aee9e7ce65bba412bd3a9844a713615b85958dc4c204adc94",
-      "sha256_reconsulta": "29e47c683de71a2aee9e7ce65bba412bd3a9844a713615b85958dc4c204adc94",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "20cf7b2e63a73cdb4a63e79d3951447254fa3c3ecdb2ef231156134d2445c2db",
+      "resultado": "revisar_destino"
     },
     {
       "id": 118625,
       "destino": 118551,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/118551/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "8245982bd9c8df330ed8913eca0e6abe083156243eea96cc50c634c8fddfd6a5",
       "sha256_original_esperado": "084214f00c2eaf2fc67eef61d2e436cc459452346c9f3974eb793a432c0c3a98",
-      "sha256_reconsulta": "084214f00c2eaf2fc67eef61d2e436cc459452346c9f3974eb793a432c0c3a98",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "9a6e62a8125743048af6305cfc27f8a91b3ee7380874806233ec252da02a4220",
+      "resultado": "revisar_destino"
     },
     {
       "id": 118768,
       "destino": 118707,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/118707/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "eeae361f8735baec7cda479e00e5327ccbf3a597fd4e4dd529e2c87133f1e542",
       "sha256_original_esperado": "7455a9f99d0025ded3df36c0b2bc9a20340bb192183409b2e3d639de8dfdb711",
-      "sha256_reconsulta": "7455a9f99d0025ded3df36c0b2bc9a20340bb192183409b2e3d639de8dfdb711",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "cb1db51d073020729976aa388cb34a7c00dcf880c7db60260812446bf484e724",
+      "resultado": "revisar_destino"
     },
     {
       "id": 118779,
       "destino": 118688,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/118688/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "f1ac3f9a698b679ed33665287287817231275221a9117d89696ba5e934aa88ba",
       "sha256_original_esperado": "230309d5f90bb5d9842c9779cf639b333262e5b146314154a8c547ebab7ad6ab",
-      "sha256_reconsulta": "230309d5f90bb5d9842c9779cf639b333262e5b146314154a8c547ebab7ad6ab",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "e1cb80693333e46372693cf52950f1510594133f0b2cdb39b70d30f9af30dfdd",
+      "resultado": "revisar_destino"
     },
     {
       "id": 118867,
       "destino": 118844,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/118844/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "6c5b2687decab7200cfd9c89cf46f03a5327665c7feb69a6fc282bb875a1c7ea",
       "sha256_original_esperado": "800abbed037e10d4a6a86359ff9ef32902e9aa2bc7907e8bef9bc2b97465c0dc",
-      "sha256_reconsulta": "800abbed037e10d4a6a86359ff9ef32902e9aa2bc7907e8bef9bc2b97465c0dc",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "7ea284be052c4b88da2d5ec680737dbe177c6e16e318f4109266720720e7c01f",
+      "resultado": "revisar_destino"
     },
     {
       "id": 118868,
       "destino": 118845,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/118845/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "5c0806d0aae25dc9376587629a29c21e967c52299ec1059f662b4b4b49e80741",
       "sha256_original_esperado": "32491e2fecf2d60dbd6704993970dedcbf598dfad8def1bb0c71e38a261df4b0",
-      "sha256_reconsulta": "32491e2fecf2d60dbd6704993970dedcbf598dfad8def1bb0c71e38a261df4b0",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "49b9ac00f8da908b502b4a76f07a6b7927bf10d6444f41915b711841a3025ec3",
+      "resultado": "revisar_destino"
     },
     {
       "id": 118869,
       "destino": 118846,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/118846/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "6006738508e8b317477f240396c5c569187ec6123327e329dd23121dc2f5d224",
       "sha256_original_esperado": "39803d20574d8e55d1ab5b7691f04d1bd777c6d565822531ac69c57bab070627",
-      "sha256_reconsulta": "39803d20574d8e55d1ab5b7691f04d1bd777c6d565822531ac69c57bab070627",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "c53951626752e0e8292dd5b8bcd2bf42c098316b3cc50b64117ec8e330a36a6d",
+      "resultado": "revisar_destino"
     },
     {
       "id": 118870,
       "destino": 118847,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/118847/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "759a127ed33a2a654cc6ef5522fa173ff8263dd070feffcbda633fd388224311",
       "sha256_original_esperado": "fa9bd3d934ed20ccfb0adb82c78829903f9b267c979b79397f8bb31d5ad71d1e",
-      "sha256_reconsulta": "fa9bd3d934ed20ccfb0adb82c78829903f9b267c979b79397f8bb31d5ad71d1e",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "d8651f3cc14601dfb558042d76c16b231b6c1d8f600538b8dfa05125e2883efa",
+      "resultado": "revisar_destino"
     },
     {
       "id": 118871,
       "destino": 118848,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/118848/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "ce1bdbcc4f98fe621b5277d27ed130cccdc7d3ea60a8f1bcb5fec0b8104e0f53",
       "sha256_original_esperado": "31c896e86a6a0415b13e5cba0863fe76a92c9ddd48902723fffe47ff12996c8d",
-      "sha256_reconsulta": "31c896e86a6a0415b13e5cba0863fe76a92c9ddd48902723fffe47ff12996c8d",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "bbb1abc0da62dbe1f93105be4b56cd1b8b0c29fd123275c24cea5b12def52230",
+      "resultado": "revisar_destino"
     },
     {
       "id": 118872,
       "destino": 118851,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/118851/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "f9974346aba55d9eb2761fd95c35bf66112a2112c127beba2fb200a20b6e6de7",
       "sha256_original_esperado": "ba19331c4e127969a6e84da4f393b123cff373e2c567c580f91df68248cf1a5b",
-      "sha256_reconsulta": "ba19331c4e127969a6e84da4f393b123cff373e2c567c580f91df68248cf1a5b",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "0bb19a324940b6bd65f50c8772f666353d36fc7b9d7a6e2b1373d17fb559a823",
+      "resultado": "revisar_destino"
     },
     {
       "id": 118881,
       "destino": 118879,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/118879/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "5e57df55c77ec897ef43980dea6e29d9c980338593dc0e761e337f58d4f589c4",
       "sha256_original_esperado": "5e57df55c77ec897ef43980dea6e29d9c980338593dc0e761e337f58d4f589c4",
       "resultado": "hash_local_coincidente"
@@ -647,417 +646,417 @@
       "id": 119093,
       "destino": 115592,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/115592/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "61c3a2fd9935e2ebe6ea4de3324b0669f3c8cc7fd9eea10f0c606e897f2251e0",
       "sha256_original_esperado": "e8ae2ed214a57600cc9b6062d4a00dfb8fc73d7a287ccc2e74b78ca49971c267",
-      "sha256_reconsulta": "e8ae2ed214a57600cc9b6062d4a00dfb8fc73d7a287ccc2e74b78ca49971c267",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "38f3ed6b1ab16454e8e33ee36f75a951b4fe378065e8ff5c45b2c8708e70e633",
+      "resultado": "revisar_destino"
     },
     {
       "id": 119173,
       "destino": 119172,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/119172/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "63f3d09ca09e20744bd64fae8a4e5449d7da523755e9c5a4581b946260ae87dd",
       "sha256_original_esperado": "0a83a9c604056721ef5c4de0274c0def7873fb138b2e1c294ca4584c45ee5a26",
-      "sha256_reconsulta": "0a83a9c604056721ef5c4de0274c0def7873fb138b2e1c294ca4584c45ee5a26",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "8b8ea6f4b72f0f2a9ee795982ee09214f67006a4bfefe4000a336590830df8e1",
+      "resultado": "revisar_destino"
     },
     {
       "id": 119349,
       "destino": 119306,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/119306/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "288aa314e2976ef832e92c31840fd5013d172b65de6ceaf61106dd9f871d3ac1",
       "sha256_original_esperado": "582c91e35ae11b27a2402e116ea9249c0fbf0c39ad9bfafc77443fd9837d1c5c",
-      "sha256_reconsulta": "582c91e35ae11b27a2402e116ea9249c0fbf0c39ad9bfafc77443fd9837d1c5c",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "2a85dc50892704d7d0b963dd540ad5b623651f73c03cbe974ea38c0860a27a31",
+      "resultado": "revisar_destino"
     },
     {
       "id": 119468,
       "destino": 119151,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/119151/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "5a07a2945697e1c9b73edc165564294e8b29564c29cfcaf5bd2a08b1080a72a9",
       "sha256_original_esperado": "91aa51928d4315551fbb1b145972ec04d3602e30ecddfe5e167a5237a35beb74",
-      "sha256_reconsulta": "91aa51928d4315551fbb1b145972ec04d3602e30ecddfe5e167a5237a35beb74",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "06f35e21ec8f4e17b4443270cd9d22a6625b46f491756565e65c87db0d8b2a75",
+      "resultado": "revisar_destino"
     },
     {
       "id": 119469,
       "destino": 119152,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/119152/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "f3f421bda22c14f59266b6b73e2e09f0aa91db4591f4c4ed7c77b99d5598e231",
       "sha256_original_esperado": "3dbbee324bc383136fc19fb502a0d15ac04e08c3b0bd6f1f62910566c649654a",
-      "sha256_reconsulta": "3dbbee324bc383136fc19fb502a0d15ac04e08c3b0bd6f1f62910566c649654a",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "6bd9f0b94be2cf4a3388e2d03bf1d21887f018d19a65792e89045ccecc1695d5",
+      "resultado": "revisar_destino"
     },
     {
       "id": 119686,
       "destino": 119663,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/119663/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "7f6696eee3721884c327a273fe99a0e5a3419d7407208e0ef1daf8fa621d6df1",
       "sha256_original_esperado": "b5586e193fc75a81be79ad7d96401662466bcb36235771986dda5bd0ef421c63",
-      "sha256_reconsulta": "b5586e193fc75a81be79ad7d96401662466bcb36235771986dda5bd0ef421c63",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "ff598db05288523520d3ccf1b0a179fe49cd19b9d2e5e2ea7222c5de64ab0572",
+      "resultado": "revisar_destino"
     },
     {
       "id": 119725,
       "destino": 119681,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/119681/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "0bc8226923845a26f836e28edd56069f23995fe4f286b2b050389203d8af5998",
       "sha256_original_esperado": "2b0b2b10b98e07910b660f5eddf64eec39f6ed4ffd8e290fbc1ab75e65689fa4",
-      "sha256_reconsulta": "2b0b2b10b98e07910b660f5eddf64eec39f6ed4ffd8e290fbc1ab75e65689fa4",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "60f814e40f536dba2b93cf532acd08513297471c990a7a8e04b71f85dbac4593",
+      "resultado": "revisar_destino"
     },
     {
       "id": 119726,
       "destino": 119682,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/119682/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "ff1c096a56f7383795323b5c5f144c5b041fb888825577963668d9fa08bb1ad0",
       "sha256_original_esperado": "de7df3c6b12a76b4ab3b8318e4243f5cee25bd769e5bebe4e7aa5cede057566f",
-      "sha256_reconsulta": "de7df3c6b12a76b4ab3b8318e4243f5cee25bd769e5bebe4e7aa5cede057566f",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "542c0abed38ab6dcad3c7af9e1be843e68a8060e4337fa5265de07ab520830c1",
+      "resultado": "revisar_destino"
     },
     {
       "id": 119727,
       "destino": 119683,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/119683/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "706a69f4fdfa41a63121fe6ce846a482eaf51a9de76a4aec691cdaf368a2a7b2",
       "sha256_original_esperado": "74229908060bc9a16d8d14eae71d7cf4cf030a1abe77f5263e1455a8d2334064",
-      "sha256_reconsulta": "74229908060bc9a16d8d14eae71d7cf4cf030a1abe77f5263e1455a8d2334064",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "2222decde084004bac1c71c7b1edc804bc7b0a754b433940b2cde84feda0c868",
+      "resultado": "revisar_destino"
     },
     {
       "id": 119728,
       "destino": 119684,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/119684/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "bb5d2b6ce98e4f3b16a01d7d9b5a27c6229becca8a554c48828bfb1cc04382c6",
       "sha256_original_esperado": "fd7387c680797217124fb648f5c4f6fe139434bd6c6eb93389a29ff1a45a5308",
-      "sha256_reconsulta": "fd7387c680797217124fb648f5c4f6fe139434bd6c6eb93389a29ff1a45a5308",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "8766da41087d0cd6efae4642068d7d6b888e9120565fac7cd749d5ecd5f09d13",
+      "resultado": "revisar_destino"
     },
     {
       "id": 119904,
       "destino": 119867,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/119867/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "af99fc312ffa4a7c6cdb584ed218354e2567ff7db8ef6dfe6c096b0d410daab5",
       "sha256_original_esperado": "838a2aeb5d1e7409554d55926c97dba24ea0215ef92343798cb66b772c926ae3",
-      "sha256_reconsulta": "838a2aeb5d1e7409554d55926c97dba24ea0215ef92343798cb66b772c926ae3",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "ced7ca1ddbc620d8cbbea4f35e2df4eea35d8e8625ae046c1d04c75bb1637a7c",
+      "resultado": "revisar_destino"
     },
     {
       "id": 119905,
       "destino": 119868,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/119868/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "4d09025c9216aa6848d8899774757839c88700ba6fba6108cd4e0d40c60429b4",
       "sha256_original_esperado": "e7a4303fc683fb8ecc0ce4072667f9c25db33dd185b309391732e5e6f4ee5365",
-      "sha256_reconsulta": "e7a4303fc683fb8ecc0ce4072667f9c25db33dd185b309391732e5e6f4ee5365",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "1e337559eaa1ea88fa64f62e91578854af27b62331c6b13f1a6410e49f0bb9fe",
+      "resultado": "revisar_destino"
     },
     {
       "id": 119906,
       "destino": 119869,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/119869/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "1804c995464969116d46741e7d1053bf5fb982e2c505e4adaec4fadc8e93fcef",
       "sha256_original_esperado": "31c3bbb3e3eea7a653f43897957b23ce00269d067e70e263c4978b8a2b96e423",
-      "sha256_reconsulta": "31c3bbb3e3eea7a653f43897957b23ce00269d067e70e263c4978b8a2b96e423",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "0d38cf05f47b66aee05a483f4a962405d6bcb0e390575d95c23506a351ab9839",
+      "resultado": "revisar_destino"
     },
     {
       "id": 119907,
       "destino": 119870,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/119870/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "144f39ea01177cb9b1679fa7497e6b279fd3faf76808ff298339fe387ccd64e9",
       "sha256_original_esperado": "12a61b79f3b3ff562850c532d7ba1af638efd66b94d32443d4f760746e5ad170",
-      "sha256_reconsulta": "12a61b79f3b3ff562850c532d7ba1af638efd66b94d32443d4f760746e5ad170",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "2ccdca114898c87713e6d7eb475bc1dfe1ecafcd4ebadb9309ee1f0140ccc3ff",
+      "resultado": "revisar_destino"
     },
     {
       "id": 119908,
       "destino": 119880,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/119880/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "15f825d37dd185fab83af16aca2a276580998170774e466a40a54adc05bbd6f6",
       "sha256_original_esperado": "25c2a61976a2fe1fa94dadb3e9655da486e0b7e86b14379bce3e1f9efc9f01a1",
-      "sha256_reconsulta": "25c2a61976a2fe1fa94dadb3e9655da486e0b7e86b14379bce3e1f9efc9f01a1",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "19224eef4792ea81c5b74733a1de9662cd8ef124a1abdce7ed9acefc772023a4",
+      "resultado": "revisar_destino"
     },
     {
       "id": 119909,
       "destino": 119881,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/119881/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "b5934558b40b912b1986ef69b9f6a0ad7d38bc0f31024c80aaec09231952f64f",
       "sha256_original_esperado": "fa675a3075e3ee89666a4b2cfa74c4be4bd1189e2fe4b5f81d9703b701d48d2b",
-      "sha256_reconsulta": "fa675a3075e3ee89666a4b2cfa74c4be4bd1189e2fe4b5f81d9703b701d48d2b",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "32eaea63b5cf18c4e8d8a850607d6978f12e9f77ebbc0e76bb2f3dcad01d5225",
+      "resultado": "revisar_destino"
     },
     {
       "id": 119910,
       "destino": 119882,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/119882/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "08e30627ae5073ab0d488449359c195971f204cc5d00a100cb67f992e7ac3014",
       "sha256_original_esperado": "ef560daad9b4872d8baf23fbb9e3e5af6854cf14a1f67eae4a0aca490b4c20a5",
-      "sha256_reconsulta": "ef560daad9b4872d8baf23fbb9e3e5af6854cf14a1f67eae4a0aca490b4c20a5",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "d850a6e6f01cfe83e69978ff25ce716db73b2f3606c3d027be276594bf943928",
+      "resultado": "revisar_destino"
     },
     {
       "id": 119911,
       "destino": 119871,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/119871/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "f4fc0dcff958bff39cd95bfc7db806523d056c7ce909bf4e9a04b6f924f2f00d",
       "sha256_original_esperado": "4f266f4a7ec32f319b791f21d151f35b3c07d717be0621213d7816151dc7fceb",
-      "sha256_reconsulta": "4f266f4a7ec32f319b791f21d151f35b3c07d717be0621213d7816151dc7fceb",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "bfc372716d85c67d75f8e335177b5e7eea09b4d99a6999d3bd2429e641eaedeb",
+      "resultado": "revisar_destino"
     },
     {
       "id": 119912,
       "destino": 119872,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/119872/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "6b8fc78435fe9eb03c66551e603f8c107ef118d03c8a7111595c158d4c770851",
       "sha256_original_esperado": "d25782e123f6e2bf0c8cc9fb81baddf4720d28967cf08b75a702a8084b886a52",
-      "sha256_reconsulta": "d25782e123f6e2bf0c8cc9fb81baddf4720d28967cf08b75a702a8084b886a52",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "6ffe418b2f6296b93450784f03ccad575bc11c0afcec9a38aef89f91c2b315bf",
+      "resultado": "revisar_destino"
     },
     {
       "id": 119915,
       "destino": 119873,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/119873/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "722c3c3ea27baa7a84aa9edaea6c6084ec12ff0980d692f4e089a81aa70aa712",
       "sha256_original_esperado": "e69084977bed7c701d85ceeec9f73d466efa338e76d105faa85da72681b495b8",
-      "sha256_reconsulta": "e69084977bed7c701d85ceeec9f73d466efa338e76d105faa85da72681b495b8",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "230137d00304ff7df6891840b26eaf254e81eed0220e504a99899714b953b387",
+      "resultado": "revisar_destino"
     },
     {
       "id": 119916,
       "destino": 119874,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/119874/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "f5cb924c0531c02fce91dba4be264b9d9e8af3b2278623ccb7f94518a64abdf9",
       "sha256_original_esperado": "be95120d621d12e799e48affebcdca4b1d5106e7b1b232db5ec94c7758745ca2",
-      "sha256_reconsulta": "be95120d621d12e799e48affebcdca4b1d5106e7b1b232db5ec94c7758745ca2",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "8e0fb589d2dfbf28a64b870af79ead459e8abadfcfd7af9f012741da3d4394c2",
+      "resultado": "revisar_destino"
     },
     {
       "id": 119917,
       "destino": 119875,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/119875/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "1a16677f29ce28f70a20fd74bd4913847b34ea80131ada99aea386464f6264e7",
       "sha256_original_esperado": "a8393dcd26de0ef496867c4452d8f219b07aade2448b18e4a3cafda52fa693b2",
-      "sha256_reconsulta": "a8393dcd26de0ef496867c4452d8f219b07aade2448b18e4a3cafda52fa693b2",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "5bab556eff943bdf345a80eb533cc934dc2f8e82476384a793873d6915c598f7",
+      "resultado": "revisar_destino"
     },
     {
       "id": 119918,
       "destino": 119876,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/119876/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "b351bc9d4510b897507a1ace87216f5dd1b4eddbdc5e57093ce42b7124443cf3",
       "sha256_original_esperado": "232a55fd31d4187b4f2e16db2e865739d0524dbc6664b60f02e595e596997006",
-      "sha256_reconsulta": "232a55fd31d4187b4f2e16db2e865739d0524dbc6664b60f02e595e596997006",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "f8e0471dab988025d6eb37e5d2f2dcd61b2248b855b351e87ae81497ee983aef",
+      "resultado": "revisar_destino"
     },
     {
       "id": 119919,
       "destino": 119877,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/119877/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "7e9991f6a4e21f0ae50fd00cc2f633c3c8cd62bc5acec787913b67b323026f59",
       "sha256_original_esperado": "55b7182be3ad2aa1dff41a347b7048e0218a3cdd213cc9fe1be37ad78a35175d",
-      "sha256_reconsulta": "55b7182be3ad2aa1dff41a347b7048e0218a3cdd213cc9fe1be37ad78a35175d",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "a523790d46cc153b6328ff974fe95179eb2ecd7f72f6e0078f9a0c7159b2a538",
+      "resultado": "revisar_destino"
     },
     {
       "id": 119920,
       "destino": 119878,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/119878/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "79a0787a7b3a57299da9dce65a20624cb94d3959ccccb1c18f95cf216d0cddf3",
       "sha256_original_esperado": "403ae7d26a6a1cf6f15d77763df07002f9982b87063568532ad0b86af1847d69",
-      "sha256_reconsulta": "403ae7d26a6a1cf6f15d77763df07002f9982b87063568532ad0b86af1847d69",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "3bb8591d1c49b6938377fd289d0f33e8218347dc405c3c9c303edabd9566aff4",
+      "resultado": "revisar_destino"
     },
     {
       "id": 119921,
       "destino": 119879,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/119879/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "184a307b14f32bd19b5f3826a0088d411f40bf60b1f664ff26e10164b475ad6e",
       "sha256_original_esperado": "ae27921bd1e261e18f88562e0192c411876de228ae3a5d6534eab3970a2fbc17",
-      "sha256_reconsulta": "ae27921bd1e261e18f88562e0192c411876de228ae3a5d6534eab3970a2fbc17",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "94029d13d342651a97179b037563098e8afc97d7d41589b9f6edb70bd5039cee",
+      "resultado": "revisar_destino"
     },
     {
       "id": 119968,
       "destino": 119931,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/119931/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "47c4aed3ef52c0c1dbef0ad81a76773059f768416c0520b00b67016ee6431b9e",
       "sha256_original_esperado": "c3160f916aac4322c1d0217d3f397fba03838030030c5b5a9ee8912c3cb4efc6",
-      "sha256_reconsulta": "c3160f916aac4322c1d0217d3f397fba03838030030c5b5a9ee8912c3cb4efc6",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "4f9c9484019ee07abd3d1f369c306f2e61c8479274ae5484b5227d3b781c8b4f",
+      "resultado": "revisar_destino"
     },
     {
       "id": 120044,
       "destino": 119795,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/119795/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "3b734bcbc6aad802c5f0366ebbce0c02f219eeaaa9001e73748473348f9efc5e",
       "sha256_original_esperado": "ca0f8ae79796ee1e984b71120d3ca1851411e66f5a8c89e487d8156a95e592e4",
-      "sha256_reconsulta": "ca0f8ae79796ee1e984b71120d3ca1851411e66f5a8c89e487d8156a95e592e4",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "a4f99985b526f0ce9a91fddd8fc3b3e3f25550389905c409bc781c209c8ed578",
+      "resultado": "revisar_destino"
     },
     {
       "id": 120331,
       "destino": 120308,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/120308/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "72dff399946feb505cc7f629b376b17c8c8d140800736f94c7f3aeabe94a5384",
       "sha256_original_esperado": "dc32f9dd6ee87455c34c7b327ea5272fcc83cef6776bad056a84689f386f49e3",
-      "sha256_reconsulta": "dc32f9dd6ee87455c34c7b327ea5272fcc83cef6776bad056a84689f386f49e3",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "ab6cec6e8c86370060e73c5f0093468031c25dbee8cbf24572680ede22603199",
+      "resultado": "revisar_destino"
     },
     {
       "id": 120380,
       "destino": 120307,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/120307/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "f4cf4f20595cf8af9f05c36280d9b8425009567f89debd8f8cd405055b6b6049",
       "sha256_original_esperado": "0ae22fa72bbc005edfc4667f76e08d9e7e7c2d3d4e16a53ab22b32e197b7ce55",
-      "sha256_reconsulta": "0ae22fa72bbc005edfc4667f76e08d9e7e7c2d3d4e16a53ab22b32e197b7ce55",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "b1d37989ca0151ed45221ff1d3b7ff6c98f55eb5269f447a9e7caa9ebf945ce4",
+      "resultado": "revisar_destino"
     },
     {
       "id": 120381,
       "destino": 120308,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/120308/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "72dff399946feb505cc7f629b376b17c8c8d140800736f94c7f3aeabe94a5384",
       "sha256_original_esperado": "dc32f9dd6ee87455c34c7b327ea5272fcc83cef6776bad056a84689f386f49e3",
-      "sha256_reconsulta": "dc32f9dd6ee87455c34c7b327ea5272fcc83cef6776bad056a84689f386f49e3",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "ab6cec6e8c86370060e73c5f0093468031c25dbee8cbf24572680ede22603199",
+      "resultado": "revisar_destino"
     },
     {
       "id": 121460,
       "destino": 121444,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/121444/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "36d811953f8e538008f1d46caf605aa52b3aac2167c2f34d4984fd171bbf865f",
       "sha256_original_esperado": "4d0816c4ff40c88e62a7f4cbe0b21f25a85979181e8fd7376a9a24aec74b83b3",
-      "sha256_reconsulta": "4d0816c4ff40c88e62a7f4cbe0b21f25a85979181e8fd7376a9a24aec74b83b3",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "e82ea1ef29e28868d5e932a558f32c84a434a206376a4e3c0107f88676368741",
+      "resultado": "revisar_destino"
     },
     {
       "id": 122058,
       "destino": 122030,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/122030/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "0f693d5f2a76640bd273c9957d1fbdb9e93665f17c76223d7d5ff16ca3a50579",
       "sha256_original_esperado": "5a4148d4e87eabedba006dfb66b09952fc1aa0ea92af7ef64644317f79aa5202",
-      "sha256_reconsulta": "5a4148d4e87eabedba006dfb66b09952fc1aa0ea92af7ef64644317f79aa5202",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "6f5779a1072ced49488b791daa28314f230ab40a5384ed2b0e5f4dcabf0a92a8",
+      "resultado": "revisar_destino"
     },
     {
       "id": 122518,
       "destino": 122491,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/122491/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "6ba159111849b15597173c09b713431d100b90b9b34287aa38840ef5624e8b9f",
       "sha256_original_esperado": "eb92d656e7f334d3da255bfd2dd30fa192ea4c4f34f9064dbeaedbd7f77f451b",
-      "sha256_reconsulta": "eb92d656e7f334d3da255bfd2dd30fa192ea4c4f34f9064dbeaedbd7f77f451b",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "5a6d4feb5a77748b723c0cb9c3f236b08b028b18f775968d8ebfdd746a777efb",
+      "resultado": "revisar_destino"
     },
     {
       "id": 122519,
       "destino": 122492,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/122492/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "bdb40dd0ec1dd4c6646e68cf3327417896872172eee53591db114c8a59f62ef8",
       "sha256_original_esperado": "51addc90d01b6d4e8eb91cb184f478c06b95dddef19fe67fa64f79ba6c495584",
-      "sha256_reconsulta": "51addc90d01b6d4e8eb91cb184f478c06b95dddef19fe67fa64f79ba6c495584",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "78ad7512890d8b86c099c96583a420104dfc5036271494038466259e797ae63b",
+      "resultado": "revisar_destino"
     },
     {
       "id": 122810,
       "destino": 122804,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/122804/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "e593ce5e8c959c11379117e86e7cf1296873d13a6918c9e440568e5f3933aa6d",
       "sha256_original_esperado": "9e262c4009df163c7b25482d4a14b49b85c9f0700a635d31341894d8290fb379",
-      "sha256_reconsulta": "9e262c4009df163c7b25482d4a14b49b85c9f0700a635d31341894d8290fb379",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "471f269caf323406f1031580d00e1ff0c29e63ed61a22de7252088ea039ff42e",
+      "resultado": "revisar_destino"
     },
     {
       "id": 122959,
       "destino": 122860,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/122860/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "f0efd74277e780b4b5b2674d6e15ab2bb5e6b21420ea3a5762d6615ed5c85e1f",
       "sha256_original_esperado": "fcc3b5c905b0ead783bc40cad863b6ddea83756868ff652daf2680a33f0095b1",
-      "sha256_reconsulta": "fcc3b5c905b0ead783bc40cad863b6ddea83756868ff652daf2680a33f0095b1",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "d0962c43838a4410eae19156780b12de696fc8a07bf098fe5153397c0cf0566e",
+      "resultado": "revisar_destino"
     },
     {
       "id": 122960,
       "destino": 122861,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/122861/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "b81e43afd12e6f2fcfd3f35abca0efbbf4079de9bd0d77e3549a63cb97b4fc93",
       "sha256_original_esperado": "10bf5561cb43e6261d0f06872c81e772666c658605102586dcc3004507f96811",
-      "sha256_reconsulta": "10bf5561cb43e6261d0f06872c81e772666c658605102586dcc3004507f96811",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "65746d4d46dcd6bda015644a7fa11752041f954bbe28cd5548e4aba3910f8cf1",
+      "resultado": "revisar_destino"
     },
     {
       "id": 122961,
       "destino": 122863,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/122863/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "bf1b2ff3f17ab131afb481c2f9e3f94cde23c1907a873ab7a64c032b72b12560",
       "sha256_original_esperado": "e9016e93c2a2e062a0a3cae4c44b320629ee36f97a8060c5db667f66b5f339a0",
-      "sha256_reconsulta": "e9016e93c2a2e062a0a3cae4c44b320629ee36f97a8060c5db667f66b5f339a0",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "aa09aca8a8804651f19f098eb324cfa927d06d325774ff64483704c7abd70736",
+      "resultado": "revisar_destino"
     },
     {
       "id": 122963,
       "destino": 122862,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/122862/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "3627a34ab6d44d98830c322de4ea47d79640b9a674b76132885c6950257b2e40",
       "sha256_original_esperado": "0010d649d258a0b1ea6cfb03bcb214caa7ce4d3d4e16e030d5b6fbd093e687fe",
-      "sha256_reconsulta": "0010d649d258a0b1ea6cfb03bcb214caa7ce4d3d4e16e030d5b6fbd093e687fe",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "80753a1fa939ca5bf2bb43ff13df4023eb979c211ef702c477889d5a63ec7823",
+      "resultado": "revisar_destino"
     },
     {
       "id": 123222,
       "destino": 123123,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/123123/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "6dcf4f29690d9c68d9ed78ae5dab773c3d1d772b2de3ab265805fe60536146b8",
       "sha256_original_esperado": "b886ce151cc642f510f95c026f8404e5d023fad2839708102b73d0f2c9823d6b",
-      "sha256_reconsulta": "b886ce151cc642f510f95c026f8404e5d023fad2839708102b73d0f2c9823d6b",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "ffba2862b6c234342981693101a662505ce54259e6cfd7ae1e36e2b1d9b1d0bb",
+      "resultado": "revisar_destino"
     },
     {
       "id": 123649,
       "destino": 123618,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/123618/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "39805bd5d05bdfe5b1c33e4993114a4e4f8ce9afc10dd5224f4dd1798fe39262",
       "sha256_original_esperado": "39805bd5d05bdfe5b1c33e4993114a4e4f8ce9afc10dd5224f4dd1798fe39262",
       "resultado": "hash_local_coincidente"
@@ -1066,27 +1065,27 @@
       "id": 123651,
       "destino": 123620,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/123620/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "d46b541af412cb53c94379ee79fafbdbe9a53036034fc84d51ade135c141de37",
       "sha256_original_esperado": "dbf2dee9298920124c2f437b3ee8be15eee27a4bdcf8f64eb50489910a4b405f",
-      "sha256_reconsulta": "dbf2dee9298920124c2f437b3ee8be15eee27a4bdcf8f64eb50489910a4b405f",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "b600ee4786769798c622d5cdfa4e8b68d3e0babf60c28691461ff2870e922ca2",
+      "resultado": "revisar_destino"
     },
     {
       "id": 123652,
       "destino": 123621,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/123621/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "7ee1ef3dac331600b3c8bd7f1b71698ab4dbeb34e24fdf0fc5697a9ca2230c16",
       "sha256_original_esperado": "4736b8fb1935ca3c2ce22ea2ea26a445a979753f025b84b16743ebc93eead96c",
-      "sha256_reconsulta": "4736b8fb1935ca3c2ce22ea2ea26a445a979753f025b84b16743ebc93eead96c",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "187ca1d5e58394e6d4b29b0fb38a4d21cbbd9ca7cd4c8012bcb176e9b56b56ca",
+      "resultado": "revisar_destino"
     },
     {
       "id": 123653,
       "destino": 123622,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/123622/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "8a6c77090332456ac7cdd36f9581259b383f78ce0a4e14526954746f0ce1d98d",
       "sha256_original_esperado": "8a6c77090332456ac7cdd36f9581259b383f78ce0a4e14526954746f0ce1d98d",
       "resultado": "hash_local_coincidente"
@@ -1095,547 +1094,548 @@
       "id": 124651,
       "destino": 124648,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/124648/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "8d307484a40a358b02823720f7dd336196e37d72efab1ff3ffbab498ca057c0f",
       "sha256_original_esperado": "d8960f558e81312e2cca9dd03beaae8d0a1dd1c8d90e0fa2c5157a7b656a4c0e",
-      "sha256_reconsulta": "d8960f558e81312e2cca9dd03beaae8d0a1dd1c8d90e0fa2c5157a7b656a4c0e",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "2c9797db84012fb4d5bea2bfcacc2f521b623eccdfa3711c1da1f5aec76ba91b",
+      "resultado": "revisar_destino"
     },
     {
       "id": 126801,
       "destino": 126756,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/126756/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "8e22bc5c0ae94cd92f53a5e588f2ee1f051c07d1da493c4662c83ad8a6e0d1c0",
       "sha256_original_esperado": "f1d7511dc2d7e8470a12df6540ac4f5fb2a43fa881dd0d70d8f026c18f93fe67",
-      "sha256_reconsulta": "f1d7511dc2d7e8470a12df6540ac4f5fb2a43fa881dd0d70d8f026c18f93fe67",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "ac592640404a41f7ab8e2ec2d89e58ff6eb655a562e058e32eac189a33df0c8b",
+      "resultado": "revisar_destino"
     },
     {
       "id": 126802,
       "destino": 126757,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/126757/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "c73f138a0e9b45db33c465da149e859f5196d6a8a45f070706bfd041cb645dab",
       "sha256_original_esperado": "52cee2e5a0dea289b78178542c22b46926ff106d0243255b0d03dafb3eafd292",
-      "sha256_reconsulta": "52cee2e5a0dea289b78178542c22b46926ff106d0243255b0d03dafb3eafd292",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "eac2dec8d371f5f9e8c52233a0f2faa1fb683395953b49a8b6c7c873b19007f6",
+      "resultado": "revisar_destino"
     },
     {
       "id": 126963,
       "destino": 126962,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/126962/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "45c3acc7a685611af1839de86426bcc8604ba9df002f4174e21cd1a0fdd16bc5",
       "sha256_original_esperado": "d8948ac32200e1c2cdc8fdccd13408e8de550c9fa3c674d560edb08fc94d07b0",
-      "sha256_reconsulta": "d8948ac32200e1c2cdc8fdccd13408e8de550c9fa3c674d560edb08fc94d07b0",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "d4eb416bc7b9199254d82aad5512821b8ef1d7fa172294ae9a453e3d873a9247",
+      "resultado": "revisar_destino"
     },
     {
       "id": 127792,
       "destino": 127766,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/127766/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "212539eb65c6f0d09b31124253947cfa8e3f72452ee1524c4c8704fb34be4e8c",
       "sha256_original_esperado": "33a88200ced86a65dc60bfe7b9377553abc2d0d8d1f1bb42637a266b909edfd7",
-      "sha256_reconsulta": "33a88200ced86a65dc60bfe7b9377553abc2d0d8d1f1bb42637a266b909edfd7",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "b8a92a5d4cd68afb6ebb8adec8011d90ec0093f0e6f1c57c4a4fa1b37494ada1",
+      "resultado": "revisar_destino"
     },
     {
       "id": 127814,
       "destino": 127781,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/127781/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "28e330d610f1ed2229a2e009f4f07a3355e17839d869c39739d2204319aef63b",
       "sha256_original_esperado": "b7f215ae9e56c88e8620e3ab65586f771dbdafc765f429ab188e106a7eca575f",
-      "sha256_reconsulta": "b7f215ae9e56c88e8620e3ab65586f771dbdafc765f429ab188e106a7eca575f",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "a3983a9cccc2502c736a5a88e5dcd0f3f43fb60c2513fc7ad21596a21a633cda",
+      "resultado": "revisar_destino"
     },
     {
       "id": 129439,
       "destino": 129437,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/129437/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "12075e6502cee8169edd3759c180f2927926e0e9341f2432fb4f390c556bac9e",
       "sha256_original_esperado": "6921d35c2b8c4b88e9c14749a58dbf89b8b0c45856210c7f2c63a5dee5163e59",
-      "sha256_reconsulta": "6921d35c2b8c4b88e9c14749a58dbf89b8b0c45856210c7f2c63a5dee5163e59",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "40a839deae9e7a5c808acbfc531ce663ea1da4889ee544dcbc9eb7410419a482",
+      "resultado": "revisar_destino"
     },
     {
       "id": 130548,
       "destino": 130529,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/130529/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "d5276362dae474ebc2d4defaa8ad954b7b341d9e859c084faa486a56e16a78bc",
       "sha256_original_esperado": "244a3c999babadb1a4db9eb1d1cd84b36a0ca6ad9e1d036bde2ca34bc5f241c7",
-      "sha256_reconsulta": "244a3c999babadb1a4db9eb1d1cd84b36a0ca6ad9e1d036bde2ca34bc5f241c7",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "43b4b6e6c1c45e3c1ee3888436aaff71d442a9206741ff74f324bd15a1e060e6",
+      "resultado": "revisar_destino"
     },
     {
       "id": 130549,
       "destino": 130528,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/130528/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "dc7dba4325688dddfaf1bc6b5b02b923010e5c84ffde70db23f4972a49e12875",
       "sha256_original_esperado": "9589a2cafb053eadedb993490dd64b72bd9d38281d949eb0134a0afe1f36cbe2",
-      "sha256_reconsulta": "9589a2cafb053eadedb993490dd64b72bd9d38281d949eb0134a0afe1f36cbe2",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "454c0c7b776cf769fccf92de63486416f0134bf77bc655c7166b3467078efa17",
+      "resultado": "revisar_destino"
     },
     {
       "id": 130631,
       "destino": 130635,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/130635/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "f6c6a0977beea21a0cd8f783b175a9551c20a1fc6b78c97f794cf2101658c7ee",
       "sha256_original_esperado": "5f04238f4d52225fa4ce6d23579baf1e9c5e82a1708c87f51376c619689fa8b4",
-      "sha256_reconsulta": "5f04238f4d52225fa4ce6d23579baf1e9c5e82a1708c87f51376c619689fa8b4",
-      "resultado": "original_confirmado"
+      "primeira_falha_original": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
+      "sha256_reconsulta": "6bee7195a209fba034007640ce5f1698089d3b33571aa6056c042af815db1e51",
+      "resultado": "revisar_destino"
     },
     {
       "id": 130831,
       "destino": 130785,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/130785/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "340110d5e4901c4e0ca5833a05ef1ada7dd286f8c8275342e286cb4b4a916f2f",
       "sha256_original_esperado": "b7084c9ae99a5c7181c9f77f51d4b1af9fb47d61d61085996a61bd00aecc9868",
-      "sha256_reconsulta": "b7084c9ae99a5c7181c9f77f51d4b1af9fb47d61d61085996a61bd00aecc9868",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "8a6bacd5df2aca4a6ce51564680c13d99c8056b7ef21cbcac2da29c81131a62c",
+      "resultado": "revisar_destino"
     },
     {
       "id": 131064,
       "destino": 131027,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/131027/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "f4a270dd972cd45777bb4beea8d1f182a183b21137020c1bae212fc4fbfe9cdb",
       "sha256_original_esperado": "bc525126ab8b08a8b9130fb67a58885496a8508ecc5109c9b2f91ad0a39372b1",
-      "sha256_reconsulta": "bc525126ab8b08a8b9130fb67a58885496a8508ecc5109c9b2f91ad0a39372b1",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "dabdf55577c6292f4d869ac4109535c729e125d23d5e77631c291dad8638dd51",
+      "resultado": "revisar_destino"
     },
     {
       "id": 131603,
       "destino": 131583,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/131583/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "d173ac3ed4fb159644884d75d178acb46f9c7bbde1d6f1d723c7bce615133805",
       "sha256_original_esperado": "b90ae0ac1ed9ca580b500dd4ec383710a9e9976fc089f37a8fad1e3013ae53dd",
-      "sha256_reconsulta": "b90ae0ac1ed9ca580b500dd4ec383710a9e9976fc089f37a8fad1e3013ae53dd",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "b3b9e43d5d8928a9e4c0d6f3dc87722a1c724d7d42156a5aa058a9fd5b62d2a6",
+      "resultado": "revisar_destino"
     },
     {
       "id": 131623,
       "destino": 131622,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/131622/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "eb7de93f2f797d288ab3e3c22decb509314a67116fc0b2afadad88904ffb1f91",
       "sha256_original_esperado": "70936fa912b6a596d4b91425a41c86c9f6b45124f632d10ddbc986299bfa3e3f",
-      "sha256_reconsulta": "70936fa912b6a596d4b91425a41c86c9f6b45124f632d10ddbc986299bfa3e3f",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "498d792e6601d605fde8a61aabb14a14a79bbeeb210084b7abe705addd025fa9",
+      "resultado": "revisar_destino"
     },
     {
       "id": 131900,
       "destino": 131893,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/131893/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "cbe8da3e34de0813fabe3d76f16f327665a96c1fc55f867cee523ddb788faaa4",
       "sha256_original_esperado": "580417f7c39c2f859c7b7704d1074ec34d4134d54b3d69f12bbdb4c2902d7f8d",
-      "sha256_reconsulta": "580417f7c39c2f859c7b7704d1074ec34d4134d54b3d69f12bbdb4c2902d7f8d",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "596883fe1afd7c55e058493a6b687ab42547596994ab8aa4f083cd66e2f2d537",
+      "resultado": "revisar_destino"
     },
     {
       "id": 131901,
       "destino": 131894,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/131894/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "d584ee57509bab751c253c25509f771bf639d8d8f7d222297da698bb4cd6a7ff",
       "sha256_original_esperado": "eaa4c37ba6c6f1783c9165fd704cada21ae0b32c89c46c37d64e54e189b4c338",
-      "sha256_reconsulta": "eaa4c37ba6c6f1783c9165fd704cada21ae0b32c89c46c37d64e54e189b4c338",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "fb059eae4ac78deda69adb3e13621b6d974ef3a7cafe3b31417b191b052ca2d8",
+      "resultado": "revisar_destino"
     },
     {
       "id": 132016,
       "destino": 131990,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/131990/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "eccb7f7a4b144a01086efff6d9962227ce308fafc770f5383b860df20dd6b3a5",
       "sha256_original_esperado": "031c55e971f0208938e4eeaf1b4c4c418f776a24604648991cf197510c35868e",
-      "sha256_reconsulta": "031c55e971f0208938e4eeaf1b4c4c418f776a24604648991cf197510c35868e",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "ac21c5ad28656f604e16ea94500ae5aae7545c07ff4255b52280689fd78f8b5d",
+      "resultado": "revisar_destino"
     },
     {
       "id": 132157,
       "destino": 132156,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/132156/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "5b6c46ff5ae9ff8da7dcef1a79e477c976080792041da17768a61ae77ddd26c9",
       "sha256_original_esperado": "59bd5c5e965d36ea6470eacf0a88b8e0d2ca55e3f2aa1ad94ced7632df8cfe13",
-      "sha256_reconsulta": "59bd5c5e965d36ea6470eacf0a88b8e0d2ca55e3f2aa1ad94ced7632df8cfe13",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "900f133602bd179e699eabecf278f67c3dca2994b12ab8a25b9907d4f0d717d8",
+      "resultado": "revisar_destino"
     },
     {
       "id": 132699,
       "destino": 132662,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/132662/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "d188d595f65070fd4136508820be88517a9ab0ebf55c8480ec3d958dd5636553",
       "sha256_original_esperado": "ae4a84004e75c07bad5273829515df5efe8ae6983f42a59f02aeb344b66bef6f",
-      "sha256_reconsulta": "ae4a84004e75c07bad5273829515df5efe8ae6983f42a59f02aeb344b66bef6f",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "89c0ad01c7ce0206c0d1aaa967b2291244e12aa19941ffefa2c32155c0d60f81",
+      "resultado": "revisar_destino"
     },
     {
       "id": 133137,
       "destino": 133072,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/133072/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "fef5558fd148bc7a22cd2d20845275bbf2f0e99ba4396771e0cdfd113036f4f7",
       "sha256_original_esperado": "607d11639380b06ad2dd1bcfeb536079c957155a0912499843b5173d97f339a1",
-      "sha256_reconsulta": "607d11639380b06ad2dd1bcfeb536079c957155a0912499843b5173d97f339a1",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "f0fe91ecae29f69391c4c88c70c94be410e7ca881868270d05f41957dbbbd188",
+      "resultado": "revisar_destino"
     },
     {
       "id": 133198,
       "destino": 133117,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/133117/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "b9a8d7b640d45efd12575448a0e752cba53c6b71bd63a30b8f7066f8200b1b75",
       "sha256_original_esperado": "6dfd13e4fa4a33acc0ec66cb041c367d88976954d192c06bc0d3683861068d1c",
-      "sha256_reconsulta": "6dfd13e4fa4a33acc0ec66cb041c367d88976954d192c06bc0d3683861068d1c",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "e900826b8eefe0978eacc19ca36165c2402413debb6a3a2c30e78900fdbb2421",
+      "resultado": "revisar_destino"
     },
     {
       "id": 133199,
       "destino": 133118,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/133118/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "c3bd0eae448e4881f9b8cfea38a921baf3acbf7053d43bf9c1786d45d6a60743",
       "sha256_original_esperado": "ea4ac51ff7a4699d3bb6aa1b046c106f75f906c39fb99a7e943d610045318c50",
-      "sha256_reconsulta": "ea4ac51ff7a4699d3bb6aa1b046c106f75f906c39fb99a7e943d610045318c50",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "a798f634e2024597ff617d4cd747b712ccaa8dc11ee6f35d503095852dbaa61c",
+      "resultado": "revisar_destino"
     },
     {
       "id": 133200,
       "destino": 133119,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/133119/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "25fb8fd6c94be21889ea25798ec5e0c65e554677285572a6b1a8a8f597d3f9a9",
       "sha256_original_esperado": "327bb4b9348584827c5a8b099ae80efb7cbecea7c567990228c5d5a19a889318",
-      "sha256_reconsulta": "327bb4b9348584827c5a8b099ae80efb7cbecea7c567990228c5d5a19a889318",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "eeeaac55716e4fab37814bc7f772e49bd1cef0bf92268541918b5531d5d5e7aa",
+      "resultado": "revisar_destino"
     },
     {
       "id": 133201,
       "destino": 133120,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/133120/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "d3c1801877f6f226ef28b26a7a7d4899d12d84b4c6780a8b0c0d72015aeda139",
       "sha256_original_esperado": "491c5de24d4a83071ecaa406aed8ce2049b62e2715e5410335b8a51d3a2b65fb",
-      "sha256_reconsulta": "491c5de24d4a83071ecaa406aed8ce2049b62e2715e5410335b8a51d3a2b65fb",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "9e4ed25d3c6a4df5cefe2e0b41aad568a44497a1fbbedbfc028835f37a016667",
+      "resultado": "revisar_destino"
     },
     {
       "id": 133202,
       "destino": 133121,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/133121/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "6b2d02768c4c94a4e0c26e13bb7eda7307c9488f7ed5986f9b169b0d638ee80b",
       "sha256_original_esperado": "44aeaf569b35298b15cb9643de1ab96c9dc09e16012a9436c93419f0ba81f541",
-      "sha256_reconsulta": "44aeaf569b35298b15cb9643de1ab96c9dc09e16012a9436c93419f0ba81f541",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "ef58ee0455b2d05fbc82184a16310326461b3d764678a76dfcf2b8ea51d3967a",
+      "resultado": "revisar_destino"
     },
     {
       "id": 133203,
       "destino": 133122,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/133122/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "256bd47645be841b3100a5058aec9cfb91653b8204b8ca0f44728f91cde53ce5",
       "sha256_original_esperado": "5b578ee5de5237862d6543af8313d692377ce9f97411f7f6c3c889c819e95e0d",
-      "sha256_reconsulta": "5b578ee5de5237862d6543af8313d692377ce9f97411f7f6c3c889c819e95e0d",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "916ee35f78166c90fe7144907f87013770adfbc5eaa6306c121433e267e4f5e5",
+      "resultado": "revisar_destino"
     },
     {
       "id": 133204,
       "destino": 133123,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/133123/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "a7826bbebe72eb47adb74886680bc42b1b66ca01e284b3c1cad5daa100a2b9f9",
       "sha256_original_esperado": "7d36f9a02a327d0878f4195ef938457acdbabd0a170865cefbbac61e46d3aa14",
-      "sha256_reconsulta": "7d36f9a02a327d0878f4195ef938457acdbabd0a170865cefbbac61e46d3aa14",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "3f2bea9935f559ae5c5d0b6fa0983faefb89828259cca4830e7c32bafe92a1e9",
+      "resultado": "revisar_destino"
     },
     {
       "id": 133205,
       "destino": 133124,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/133124/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "ee7bea7c2bdfa746e92101d7b7af80c9d623c3686b01c144f3cc2c283f2b1148",
       "sha256_original_esperado": "8967fb046e9ccef2a921499d427af9c907ed63bf19d1fa38be75cba19db0d7c1",
-      "sha256_reconsulta": "8967fb046e9ccef2a921499d427af9c907ed63bf19d1fa38be75cba19db0d7c1",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "9dcbd2415bfd27842ea0bd316630aacc8999226065d910f9fe4930a80dfd77e9",
+      "resultado": "revisar_destino"
     },
     {
       "id": 133206,
       "destino": 133125,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/133125/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "46e5cff06bc643188f460bd01c1cf8fb93756cb906a28167d1aa2bf00693b3d2",
       "sha256_original_esperado": "9666419f16d36ea3ee7e1cb5395db3d987eea122568adda80c56767729200d36",
-      "sha256_reconsulta": "9666419f16d36ea3ee7e1cb5395db3d987eea122568adda80c56767729200d36",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "3e7d37832855ff345ef3c6e3712452acafe6d6dc0b5cafcfec268bbf411f5f10",
+      "resultado": "revisar_destino"
     },
     {
       "id": 133207,
       "destino": 133126,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/133126/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "8eb2f672c74fb21cd75d30a83c3cf2f1195875dce2f7c226f7085d4384651327",
       "sha256_original_esperado": "862d101ad1175ff9b66c5899a99dcbdaf48128de9b3150a435fe8e1fd9118d32",
-      "sha256_reconsulta": "862d101ad1175ff9b66c5899a99dcbdaf48128de9b3150a435fe8e1fd9118d32",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "5f85de2252eb4086e048e20dc4b4ecdc7382b521bc0adcf4343d234552550489",
+      "resultado": "revisar_destino"
     },
     {
       "id": 133208,
       "destino": 133127,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/133127/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "19732459d480468c8ad0a40e5bdbcea7dd36f99d7a8a7453a5fd3ede6024ad6f",
       "sha256_original_esperado": "74d770f0285bb96e1911c312b528ac0dc145a26231a5f7543eedd012a87d1f38",
-      "sha256_reconsulta": "74d770f0285bb96e1911c312b528ac0dc145a26231a5f7543eedd012a87d1f38",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "5b680606e92f4cb410ed88a1e8d358ee8b47de54cde6d54523c00d83e9650ce7",
+      "resultado": "revisar_destino"
     },
     {
       "id": 133235,
       "destino": 133117,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/133117/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "b9a8d7b640d45efd12575448a0e752cba53c6b71bd63a30b8f7066f8200b1b75",
       "sha256_original_esperado": "6dfd13e4fa4a33acc0ec66cb041c367d88976954d192c06bc0d3683861068d1c",
-      "sha256_reconsulta": "6dfd13e4fa4a33acc0ec66cb041c367d88976954d192c06bc0d3683861068d1c",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "e900826b8eefe0978eacc19ca36165c2402413debb6a3a2c30e78900fdbb2421",
+      "resultado": "revisar_destino"
     },
     {
       "id": 133236,
       "destino": 133118,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/133118/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "c3bd0eae448e4881f9b8cfea38a921baf3acbf7053d43bf9c1786d45d6a60743",
       "sha256_original_esperado": "ea4ac51ff7a4699d3bb6aa1b046c106f75f906c39fb99a7e943d610045318c50",
-      "sha256_reconsulta": "ea4ac51ff7a4699d3bb6aa1b046c106f75f906c39fb99a7e943d610045318c50",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "a798f634e2024597ff617d4cd747b712ccaa8dc11ee6f35d503095852dbaa61c",
+      "resultado": "revisar_destino"
     },
     {
       "id": 133237,
       "destino": 133119,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/133119/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "25fb8fd6c94be21889ea25798ec5e0c65e554677285572a6b1a8a8f597d3f9a9",
       "sha256_original_esperado": "327bb4b9348584827c5a8b099ae80efb7cbecea7c567990228c5d5a19a889318",
-      "sha256_reconsulta": "327bb4b9348584827c5a8b099ae80efb7cbecea7c567990228c5d5a19a889318",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "eeeaac55716e4fab37814bc7f772e49bd1cef0bf92268541918b5531d5d5e7aa",
+      "resultado": "revisar_destino"
     },
     {
       "id": 133238,
       "destino": 133120,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/133120/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "d3c1801877f6f226ef28b26a7a7d4899d12d84b4c6780a8b0c0d72015aeda139",
       "sha256_original_esperado": "491c5de24d4a83071ecaa406aed8ce2049b62e2715e5410335b8a51d3a2b65fb",
-      "sha256_reconsulta": "491c5de24d4a83071ecaa406aed8ce2049b62e2715e5410335b8a51d3a2b65fb",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "9e4ed25d3c6a4df5cefe2e0b41aad568a44497a1fbbedbfc028835f37a016667",
+      "resultado": "revisar_destino"
     },
     {
       "id": 133239,
       "destino": 133121,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/133121/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "6b2d02768c4c94a4e0c26e13bb7eda7307c9488f7ed5986f9b169b0d638ee80b",
       "sha256_original_esperado": "44aeaf569b35298b15cb9643de1ab96c9dc09e16012a9436c93419f0ba81f541",
-      "sha256_reconsulta": "44aeaf569b35298b15cb9643de1ab96c9dc09e16012a9436c93419f0ba81f541",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "ef58ee0455b2d05fbc82184a16310326461b3d764678a76dfcf2b8ea51d3967a",
+      "resultado": "revisar_destino"
     },
     {
       "id": 133240,
       "destino": 133122,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/133122/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "256bd47645be841b3100a5058aec9cfb91653b8204b8ca0f44728f91cde53ce5",
       "sha256_original_esperado": "5b578ee5de5237862d6543af8313d692377ce9f97411f7f6c3c889c819e95e0d",
-      "sha256_reconsulta": "5b578ee5de5237862d6543af8313d692377ce9f97411f7f6c3c889c819e95e0d",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "916ee35f78166c90fe7144907f87013770adfbc5eaa6306c121433e267e4f5e5",
+      "resultado": "revisar_destino"
     },
     {
       "id": 133241,
       "destino": 133123,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/133123/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "a7826bbebe72eb47adb74886680bc42b1b66ca01e284b3c1cad5daa100a2b9f9",
       "sha256_original_esperado": "7d36f9a02a327d0878f4195ef938457acdbabd0a170865cefbbac61e46d3aa14",
-      "sha256_reconsulta": "7d36f9a02a327d0878f4195ef938457acdbabd0a170865cefbbac61e46d3aa14",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "3f2bea9935f559ae5c5d0b6fa0983faefb89828259cca4830e7c32bafe92a1e9",
+      "resultado": "revisar_destino"
     },
     {
       "id": 133242,
       "destino": 133124,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/133124/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "ee7bea7c2bdfa746e92101d7b7af80c9d623c3686b01c144f3cc2c283f2b1148",
       "sha256_original_esperado": "8967fb046e9ccef2a921499d427af9c907ed63bf19d1fa38be75cba19db0d7c1",
-      "sha256_reconsulta": "8967fb046e9ccef2a921499d427af9c907ed63bf19d1fa38be75cba19db0d7c1",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "9dcbd2415bfd27842ea0bd316630aacc8999226065d910f9fe4930a80dfd77e9",
+      "resultado": "revisar_destino"
     },
     {
       "id": 133243,
       "destino": 133125,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/133125/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "46e5cff06bc643188f460bd01c1cf8fb93756cb906a28167d1aa2bf00693b3d2",
       "sha256_original_esperado": "9666419f16d36ea3ee7e1cb5395db3d987eea122568adda80c56767729200d36",
-      "sha256_reconsulta": "9666419f16d36ea3ee7e1cb5395db3d987eea122568adda80c56767729200d36",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "3e7d37832855ff345ef3c6e3712452acafe6d6dc0b5cafcfec268bbf411f5f10",
+      "resultado": "revisar_destino"
     },
     {
       "id": 133244,
       "destino": 133126,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/133126/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "8eb2f672c74fb21cd75d30a83c3cf2f1195875dce2f7c226f7085d4384651327",
       "sha256_original_esperado": "862d101ad1175ff9b66c5899a99dcbdaf48128de9b3150a435fe8e1fd9118d32",
-      "sha256_reconsulta": "862d101ad1175ff9b66c5899a99dcbdaf48128de9b3150a435fe8e1fd9118d32",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "5f85de2252eb4086e048e20dc4b4ecdc7382b521bc0adcf4343d234552550489",
+      "resultado": "revisar_destino"
     },
     {
       "id": 133245,
       "destino": 133127,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/133127/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "19732459d480468c8ad0a40e5bdbcea7dd36f99d7a8a7453a5fd3ede6024ad6f",
       "sha256_original_esperado": "74d770f0285bb96e1911c312b528ac0dc145a26231a5f7543eedd012a87d1f38",
-      "sha256_reconsulta": "74d770f0285bb96e1911c312b528ac0dc145a26231a5f7543eedd012a87d1f38",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "5b680606e92f4cb410ed88a1e8d358ee8b47de54cde6d54523c00d83e9650ce7",
+      "resultado": "revisar_destino"
     },
     {
       "id": 133263,
       "destino": 133117,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/133117/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "b9a8d7b640d45efd12575448a0e752cba53c6b71bd63a30b8f7066f8200b1b75",
       "sha256_original_esperado": "6dfd13e4fa4a33acc0ec66cb041c367d88976954d192c06bc0d3683861068d1c",
-      "sha256_reconsulta": "6dfd13e4fa4a33acc0ec66cb041c367d88976954d192c06bc0d3683861068d1c",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "e900826b8eefe0978eacc19ca36165c2402413debb6a3a2c30e78900fdbb2421",
+      "resultado": "revisar_destino"
     },
     {
       "id": 133264,
       "destino": 133118,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/133118/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "c3bd0eae448e4881f9b8cfea38a921baf3acbf7053d43bf9c1786d45d6a60743",
       "sha256_original_esperado": "ea4ac51ff7a4699d3bb6aa1b046c106f75f906c39fb99a7e943d610045318c50",
-      "sha256_reconsulta": "ea4ac51ff7a4699d3bb6aa1b046c106f75f906c39fb99a7e943d610045318c50",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "a798f634e2024597ff617d4cd747b712ccaa8dc11ee6f35d503095852dbaa61c",
+      "resultado": "revisar_destino"
     },
     {
       "id": 133265,
       "destino": 133119,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/133119/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "25fb8fd6c94be21889ea25798ec5e0c65e554677285572a6b1a8a8f597d3f9a9",
       "sha256_original_esperado": "327bb4b9348584827c5a8b099ae80efb7cbecea7c567990228c5d5a19a889318",
-      "sha256_reconsulta": "327bb4b9348584827c5a8b099ae80efb7cbecea7c567990228c5d5a19a889318",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "eeeaac55716e4fab37814bc7f772e49bd1cef0bf92268541918b5531d5d5e7aa",
+      "resultado": "revisar_destino"
     },
     {
       "id": 133266,
       "destino": 133120,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/133120/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "d3c1801877f6f226ef28b26a7a7d4899d12d84b4c6780a8b0c0d72015aeda139",
       "sha256_original_esperado": "491c5de24d4a83071ecaa406aed8ce2049b62e2715e5410335b8a51d3a2b65fb",
-      "sha256_reconsulta": "491c5de24d4a83071ecaa406aed8ce2049b62e2715e5410335b8a51d3a2b65fb",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "9e4ed25d3c6a4df5cefe2e0b41aad568a44497a1fbbedbfc028835f37a016667",
+      "resultado": "revisar_destino"
     },
     {
       "id": 133267,
       "destino": 133122,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/133122/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "256bd47645be841b3100a5058aec9cfb91653b8204b8ca0f44728f91cde53ce5",
       "sha256_original_esperado": "5b578ee5de5237862d6543af8313d692377ce9f97411f7f6c3c889c819e95e0d",
-      "sha256_reconsulta": "5b578ee5de5237862d6543af8313d692377ce9f97411f7f6c3c889c819e95e0d",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "916ee35f78166c90fe7144907f87013770adfbc5eaa6306c121433e267e4f5e5",
+      "resultado": "revisar_destino"
     },
     {
       "id": 133268,
       "destino": 133121,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/133121/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "6b2d02768c4c94a4e0c26e13bb7eda7307c9488f7ed5986f9b169b0d638ee80b",
       "sha256_original_esperado": "44aeaf569b35298b15cb9643de1ab96c9dc09e16012a9436c93419f0ba81f541",
-      "sha256_reconsulta": "44aeaf569b35298b15cb9643de1ab96c9dc09e16012a9436c93419f0ba81f541",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "ef58ee0455b2d05fbc82184a16310326461b3d764678a76dfcf2b8ea51d3967a",
+      "resultado": "revisar_destino"
     },
     {
       "id": 133269,
       "destino": 133123,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/133123/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "a7826bbebe72eb47adb74886680bc42b1b66ca01e284b3c1cad5daa100a2b9f9",
       "sha256_original_esperado": "7d36f9a02a327d0878f4195ef938457acdbabd0a170865cefbbac61e46d3aa14",
-      "sha256_reconsulta": "7d36f9a02a327d0878f4195ef938457acdbabd0a170865cefbbac61e46d3aa14",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "3f2bea9935f559ae5c5d0b6fa0983faefb89828259cca4830e7c32bafe92a1e9",
+      "resultado": "revisar_destino"
     },
     {
       "id": 133270,
       "destino": 133124,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/133124/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "ee7bea7c2bdfa746e92101d7b7af80c9d623c3686b01c144f3cc2c283f2b1148",
       "sha256_original_esperado": "8967fb046e9ccef2a921499d427af9c907ed63bf19d1fa38be75cba19db0d7c1",
-      "sha256_reconsulta": "8967fb046e9ccef2a921499d427af9c907ed63bf19d1fa38be75cba19db0d7c1",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "9dcbd2415bfd27842ea0bd316630aacc8999226065d910f9fe4930a80dfd77e9",
+      "resultado": "revisar_destino"
     },
     {
       "id": 133271,
       "destino": 133125,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/133125/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "46e5cff06bc643188f460bd01c1cf8fb93756cb906a28167d1aa2bf00693b3d2",
       "sha256_original_esperado": "9666419f16d36ea3ee7e1cb5395db3d987eea122568adda80c56767729200d36",
-      "sha256_reconsulta": "9666419f16d36ea3ee7e1cb5395db3d987eea122568adda80c56767729200d36",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "3e7d37832855ff345ef3c6e3712452acafe6d6dc0b5cafcfec268bbf411f5f10",
+      "resultado": "revisar_destino"
     },
     {
       "id": 133272,
       "destino": 133126,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/133126/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "8eb2f672c74fb21cd75d30a83c3cf2f1195875dce2f7c226f7085d4384651327",
       "sha256_original_esperado": "862d101ad1175ff9b66c5899a99dcbdaf48128de9b3150a435fe8e1fd9118d32",
-      "sha256_reconsulta": "862d101ad1175ff9b66c5899a99dcbdaf48128de9b3150a435fe8e1fd9118d32",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "5f85de2252eb4086e048e20dc4b4ecdc7382b521bc0adcf4343d234552550489",
+      "resultado": "revisar_destino"
     },
     {
       "id": 133273,
       "destino": 133127,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/133127/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "19732459d480468c8ad0a40e5bdbcea7dd36f99d7a8a7453a5fd3ede6024ad6f",
       "sha256_original_esperado": "74d770f0285bb96e1911c312b528ac0dc145a26231a5f7543eedd012a87d1f38",
-      "sha256_reconsulta": "74d770f0285bb96e1911c312b528ac0dc145a26231a5f7543eedd012a87d1f38",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "5b680606e92f4cb410ed88a1e8d358ee8b47de54cde6d54523c00d83e9650ce7",
+      "resultado": "revisar_destino"
     },
     {
       "id": 134779,
       "destino": 134719,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/134719/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "671248e4e2f24f6a83a6edd2b9720a2823be99ce124aaf3d259ba326b7fa4e40",
       "sha256_original_esperado": "1670c766004bcf51bf1cd6c4e78626173f7a8aaf9db96845463909cbd8d1c833",
-      "sha256_reconsulta": "1670c766004bcf51bf1cd6c4e78626173f7a8aaf9db96845463909cbd8d1c833",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "0c5c6e4123d60da98e6d118d41351398a67b1995e18dbfd1bfc9bde62c4b84bb",
+      "resultado": "revisar_destino"
     },
     {
       "id": 135037,
       "destino": 135036,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/135036/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "43676ddd305e878446bed6a020a18afd0e69fbdabe6de5b8ece8216b89500d6a",
       "sha256_original_esperado": "f3cde46d487cc5a81190b302e482a03877226b90720b1a5d7e1fe78b3165a623",
       "sha256_reconsulta": "f3cde46d487cc5a81190b302e482a03877226b90720b1a5d7e1fe78b3165a623",
@@ -1645,163 +1645,161 @@
       "id": 135057,
       "destino": 135051,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/135051/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "1bb43540591ee821b6a02794729ee72c1f0b048ff59238ba8c76bb4d02f3edea",
       "sha256_original_esperado": "01ee24ae07c8e5a884a9a89eb15cd88e9638037beefe974c041fe2ed8f1f24da",
-      "sha256_reconsulta": "01ee24ae07c8e5a884a9a89eb15cd88e9638037beefe974c041fe2ed8f1f24da",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "0a7533f2222998c036011a85f665f746f60ff9a64c18beed3b3037839c6acdd2",
+      "resultado": "revisar_destino"
     },
     {
       "id": 135084,
       "destino": 135051,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/135051/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "1bb43540591ee821b6a02794729ee72c1f0b048ff59238ba8c76bb4d02f3edea",
       "sha256_original_esperado": "01ee24ae07c8e5a884a9a89eb15cd88e9638037beefe974c041fe2ed8f1f24da",
-      "sha256_reconsulta": "01ee24ae07c8e5a884a9a89eb15cd88e9638037beefe974c041fe2ed8f1f24da",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "0a7533f2222998c036011a85f665f746f60ff9a64c18beed3b3037839c6acdd2",
+      "resultado": "revisar_destino"
     },
     {
       "id": 135139,
       "destino": 135051,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/135051/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "1bb43540591ee821b6a02794729ee72c1f0b048ff59238ba8c76bb4d02f3edea",
       "sha256_original_esperado": "01ee24ae07c8e5a884a9a89eb15cd88e9638037beefe974c041fe2ed8f1f24da",
-      "sha256_reconsulta": "01ee24ae07c8e5a884a9a89eb15cd88e9638037beefe974c041fe2ed8f1f24da",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "0a7533f2222998c036011a85f665f746f60ff9a64c18beed3b3037839c6acdd2",
+      "resultado": "revisar_destino"
     },
     {
       "id": 136026,
       "destino": 135950,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/135950/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "efe7646b597f12721536588df88dc0d3d6807a228bad9c6eed23ed2bab064168",
       "sha256_original_esperado": "31ac9a4978094482adf305a55496284431c1ddb7825496a96a73270e23e81f2b",
-      "sha256_reconsulta": "31ac9a4978094482adf305a55496284431c1ddb7825496a96a73270e23e81f2b",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "64f04850c8cee02531d55a6bb7dc942ca1524dda5c1c778abd726dcc857309ab",
+      "resultado": "revisar_destino"
     },
     {
       "id": 136027,
       "destino": 135951,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/135951/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "94b125076208a3408480f005a8c6a860ec52cf1dd711c8faff5ab5dddc5fb8e4",
       "sha256_original_esperado": "b146175bce5ac2e3b657dad5c750883f76754d58924150f68a038bb5139d0708",
-      "sha256_reconsulta": "b146175bce5ac2e3b657dad5c750883f76754d58924150f68a038bb5139d0708",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "9fc2ac792dccc1ddb79ba192ea36b06404a15fdbea3c0ac3cd20582b983e276e",
+      "resultado": "revisar_destino"
     },
     {
       "id": 136028,
       "destino": 135952,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/135952/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "6d3b5f7ec6b835997b7158561bf872beb0dec00ce912e7a994bf78205b82b105",
       "sha256_original_esperado": "6591629f245f963d49ef174bbbc3d2a2e938e025807fbc5dc1ac58b399caa072",
-      "sha256_reconsulta": "6591629f245f963d49ef174bbbc3d2a2e938e025807fbc5dc1ac58b399caa072",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "97065ac331e721be1f79257105ddedb7ebbe7d115e58b799ca8ac9496f399cd8",
+      "resultado": "revisar_destino"
     },
     {
       "id": 136029,
       "destino": 135953,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/135953/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "316b8f2fcc562b8a34097fede044ebab95ab0170683c0fd81fb2485a524270a7",
       "sha256_original_esperado": "a7c8e19566a315ee6efe6ee26f838dea856e3c3fe28e9d3ac49459e8db2568b7",
-      "sha256_reconsulta": "a7c8e19566a315ee6efe6ee26f838dea856e3c3fe28e9d3ac49459e8db2568b7",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "541a3905a3d88f6e7f71e8f5355373cade154e56f152465572fd484d358b5e6f",
+      "resultado": "revisar_destino"
     },
     {
       "id": 136492,
       "destino": 136491,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/136491/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "f85da3f6ddaa52cc2141e79d9e7c588176934de89971445311e5cc1fc643f842",
       "sha256_original_esperado": "e970d8ab1961e7ab95bfd8d1200a1feb58d3a7df8dde0b4ff19d82134ea49269",
-      "sha256_reconsulta": "e970d8ab1961e7ab95bfd8d1200a1feb58d3a7df8dde0b4ff19d82134ea49269",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "681a2cb1a864c289e3402cd8a309b29da7b0d3a46b04b0c6a5e88237d9b1a8b2",
+      "resultado": "revisar_destino"
     },
     {
       "id": 137116,
       "destino": 136995,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/136995/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": null,
       "sha256_original_esperado": "6fdbc19af9fecf53cbbbbe5407dbe7131be6f3d16d4f9d7df7d3c8824124e102",
-      "sha256_reconsulta": "6fdbc19af9fecf53cbbbbe5407dbe7131be6f3d16d4f9d7df7d3c8824124e102",
-      "resultado": "original_confirmado",
-      "original_suplementar": "auditoria/2026-12-21/originais/136995.json"
+      "sha256_reconsulta": "312603fe71edc05552d1cd1259bf4eaf9af3638d5f8154474a212bce2c52619b",
+      "resultado": "revisar_destino"
     },
     {
       "id": 138683,
       "destino": 138678,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/138678/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "1bf648a014fa657219b14a02fbea35f2e6e03e5832a370674a89d52d1a4d25a1",
       "sha256_original_esperado": "3945a7b74bf03a94b7aeaccaf76d55da84eedcbc25a5eeb70918eb19de9ff1cc",
-      "sha256_reconsulta": "3945a7b74bf03a94b7aeaccaf76d55da84eedcbc25a5eeb70918eb19de9ff1cc",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "6c5bc365e5d4ca79d7c838948fbbe01150334b9d5526396b7c860df3844d1c8c",
+      "resultado": "revisar_destino"
     },
     {
       "id": 139190,
       "destino": 139166,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/139166/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "6a087f776aa633f93ac086d4b62659b17c0db58bbb179655d8dc67e64f812a18",
       "sha256_original_esperado": "15774ba83ca065353d69472dc2c8fa86d53e07035f171513a025ad9ca6513842",
-      "sha256_reconsulta": "15774ba83ca065353d69472dc2c8fa86d53e07035f171513a025ad9ca6513842",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "e87d3b09280515100fd5f6fdabd9216f784cf8ca519c0314947d7dc8bff30df3",
+      "resultado": "revisar_destino"
     },
     {
       "id": 140511,
       "destino": 140509,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/140509/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "a374ffe8055d9d2e4af801890b68f44afca0e859f3c1c1311bfe7d12fe770c87",
       "sha256_original_esperado": "88d5ce732fedbd1f9298caddb84a5b16c8694b83b594a2812cd8dc33ff61e8fb",
-      "sha256_reconsulta": "88d5ce732fedbd1f9298caddb84a5b16c8694b83b594a2812cd8dc33ff61e8fb",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "b5b30b100aa875dcf667b9407c7addc234b86693fba008ec9e7a63fab9e3598e",
+      "resultado": "revisar_destino"
     },
     {
       "id": 140651,
       "destino": 140634,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/140634/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": null,
       "sha256_original_esperado": "0a3096cf7208b6f0ebd0b4692e211ecc89f1096f1acb5b70adb56dfb73422a61",
-      "sha256_reconsulta": "0a3096cf7208b6f0ebd0b4692e211ecc89f1096f1acb5b70adb56dfb73422a61",
-      "resultado": "original_confirmado",
-      "original_suplementar": "auditoria/2026-12-21/originais/140634.json"
+      "sha256_reconsulta": "9bfd31142f46ed45fb2c1bf7ffa54314b12ceafbb6d22f3c98b64489d2b121ee",
+      "resultado": "revisar_destino"
     },
     {
       "id": 141300,
       "destino": 141275,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/141275/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "1b1df643e0082644f44bee95adc26d7cb10529d252b92c141c6138d4430134b4",
       "sha256_original_esperado": "e691760a2ca3f4df40fc5222bc4eced281bc2e06b2dd0086fc576fd16521b31a",
-      "sha256_reconsulta": "e691760a2ca3f4df40fc5222bc4eced281bc2e06b2dd0086fc576fd16521b31a",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "972fcee73ea6879be96ddbb1f5ee8be1dd812cffefd31eaf29d99cd51a62fe24",
+      "resultado": "revisar_destino"
     },
     {
       "id": 141301,
       "destino": 141276,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/141276/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "827e51250156b1d7a6c7071ab23087b9bd8f264f2549c027ab79e21b1150ad6b",
       "sha256_original_esperado": "265676d6f630fe96250ef1963894b33728895bdd5c13a25bbc8c4d079087f9b3",
-      "sha256_reconsulta": "265676d6f630fe96250ef1963894b33728895bdd5c13a25bbc8c4d079087f9b3",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "e0117e61be965d7761094d6963785a1d635184f03d7a977e9f479116370e0fc0",
+      "resultado": "revisar_destino"
     },
     {
       "id": 143586,
       "destino": 143552,
       "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/143552/visao/original",
-      "consulta": "2026-12-21",
+      "consulta": "2026-12-22",
       "sha256_local_destino": "9d48e2206a6a837e50490b352ecc83b4f955306596636d93e851faeea6eeb36e",
       "sha256_original_esperado": "523bf8be8ad1f46fa247b0be2a0005888cd5e895e30206e0464a05dcddb54dc3",
-      "sha256_reconsulta": "523bf8be8ad1f46fa247b0be2a0005888cd5e895e30206e0464a05dcddb54dc3",
-      "resultado": "original_confirmado"
+      "sha256_reconsulta": "f5ee7d0649925dd05a5507fee581fba17308ca0a2415519bac7c7c1cd974aff3",
+      "resultado": "revisar_destino"
     }
   ],
   "alcance": "Identidade do original referenciado. Conferir separadamente alterações e efeitos da versão local."
