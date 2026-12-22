@@ -110,7 +110,61 @@ def classificar_revisao(ident, sha, original, pares):
     return "conferir_outra_versao"
 
 
+
+MESES = "janeiro fevereiro março abril maio junho julho agosto setembro outubro novembro dezembro".split()
+DATA = r"(\d{1,2})(?:º|°|o)? de (" + "|".join(MESES) + r") de (\d{4})"
+EFEITO = re.compile(r"(?:(?:produz(?:indo|irá|em|irão)?|surt(?:indo|irá|em|irão)?) (?:os )?(?:seus )?efeitos(?: financeiros| tributários)? (?:a partir de|desde|a contar de|em)|com efeitos (?:a partir de|desde|a contar de)|efeitos retroativos a) (?:o dia |dia )?" + DATA + r"(?=$|[.,;:\s])",re.I)
+
+def detalhar(doc, hits, check, stats):
+    import datetime as dt
+    partes = []
+    for h in hits:
+        if not set(h["sinais"]) & {"efeitos","transicao","prazo"}:
+            continue
+        s = doc["outrosSegmentos"][h["posicao"]-1]
+        raw = s.get("textoIntegra") or ""
+        body = " ".join(html.unescape(TAG.sub(" ",raw)).split())
+        rec = {k:h[k] for k in ("posicao","id_segmento","sha256_texto_integra","artigo_indicativo")}
+        matches = list(EFEITO.finditer(body))
+        if (not h["id_segmento"] or any(s.get(k) for k in ("omitir","agendado","tachado","ancorasDestino","ancorasOrigem"))
+            or re.search(r"<(?:del|s|strike)\b|line-through",raw,re.I)):
+            classe = "segmento_inseguro"
+        elif len(matches)>1:
+            classe = "multiplas_datas_de_efeito"
+        elif matches:
+            m = matches[0]
+            rec["trecho"] = m[0]
+            try:
+                data = dt.date(int(m[3]), MESES.index(m[2].lower())+1, int(m[1]))
+                pub = dt.date.fromisoformat(doc["dataPublicacao"])
+            except (ValueError,TypeError,KeyError):
+                classe = "data_invalida"
+            else:
+                rec["data_mencionada"] = data.isoformat()
+                rec["relacao_publicacao"] = "anterior" if data<pub else "posterior" if data>pub else "mesma_data"
+                risco = (not ARTICLE.match(body) or re.search(r'["“”]|não |salvo|exceto|condicion|ressalv|desde que|\bse |caso |revog|alterad|redação|observad|conforme',body,re.I)
+                         or body[m.end():] not in ("",".") or len(re.findall(DATA,body,re.I))!=1
+                         or check["motivos"]!=["outra_clausula_temporal"])
+                classe = "data_expressa_revisar_contexto" if risco else "data_expressa_em_artigo"
+        elif "efeitos" in h["sinais"]:
+            classe = "efeito_sem_padrao_de_data_unica"
+        elif "transicao" in h["sinais"]:
+            classe = "transicao_ou_ressalva"
+        else:
+            classe = "prazo_ou_marco"
+        rec["classe"] = classe
+        partes.append(rec)
+    if partes:
+        stats["atos_com_segmentos_adicionais"] += 1
+        stats.update({ "segmentos_"+k:v for k,v in Counter(p["classe"] for p in partes).items() })
+        if any(p["classe"]=="data_expressa_em_artigo" for p in partes):
+            stats["atos_com_data_expressa_em_artigo"] += 1
+    else:
+        stats["atos_sem_segmento_adicional_sinalizado"] += 1
+    return partes
+
 def main():
+    detalhe = Counter()
     pares = json.loads(Path("auditoria/efeitos/pares-sijut-151.json").read_bytes())["pares"]
     revisoes = carregar_revisoes()
     cruzamento, motivos, grupos = Counter(), Counter(), Counter()
@@ -163,6 +217,7 @@ def main():
                 record["conferencia_publicacao"] = check
                 totals[check["resultado"]] += 1
                 if check["resultado"] == "revisar":
+                    record["analise_adicional"] = detalhar(doc,hits,check,detalhe)
                     motivos.update(check["motivos"])
                     grupos[" + ".join(sorted(set(check["motivos"])))] += 1
                     if vinculada:
@@ -175,11 +230,13 @@ def main():
     cruzamento["fora_do_indice"] = len(set(revisoes) - seen)
     if sum(grupos.values()) != totals["revisar"]:
         raise ValueError("Contagem de revisões inconsistente")
-    report = dict(motivos_sobrepostos=motivos, grupos_exclusivos=grupos,
+    if detalhe["atos_com_segmentos_adicionais"] + detalhe["atos_sem_segmento_adicional_sinalizado"] != totals["revisar"]:
+        raise ValueError("Fila incompleta")
+    report = dict(analise_adicional=detalhe, motivos_sobrepostos=motivos, grupos_exclusivos=grupos,
                   refis_revisoes_parciais=cruzamento,
                   corte_indice=index["consulta"], indexados=len(seen), totais=totals,
                   sinais_sobrepostos=categories,
-                  alcance="Conferência de cláusulas expressas de entrada na publicação com a ficha, o índice e a referência bibliográfica do SIJUT. Não confere o fac-símile nem determina aplicabilidade. Triagem por expressões. Artigo indicativo pode pertencer a citação. Conferir fonte, contexto, anexos, alterações e trechos tachados. Não determina vigência.")
+                  alcance="Conferência de cláusulas expressas de entrada na publicação com a ficha, o índice e a referência bibliográfica do SIJUT. Não confere o fac-símile nem determina aplicabilidade. Datas mencionadas são comparadas à publicação, sem inferir destinatário, ocorrência de condições ou início dos efeitos do ato inteiro. Triagem por expressões. Artigo indicativo pode pertencer a citação. Conferir fonte, contexto, anexos, alterações e trechos tachados. Não determina vigência.")
     (OUT/"resumo.json").write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\n",encoding="utf8")
     print(json.dumps(report,ensure_ascii=False))
 
