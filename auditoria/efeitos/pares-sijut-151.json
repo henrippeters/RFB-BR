@@ -1,0 +1,2421 @@
+{
+  "criterio": "Comparação recursiva de 151 pares de JSON do SIJUT entre visão conjunta da consulta original e vigente do inventário. Listas comparadas em ordem, inclusive segmentos e anexos referenciados. As únicas diferenças são os caminhos registrados. A vinculação apenas preserva a revisão parcial na redação correspondente. Não comprova a vigência de cada dispositivo nem o conteúdo binário de anexos.",
+  "pares": {
+    "69038": {
+      "original": "a38e39fe07841ee89e7766a86d2732cdaf2e1f0d0d17df8763843f539a3d8f51",
+      "vigente": "b36b2563755f774078d6fc565af9c699c08cff901d26779eb7bc31e276283712",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          249,
+          246
+        ]
+      ]
+    },
+    "69039": {
+      "original": "bd6814be056a905d4e56a46a345bacbae4c91e16da4ed5b6713133e00a236680",
+      "vigente": "3dd2cd015d2214ad00f5a4e74ded70e8c4151733a108f4686b96a3a218a4142b",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          367,
+          364
+        ]
+      ]
+    },
+    "69042": {
+      "original": "c68bd83069282218140a50849a9ff73fab2bd4bac206395892f838b89b694297",
+      "vigente": "ecfbba2e4aa36238bc6228b0c729c1a7d198c0932cf201a98ce5b4c6ef9602ff",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          239,
+          236
+        ]
+      ]
+    },
+    "69044": {
+      "original": "79ff34b87bd16c2f8775abcf9f23478b3413dbdd73525de9331ed0792036ad07",
+      "vigente": "c6b8b497f4a3f7e2ec916ce74e920a30229c790c23cdfe20071733f76d4ddc93",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          239,
+          236
+        ]
+      ]
+    },
+    "69046": {
+      "original": "bd7d687045fed3d908a4025ba25444a3d13357a3dc37c5756802fc1fafcfcaa8",
+      "vigente": "f2691e8805c66123e2925db17e27bee9dd598187520bb4f0f3e009d9ada75b2a",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          239,
+          236
+        ]
+      ]
+    },
+    "69048": {
+      "original": "65c72da73aef509ba91f43d4b7cfac6e2d81adcc631222cbb40c976f1a1d62e1",
+      "vigente": "13f4a06c9fbce6b6e7f179242d0d47e298d3deaea5c4041b79d2b7126106d38e",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          239,
+          236
+        ]
+      ]
+    },
+    "69049": {
+      "original": "69fbf70fc3fa39ed9508454bcde51e544b4334175a0e25d9f687fbc52d72d3a8",
+      "vigente": "df481e9fe6a666a499b506cde87958d491a53e98bd534b62e5e4da98d5cf0af7",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          375,
+          372
+        ]
+      ]
+    },
+    "69050": {
+      "original": "39498ab9dd22f62e252891e1dbd9b8afb08acfbab0402331f6a9cedb0b02d1c1",
+      "vigente": "f5cdc796386d0d7fe2a2f047403f459a3bb0853564752fa3df325e7ff98cedfc",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          323,
+          320
+        ]
+      ]
+    },
+    "69052": {
+      "original": "b9527490a07be1555214001bd3e45f68695f2ad7f9e7254d8c6be07bb0a46706",
+      "vigente": "aa22f5cd2ab26878df315f9269dfa22a030e4680d43c5615d17d95968108007e",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          295,
+          292
+        ]
+      ]
+    },
+    "69053": {
+      "original": "29462546d4e17152effa29705c0e2189f0e6878b6217949247c69d84dc28f991",
+      "vigente": "4f046872a1cf915fd691a9e177ee141be8a0e41f68e4911e01df96cc65857fe4",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          394,
+          391
+        ]
+      ]
+    },
+    "69054": {
+      "original": "35c1c73546575e86b48b8e5362c89caef4268783813be07774f3f1544b172cae",
+      "vigente": "63aeba151aa923690815e6855c2faa02b4d0d5fc45f18efc482068a72442a4ea",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          295,
+          292
+        ]
+      ]
+    },
+    "69055": {
+      "original": "2bd46cf15d1b21913eb84a360e80394714210f323ed9affc4ce49a17e7b0fafc",
+      "vigente": "474671933dfa47c4e9192f1ccf1223a8eef9319a644771633201ebafedbcc5e0",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          394,
+          391
+        ]
+      ]
+    },
+    "69056": {
+      "original": "a96b9ea7dc3e8fc50c744c74c074cb38c6c933b4692739c4a1c7e892a410a635",
+      "vigente": "5bceb51a112a16f2deb6c811971cfcd664c18e5603d6277795537b7fd7710598",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          323,
+          320
+        ]
+      ]
+    },
+    "69057": {
+      "original": "fb6ed75f97f35f7871b5d872e9191b6dae3b58ac63ca3c5431cc59953b1bca9d",
+      "vigente": "4c6601cc1e786e91481574eea9813a022244ce0b76c48e8d39c9bb2cb52b231d",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          295,
+          292
+        ]
+      ]
+    },
+    "69058": {
+      "original": "c47a318448139ab768ced703274d090f0ba8bc344e7b03bf39d8ed98beeb2b4f",
+      "vigente": "94aca677c27672b55b8c9f414488612f273c0810f3c765e606400a8295dfe435",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          403,
+          400
+        ]
+      ]
+    },
+    "69060": {
+      "original": "6fa15e0d57d3952272e1b1c811c758e5ec014a711617e9765caac9ea0ea3f7ce",
+      "vigente": "98d3ae609e369bc02032c163dae81758ad321260f955223db443f1789ca12757",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          295,
+          292
+        ]
+      ]
+    },
+    "69061": {
+      "original": "b1b8a67753b3da39404b198589da01bae7a67cce1e2c96c4604ea1a4dd0539c2",
+      "vigente": "85a00bd9c1e8a26e9e490ff65af2973bef13c615201d79e20390459f5359565b",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          394,
+          391
+        ]
+      ]
+    },
+    "69062": {
+      "original": "ff2ba3aa6c35f816eac62d2435e51cda8438ceee15db013d41b41be41b1741ff",
+      "vigente": "168ea65ce84a88157afd0a3792fdb58dc0c840a506e1d999d601df7919494974",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          297,
+          294
+        ]
+      ]
+    },
+    "69063": {
+      "original": "4feb9d956d5b8c508e585b9c05a4482c82a292d74f82b7ecd66dc013dcd3a98b",
+      "vigente": "6010a5187e1defcb5bf25ea55c77e8e6d50369c2b009c133a2742691e7eea885",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          390,
+          387
+        ]
+      ]
+    },
+    "69064": {
+      "original": "5d996bd3bd27b89caf79a04341be5e413278519b6430d249df53751c9fe074ba",
+      "vigente": "fef549f566394f161d057c601dd6322f949e54b13c07d0d8fc2a49176c8fa206",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          360,
+          357
+        ]
+      ]
+    },
+    "69065": {
+      "original": "c0a6145a2ebfa7b360c0032e81ffd1ceca0388d9820ea55ad69c928f25de42df",
+      "vigente": "64fe2b032c4dace57da544060e75e8fb5e48b2a291076fb1d8aa45478a87033c",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          394,
+          391
+        ]
+      ]
+    },
+    "69066": {
+      "original": "b0b2926e309570c943cd02f165ba0dfbf16282ace0c5e01448beab5de47ab100",
+      "vigente": "4de0cf53eeb6d5d8b8e4bcdc5d0527fc005c35c3e2d58ce44da41f1455312852",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          360,
+          357
+        ]
+      ]
+    },
+    "69067": {
+      "original": "972fcbc11c3741b004f0c411da2072473b35efe6916d2c07e20361b0d07896ed",
+      "vigente": "6cddccb1639c419ca20cd22932887f859502267d7b20db4dda3e9b9071121514",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          400,
+          397
+        ]
+      ]
+    },
+    "69068": {
+      "original": "6d2ab11c39f299453cc2acaa5961587ba17a019e26555470cb0cd8c5e8aded0f",
+      "vigente": "7fccaac82e57ee557abe695955596be89d56f656d3b9aa00351721692fe28573",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          347,
+          344
+        ]
+      ]
+    },
+    "69069": {
+      "original": "a2332ef001aa61a42332c228754fabf899392360bedbc8983ed00c3298775d01",
+      "vigente": "c90799afddebb74659a7940b4379128629d0a789df380cee1ab4473d5f515ca5",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          394,
+          391
+        ]
+      ]
+    },
+    "69070": {
+      "original": "365c58c2c2a2c5ee75523a2ed6d73b18727fc39228d896937b4ad85fb26aeb0e",
+      "vigente": "52214b42c0089e6a7dfff49bf0774b498a449ba21f02da2787dbe1d95dfa35d5",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          369,
+          366
+        ]
+      ]
+    },
+    "69071": {
+      "original": "68afe54f7feecd977a1fe31d8953ff07094a9bd1ca15a1600daa1ebafa964292",
+      "vigente": "94f9c781b6f5940535d1b975621c1b817c7692accad9f93986744567eae0d15c",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          369,
+          366
+        ]
+      ]
+    },
+    "69072": {
+      "original": "47adbcdbc109ec915d2e29063177027169bb3a50a4b31eff8e9ef4e9b43110eb",
+      "vigente": "a4cb4b9e01cc2cb237e5671d484efe8e0e9ec9e4966ea79f8dc5a199506762a7",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          360,
+          357
+        ]
+      ]
+    },
+    "69073": {
+      "original": "48b9500da372ec82427b9b7b8336414b2587384d75c811fa759643e8b481d8b8",
+      "vigente": "2a896d86500c84ef859e35cd88406da8029369bac77d1acb9847993d3cf13956",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          400,
+          397
+        ]
+      ]
+    },
+    "69074": {
+      "original": "2bb0e701f632bba3840d126df3d2f2e61c74bd76be74629ba341b401706702e7",
+      "vigente": "9e99818a1259e29e7a35b34eaad87326375c29d02e8358fc460c09f40607439d",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          390,
+          387
+        ]
+      ]
+    },
+    "69075": {
+      "original": "96d066bb2803f574b38a575f3d1c9501d2a719e92aa8da586f5eeeb1312b686e",
+      "vigente": "f45790eed84418e1ba230c9de372ad861d42856f7fd40ebe4cf471303c8a17ef",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          323,
+          320
+        ]
+      ]
+    },
+    "69076": {
+      "original": "c0975337b357c09c2c1fa865f014544e87e07b9e475de9e539ae78d0b6f8c7bf",
+      "vigente": "832c21a052b9f878121804e9467dd23b7abff18fe759ea56bd418a7a1641a0e4",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          323,
+          320
+        ]
+      ]
+    },
+    "69078": {
+      "original": "685f0f5946766065c82cb01039f7a5e4b42b23a6486b48161ad96fd287c097d8",
+      "vigente": "c76f0f7817d6f32b9db25843f12a600710e6ea6b07215aae1674d0bc9e58ab15",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          323,
+          320
+        ]
+      ]
+    },
+    "69079": {
+      "original": "ff91d79c45ee6117a6c275c417bef2cf4182e50b8ed9778cc60d992fbbd66da4",
+      "vigente": "bafafdc0e76aada3afa4078ed6003f7253235164484264f8d374b2dcfba07adf",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          323,
+          320
+        ]
+      ]
+    },
+    "69080": {
+      "original": "2096b411c20d3420a72d51947ad89889f71381087214db36005361e017433b99",
+      "vigente": "7121d32900a4f7fa4db7517bfe5f0417825761467908db7d96a651a2bf7fe3f6",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          323,
+          320
+        ]
+      ]
+    },
+    "69081": {
+      "original": "d9f4383084e004b9e6341165f287fde12468d6857779dc2239b08f73af63e1e2",
+      "vigente": "057dc3df4adf8cec47d958efcb2a0fc494ff0564cc2c02f67e6d1ca9e6a1d832",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          323,
+          320
+        ]
+      ]
+    },
+    "69125": {
+      "original": "4c139f40869505c12f1fe02dd6121e176d321e44ee7d4abb9a80aba54919b4e4",
+      "vigente": "bd604876b0bf82e00758783d55898eac19f26b193ae4a12eb8d875cce3794bcf",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          371,
+          368
+        ]
+      ]
+    },
+    "69126": {
+      "original": "d8940f7b1e29e17185f3702c6ae80244e1b5099ec83d7e2e47aeb8092c0c9154",
+      "vigente": "e45a105e244c82a811c117201732f7fc09fe855dfc524a955f35a5724b9c999b",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          358,
+          355
+        ]
+      ]
+    },
+    "69127": {
+      "original": "51e8a551872773728a4ed3c789b2b166fa36ac207c6ffa7bf68ea226922ddea1",
+      "vigente": "fdedc6294926611205a34c1b6c8570b028c0f6e2bbba09c3ef0868528b38b882",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          394,
+          391
+        ]
+      ]
+    },
+    "69129": {
+      "original": "35ade5ef266fe022ee49365a8ef332715772fa2a407adc0594368e3863894a8f",
+      "vigente": "d3aad6dbfcd2dc88971a976a910495ab853401b76b096c13511fb4ddf864f932",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          394,
+          391
+        ]
+      ]
+    },
+    "69131": {
+      "original": "ca4bd0d79abed81a0f8e551d3809afa1892579a838fec782ca71a36cc5abb691",
+      "vigente": "2c2ecc8c4337ed87bb53bf1de8377d331d324020e2967932dacc4b101e1b5064",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          390,
+          387
+        ]
+      ]
+    },
+    "69132": {
+      "original": "14063ff534460b5e9143898d05b6be665fce10edf616a869a627a5cced45564c",
+      "vigente": "38ff6c429dfc2972f615bd3e9e071bcf9cb929bb052d495a7f9d9b2e0bb778df",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          405,
+          402
+        ]
+      ]
+    },
+    "69134": {
+      "original": "fce57687f31841129330a795d96e178a50bc6c9b3732eecbff46390f55238873",
+      "vigente": "59f8b07dfc4422a76c5374c30638706f4183732c06ad5831d1cfb67db7c459a2",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          405,
+          402
+        ]
+      ]
+    },
+    "69135": {
+      "original": "2416ca58672fdb05db82c8f866c5b95047150e98f2a851a4cf1488346499c08c",
+      "vigente": "4376ff62509b2d1a2907970ff188b1befa18b9f6dc4886593088ffd90f3b1278",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          405,
+          402
+        ]
+      ]
+    },
+    "69136": {
+      "original": "8c81c7cd6d30380c0b7f746980e99296463b9cf17b67ea571bb970eb9791175a",
+      "vigente": "a11825f5bbbae7e9ad08e63c2130a48a24ad99b494e12955ffb47a0f0e7b97a9",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          405,
+          402
+        ]
+      ]
+    },
+    "69138": {
+      "original": "bc1ec542e9d42c2d6f96a5e84b0d9564902ccd4a1e751e03bbc36d7230db785c",
+      "vigente": "e520b8b181dfc8b9f248e2d4e6d07a7c19dca77f0915b78d17d2d760e8a2bfa4",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          405,
+          402
+        ]
+      ]
+    },
+    "69139": {
+      "original": "a9eaf9e1a2a754bf384c49b474710a3d898355fa08ececb7769c31101fca05bb",
+      "vigente": "9d7dd41afba42e4f3533e1d5f453693447ed100c23fd279561df78e8bc4fb282",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          401,
+          398
+        ]
+      ]
+    },
+    "69140": {
+      "original": "e64fdbd4cfb47d136db72358f0e39ec6e921e1bb86d6add348214f9b84f9df96",
+      "vigente": "28dea2db5729a29d5fe7c1aba7dfb34d672d0c0ed05634c35f931b495e0f9c5a",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          394,
+          391
+        ]
+      ]
+    },
+    "69141": {
+      "original": "961896bbc53e873d2491337aff2ae5fe5d3ec639cf0761f1259563def859f43c",
+      "vigente": "c40848d48151db1f4320ad942c7baebeabe9964a450ae74bbb45e01a57bc50f1",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          390,
+          387
+        ]
+      ]
+    },
+    "69143": {
+      "original": "51118cfca869e45e7c1d061f9d19e68d2a3d6b96e920b8582e1c921d8f5bcb39",
+      "vigente": "5ffabb4870d75a8ed0434b70bb72bf21ae7e98f5207e254483fdeb3497e3890c",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          394,
+          391
+        ]
+      ]
+    },
+    "69145": {
+      "original": "67604ceead08d953b35ffc84100e2c0d589f6eaecc9ea8d99a84867e54586cf7",
+      "vigente": "6bb37c8e1a0923d76c25cc6e15773662e908b08787d769a9ffc2ab77708b93f3",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          390,
+          387
+        ]
+      ]
+    },
+    "69146": {
+      "original": "fd0a709310651a01d83e1bda3e8e682a37956a2c2e387bed8ab37b9d1be39375",
+      "vigente": "6a548d5b8ffb6a42e7bd1341232238bcf1da50173b6995ea26886949c5cb7f40",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          390,
+          387
+        ]
+      ]
+    },
+    "69147": {
+      "original": "4a18355492ac5781f48d804c4d0c2b68d6449594e93199d53a7b0466aefcb827",
+      "vigente": "5488e66f28fa7d9aebf1394ee534f71210f4b67c2d1c54d39ffbe63b6b218361",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          390,
+          387
+        ]
+      ]
+    },
+    "69148": {
+      "original": "a472f81f0968e824aaf7ce6ddcfa5c54be3fda9205e7ee57d88baff5c3739ade",
+      "vigente": "9b293fe5a94c7a1ceea37a9943582b30f11bcf314a93ccfb6af8f6944d646b5b",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          390,
+          387
+        ]
+      ]
+    },
+    "69150": {
+      "original": "22e17b9b93e967ffaf0fd04589a34e134719c24d9afa4f3371ab488562f86103",
+      "vigente": "4eeca15e6b26995c8b9d59b37075cf837d4f19c410aeffa4d0668a8cc1b16b2d",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          390,
+          387
+        ]
+      ]
+    },
+    "69151": {
+      "original": "6d23b6b9bd7f42e5893918f1efe89fa183914e37d5d7e35a582483ca6bde66b4",
+      "vigente": "12fda7435e9eb8019c1a93ec0c3afd98460320e97a78a17d81f177ae37e1eeaf",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          390,
+          387
+        ]
+      ]
+    },
+    "69153": {
+      "original": "445da5fbeb1c9ed04574ce14042c9a2cb3eda1dfe5aa5fd98b5f09fbc4cce691",
+      "vigente": "e67448eabdc7edc5870f3d5a39146336b6460fe0505b929e52c98481b981eb83",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          394,
+          391
+        ]
+      ]
+    },
+    "69154": {
+      "original": "a6d70138c16595729bd1601f1a2f1a9066955881befff99d8cd354b633cc91d6",
+      "vigente": "cf32d18a0107e2d5c9c797cf51449a51ca4e6f7e0117c356a17bf19eb2379179",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          390,
+          387
+        ]
+      ]
+    },
+    "69155": {
+      "original": "72969a18e680491d09fc4e665b79e9a7a22c973c6ab4c924cb935c9b293cb6d3",
+      "vigente": "d9ee12c41bc977fb4fccbb39ba1afa490bdf96f3ef241a206c26552307675384",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          395,
+          392
+        ]
+      ]
+    },
+    "69156": {
+      "original": "c661263b3bf2e4d58bfac65fe184c4ccac0a71d0ca427e85357b2bb7cc526a58",
+      "vigente": "635766a1b171f5a09fa6e982d043f7ef69af019f022614587980d45e28f57316",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          405,
+          402
+        ]
+      ]
+    },
+    "69157": {
+      "original": "a43ba11f36535f753b19332164eb6301c47c006beef61dd0e18e7376be49de44",
+      "vigente": "7a9f12dd3da9970ac1ed26fc0979154875e8a195a6df77dc3f29481ab0f2e2ec",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          390,
+          387
+        ]
+      ]
+    },
+    "69158": {
+      "original": "154ca96e053a8bace18948c3a713bcfa80b4bf6fa73d153962b45c4e39ef42cc",
+      "vigente": "b961d41defa8f76750e83fbdf5265c92a774e5e4846707881557b1b73d2f616c",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          390,
+          387
+        ]
+      ]
+    },
+    "69159": {
+      "original": "6c3f845b170a375453e584d7fd37e6e79ab80e43bfeb6785f055d7e64e0b336f",
+      "vigente": "8ed0b5559800740ec8c03e9fdc18eccd9dee36d19474ebc6c39429cbc81c32b4",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          390,
+          387
+        ]
+      ]
+    },
+    "69160": {
+      "original": "1da6772594e078623601a9cab0c92bc118c556815f74cc0f1dda716f568c5521",
+      "vigente": "90fc02cd2309eb4f222b1f8f76a795170f9efddad976f7f00855db9966f03fbe",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          390,
+          387
+        ]
+      ]
+    },
+    "69161": {
+      "original": "512e9afab669bb75a41e973dd981ddbd04ac35607b7fc1a96a2e6a1148e62064",
+      "vigente": "f99849bfcdc1a0c8160e22e8cbbdd6446a2a9cf62f8a3bc7c0627cf0e845943c",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          390,
+          387
+        ]
+      ]
+    },
+    "69162": {
+      "original": "acb237851c2b9e4ec0231d86668055835100e3793810118cbb6f2d4026e95f6c",
+      "vigente": "1a76d7e25cd1def504e9b4ddc236a188ecbf9619ff5380ffdfc265722375e48b",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          390,
+          387
+        ]
+      ]
+    },
+    "69163": {
+      "original": "da8924fcb17ab7ce030bddef25d444cb742fd67a5da411fb0680107374f15c6e",
+      "vigente": "644ab332fd7f4f3cdcff562aa0116c57919bbbed8a2c8a810eeace9259b87058",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          390,
+          387
+        ]
+      ]
+    },
+    "69165": {
+      "original": "530a034c663207d521ebb837b707bf12b0218b1b1e39ac591da04eb696f6506c",
+      "vigente": "598b4b03d0e0ba1689eb56ab7949c19fe85684550c6a49b10b5cb08d054b79e6",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          390,
+          387
+        ]
+      ]
+    },
+    "69168": {
+      "original": "58368a87f0c141116703ca67b85b3f3cecb9835bdc69d96dbe65034fab8d243d",
+      "vigente": "2ee6a27ebffcf032ad6ff3d7d86a311284466c49bd58debf5773450da78c9e32",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          321,
+          318
+        ]
+      ]
+    },
+    "69170": {
+      "original": "0a255da8b0c50484db2a9d2fc7524ecfc528af8729e6430e512aa5bf04fe4b58",
+      "vigente": "a86097664fa4b634aa156608f61331ed96c4ff91dbfb6a1f0c5518668f634442",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          402,
+          399
+        ]
+      ]
+    },
+    "69172": {
+      "original": "f9a2d8d9ba8b2e87fd01f2e624b31bca0f511005925ee47014f6c26b8defdb17",
+      "vigente": "9c5fd1594afb86cadea060d713281190adbe4fc1eb0785bb4c49b3665d32f998",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          321,
+          318
+        ]
+      ]
+    },
+    "69173": {
+      "original": "879f8ba7c1512d45584c4a6db424083d096a3bfa51b772762b492d75d4738d5a",
+      "vigente": "9d2bd88cd39c56c1f224c10988dd95417ea0883a57129676316f88b377e80cb9",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          321,
+          318
+        ]
+      ]
+    },
+    "69174": {
+      "original": "554b42666ceb27c8efe235e7fe5bd1426b7bf7544c32531d6c30b2bfa4d6e8fe",
+      "vigente": "ad9834b16ee8a7343efcfa66ad62cfc1b2bbb873f705f73487e5f0f9eb2c4dc5",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          323,
+          320
+        ]
+      ]
+    },
+    "69175": {
+      "original": "6885c71e8cfe718e702de01a4ab69cc5823e59c93d97169d8ecbe1006e6427bd",
+      "vigente": "c45d42396d99c4b23e7f0590735e1adf5e9a3c659c37e0563a8c5eac73a71428",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          360,
+          357
+        ]
+      ]
+    },
+    "69176": {
+      "original": "59753876f142cd1109c6b56a7a61c4be4dce918df65267d57629d2dab3ef3460",
+      "vigente": "e05cf90742bc2fcdcc543b2bc1aed82bac1941dccd9aedcf1e257e06dd1c2a2d",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          372,
+          369
+        ]
+      ]
+    },
+    "69177": {
+      "original": "b2255930f1043ca95b649f9100a46ab83eefb5afbd461d6a021ff921705c3437",
+      "vigente": "8d2d7d7b1f1a8b598c05b1ae0babdafcdde6f6c2d0a2da976c071d0b2652003c",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          370,
+          367
+        ]
+      ]
+    },
+    "69179": {
+      "original": "67c4d9ea57ed01570f7912a53078ae5cdeef9bab11b151b806ce992e21e83b9a",
+      "vigente": "d02c4736212c4815921459ad8c3cb0581f1e5df6d0b470a0f0255cf5297b4360",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          361,
+          358
+        ]
+      ]
+    },
+    "69180": {
+      "original": "11d7e6c381414d9a0884d907a4547e289020da67e6bb827a5852f0722e6f4ebf",
+      "vigente": "2ee75735a22c8ce591d2e5294ded0af53e3c76abc6825899b9349ce1f24f16e9",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          361,
+          358
+        ]
+      ]
+    },
+    "69181": {
+      "original": "2b91ef7ed785ae0285b83e0af49ee3daff0d60f187f25dee38c2928b16b034de",
+      "vigente": "6a4d6319466fc52569afe10d7b129745a692f55bb0666e26f3070f14933807f4",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          352,
+          349
+        ]
+      ]
+    },
+    "69202": {
+      "original": "76880a23a7733d46d8239b4685f60b987dd4138177cc6dc484fae4602436c067",
+      "vigente": "1bab5d7b14b277cad36ca755ef0c599ea833c2c03a6dc5681a681212cf955fb9",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          427,
+          424
+        ]
+      ]
+    },
+    "69208": {
+      "original": "d49828c7d9d31c4d4dc1e2af6348c9deb8a26bbe28d1a4daee68f47709e68ddd",
+      "vigente": "c56d2ef8b054a4067b607989afce10d57ccab7b03403be05968efcc91776ee01",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          427,
+          424
+        ]
+      ]
+    },
+    "69209": {
+      "original": "bdd589d4078942cc1d699523a0f40e34cfd7cdd1b29d379216914e946d4b6c0c",
+      "vigente": "d5b49605b58a40b23687b1d882086fb22c86e8926646fcd4ae12f59e22669a30",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          427,
+          424
+        ]
+      ]
+    },
+    "69210": {
+      "original": "e25428a46d6b1491bbee1e643fccbff1f1b2569bf8fafcca88ed99552ca9b2de",
+      "vigente": "aa1452725563240b831cde8df13fe3dcf52e0827fefeb9ec83babc59c53d2db0",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          172,
+          169
+        ]
+      ]
+    },
+    "69211": {
+      "original": "22aa3b0fc2f3e0bec9bc519bcb4ef8c2ab48144c467822c7a79ede1d287e3f23",
+      "vigente": "697453460c1aba1eb0c1eb423a23af715b625d7f4f2dbe795b9505fbb0efb876",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          173,
+          170
+        ]
+      ]
+    },
+    "69212": {
+      "original": "5c6aa079176e61c2c90abe9d43862f48e9e6f57207403f03ffb2eec1e4ea6305",
+      "vigente": "73dbdaaf50992dd55ca9b316db67f4217e11c8a54621fca5c2e6a62f01fe6fe7",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          177,
+          174
+        ]
+      ]
+    },
+    "69213": {
+      "original": "e74ef504102a336c1d3ac1ae102ac1635d808f367bffcd28972c6e5144376464",
+      "vigente": "2b51f61315fff5d025fc8d2763342eb635281de001a74082b48f2844e29bb13a",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          174,
+          171
+        ]
+      ]
+    },
+    "69214": {
+      "original": "974bedaaf6c7c657ab7e7ae72dddb4fa09148f539231549763ffb869cd0a0e47",
+      "vigente": "45455e9b2f90ed52d93ef534c33662707385071eb7eda6fc5af93ffb44da0551",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          172,
+          169
+        ]
+      ]
+    },
+    "69215": {
+      "original": "886f0b8e87aacc21b806afb4a9892723bcd6aed68136848fc8d572c5c1544665",
+      "vigente": "c03fa4dd79ec4b75a7024e9c7c2c3501587515a510fef6eab2c18752fc0bc0b4",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          172,
+          169
+        ]
+      ]
+    },
+    "69216": {
+      "original": "23400f9fdc9a785a49d46cef734784035c2bb5d89dd66b77982110b9f84f22d0",
+      "vigente": "f29672dfc3c7e33971c6be6acd2b9244e77f4bec55ed3789d4095561eb474983",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          172,
+          169
+        ]
+      ]
+    },
+    "69217": {
+      "original": "0f65dd69c95bce3b7e33f1bac1cca0295df2f528bbc416cae032a92cef125f4d",
+      "vigente": "99838800cdb994454cb28ad897fef4891fe11c1fca875d34ae1ee4c5d9e47074",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          229,
+          226
+        ]
+      ]
+    },
+    "69218": {
+      "original": "5fb055634f6a48ca5ea42389415e08ccbb760ae065a81eb1446d2c5b579c3a45",
+      "vigente": "fd877ce6b84a473b81463da0440fc9722679030a19f8f4fa2546eff1c48270cf",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          229,
+          226
+        ]
+      ]
+    },
+    "69219": {
+      "original": "40e9fd6a06fcd15ff5d77d5a34f0dc8767a06b1ada3574984da059e49daea8f2",
+      "vigente": "258cf103af027c06868a27a02adf2e082935ce58c4d932959d63e7370821b5db",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          229,
+          226
+        ]
+      ]
+    },
+    "69220": {
+      "original": "83684c492d6d6dc59f174fe3b3a8638f01ff1bf445bc5d9c846e8248fbe191d4",
+      "vigente": "f4f08f09ec18363099658dc0aba75341bb6e357e557aaca9904c15738e0ab125",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          227,
+          224
+        ]
+      ]
+    },
+    "69221": {
+      "original": "364a399c36f91fd7492e576441c1f953bf7f95d54255a1a9a50ca16de6b8aab3",
+      "vigente": "9847a7f73df76471cda8e8cadf8f74b1574e42e836a799fd9f83eedd431ccb60",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          229,
+          226
+        ]
+      ]
+    },
+    "69224": {
+      "original": "176406750e18755a0b5bcf655b8102aace0506e66fc20fb253445c70a13b5c16",
+      "vigente": "d968c0878d31f22c94046af66d06d8dfdec25401c023f671ffe757db4f5d7fc6",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          398,
+          395
+        ]
+      ]
+    },
+    "69225": {
+      "original": "2ca165f8466e73287e809db2d2e64ab30e352993440439123a2c4bcb79013f72",
+      "vigente": "9eb66bd0bc2a9e1623d18c7c57a496315a896d659938e736f8b225afae5950bf",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          419,
+          416
+        ]
+      ]
+    },
+    "69226": {
+      "original": "7d21a7112bd8bdeb1f922445848f876f26f15193afda1b96cbae9fa887ccffea",
+      "vigente": "bd0d54070d66fea06be4b93428e94f7bb6993bd134fd760ddb246233aa2b2b19",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          427,
+          424
+        ]
+      ]
+    },
+    "69227": {
+      "original": "fe47ce279a08277ed21b598b0b67bf38fc15c9c89ecde20f73ce3ea1c6e4a0fb",
+      "vigente": "af683391e92f15c4359dbae852e70407fbcf6c87229834d98194515b7443c005",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          426,
+          423
+        ]
+      ]
+    },
+    "69230": {
+      "original": "ab87d07b0320a5b5bf4c5d47974ebfc3dfd08e278326e22e0bea6c2ebee8f548",
+      "vigente": "e2c5ab5776326f47c4ed80a3ce08ff952ae5cbe1dc9965aad1e4de11a420162a",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          427,
+          424
+        ]
+      ]
+    },
+    "69231": {
+      "original": "1741879914dfddb44eb711be9a216bd16ca6d9d7fbb8c4e19e4dcf17314eed30",
+      "vigente": "ad41a7f438bb748894cb75239eb332e9f6e4e120167f4f5317c63fc11bf79a8b",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          421,
+          418
+        ]
+      ]
+    },
+    "69232": {
+      "original": "14498893d84ea2d1597cb07aecc614cc9e87bb9035ddaa6c6e1a849aaac313fa",
+      "vigente": "0eb8ad2a1f673d9a6e620a87cfda6a64ebd4dfc736ae0d06fd2dea6ca3126890",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          421,
+          418
+        ]
+      ]
+    },
+    "69234": {
+      "original": "02cc3f916b683cc6017ca73dac34ed70a3a69b1fc53828f6f97f741b86f24a05",
+      "vigente": "0522d368f8b4b0c4dde3d16e500e3b47746b765d1cc44ca46ff9982b13ae111c",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          427,
+          424
+        ]
+      ]
+    },
+    "69235": {
+      "original": "18ed62ecfc81d7b8cfee26ce323d5e3404aa12fffd3a7095ecf43c478f77a748",
+      "vigente": "73d64ff02dded9f9dbec4055c96c914e12e6419d64b3f30ab9d8ad8b48844edc",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          427,
+          424
+        ]
+      ]
+    },
+    "69236": {
+      "original": "de6fa180b54b1468e8da068bf211a047d965988542dda88b239884f67641b4a0",
+      "vigente": "ea01fa6425f56cb5078eb0c959fda8265c93652b5298b464d7f7f151f0b1649f",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          424,
+          421
+        ]
+      ]
+    },
+    "69237": {
+      "original": "97159d27e502710d011e9b30f536ddaf076d61a7f986435dcb8ccfec7ef0fa53",
+      "vigente": "2297c1f1e0b4c26574d95b1c6217561e4c11396897e6454c7b563eac6d03b432",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          427,
+          424
+        ]
+      ]
+    },
+    "69238": {
+      "original": "2050ebbcf3b311b649552a46555d4dc13470729d73cf7b00cfb28ebd1e5c014b",
+      "vigente": "d780946a629e161733af6b97a63b1652940b4643c604168bc97ea22d32c6b93b",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          419,
+          416
+        ]
+      ]
+    },
+    "69239": {
+      "original": "f724da9ca3ce5f1aeb546acc94725932530b5bdb8a11957aa9d3d545fc7235be",
+      "vigente": "7927eb9a6119849248a3844bcca43ee91b128afcb57f67a0bb9ba301803521bf",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          424,
+          421
+        ]
+      ]
+    },
+    "69240": {
+      "original": "4026d42971cef09dbfda20f7483a300b03fe282ffc3ab31f4710d56eca632b2f",
+      "vigente": "225898987cb5a6b715818f5de6063bf1426a8160bfc0123e08756aeb0697bcf4",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          424,
+          421
+        ]
+      ]
+    },
+    "69241": {
+      "original": "0a55252a161560a94dd3f430fa27175889306b7377ef64efe2de5767d619461e",
+      "vigente": "53250dbc90a5364f8bb95b8ef8f6146bdabb13421aea8271bf5ff031dfce18ac",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          424,
+          421
+        ]
+      ]
+    },
+    "69242": {
+      "original": "8fb59f1a6b0deded7eb2687d7480a84126a12c94f2108cdb10949d8ab0d83a2e",
+      "vigente": "b345e0b3fe5b4a4df72db504a6c154bfef0900d9ba85c496d70ab49bb82af012",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          427,
+          424
+        ]
+      ]
+    },
+    "69243": {
+      "original": "74cd2c6eacbe117a3d4dafe83074a915b016ce1f2b29c9d37b4739967b3b82b3",
+      "vigente": "1de07e84992888920977c7ee2b9994bded7473cf6f09cde0280b4877447ad259",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          427,
+          424
+        ]
+      ]
+    },
+    "69244": {
+      "original": "74629ab13a1e7f469dc9b672c105e7fd942c0f87758d4667a5f776742027009a",
+      "vigente": "9e469f8575d79c747a0d0cd31e5795f6187b2a0d1da29411dd5e0ce243c11bf2",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          425,
+          422
+        ]
+      ]
+    },
+    "69245": {
+      "original": "aec3df616b2b2d506fe9726258ccd9729ee77ce4068cb7796c50cad55c60eb36",
+      "vigente": "52146e4d877b559f1b7222a5a06616253549bea7fa00c7b4ec580b0a694d9292",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          424,
+          421
+        ]
+      ]
+    },
+    "69248": {
+      "original": "fb5f1ce269c6aafdf123653c00f28d9ac37b461199e5cffda31806e3749a2abe",
+      "vigente": "e7d44ca5ad4ab5049672525667b8e3c42865a210e3f5eaf7947ca1376d68ecb6",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          357,
+          354
+        ]
+      ]
+    },
+    "69249": {
+      "original": "8a05c6266c21b558b292aa9ac5fc946a6c86d6cc0b61bbc2d9749c16643e77b5",
+      "vigente": "994315bdf7753afddde476500dd9c4dd520316041f1494c9d00a033417ed3cd7",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          370,
+          367
+        ]
+      ]
+    },
+    "69296": {
+      "original": "39ea434cea894bd399f5d94b4fb19ecb08b8bc697a009f28e446afa5cde682e6",
+      "vigente": "e15e66d17f3ed4cfb90edd1804bacd408948bce47cd7bdcb8c648f550d243815",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          229,
+          226
+        ]
+      ]
+    },
+    "69301": {
+      "original": "58eaff677f090df85739ffee806b3b79f4cc065eddcb6b9d2c198a5dd2ed6696",
+      "vigente": "2e858131dd79eb88289ca074ec3fcb65c19c67bbaf54799dc378342683f255b9",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          270,
+          267
+        ]
+      ]
+    },
+    "69302": {
+      "original": "3b1c977ddb0af545cc24c7f3133e7f0a52da4fb2c31a849014a841e111d4425f",
+      "vigente": "ab1f4dbce7b394b427900c6235f2d912c090c567407442c205b003b3c621c448",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          270,
+          267
+        ]
+      ]
+    },
+    "69303": {
+      "original": "7ff992f1cb5591f3a834054e2d3e2b2ab200db45e5ebc6d9f96a0a2681f0afee",
+      "vigente": "191377623a570d44a768ff528d5eb2894ebcb387c26aefab08b98555fd141af6",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          296,
+          293
+        ]
+      ]
+    },
+    "69304": {
+      "original": "a58dbad128b72f34e952ddf73912b4a498399eee79e877c8b4baa6b59581c15e",
+      "vigente": "7f3f019ab935ffbe44dc919ab28fab793b423b5a11462420454f3408c614d0e2",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          292,
+          289
+        ]
+      ]
+    },
+    "69305": {
+      "original": "6d12580ace19f0cde1478c761ec820e74e4977adbb003acf13608c17d0c467a2",
+      "vigente": "946649113fb69fd5757ff886f7ed72f39d374123791a281b2836725654072a71",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          279,
+          276
+        ]
+      ]
+    },
+    "69306": {
+      "original": "2116d1221341f65f32bb89f553d1560f8e367d2a993d89e5b01e33c093faede0",
+      "vigente": "6f48e9b1522aeb4fdfe89d51615d64c05113889ccaec85e830450e2bb3e4a6c3",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          279,
+          276
+        ]
+      ]
+    },
+    "69307": {
+      "original": "955aa64eacfbb2492d3bf07c4bd5a3ec2b01e1582a453e881ce949e73c3ba21a",
+      "vigente": "a802c5308fc893e29571e16747999b48b13cb3f831facc721706d2df49613a96",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          296,
+          293
+        ]
+      ]
+    },
+    "69308": {
+      "original": "ea28f0bba0ec3f6f2790443ec7762cb40a3591d35768322f39c6b1e6e4aadb15",
+      "vigente": "3889a09dad320dc70e980aa6195e8514405e00a2b0a3d105b6eafad9124d530b",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          296,
+          293
+        ]
+      ]
+    },
+    "69309": {
+      "original": "89d7c4abc9c934215c1e11dd8f82fe6039cbd5b080e39dbcbec642ef42016adb",
+      "vigente": "7c739e8f288f26a83b474f9a52f21cad9d9757c9337f34a17a9e9eb19fedc0fe",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          298,
+          295
+        ]
+      ]
+    },
+    "69310": {
+      "original": "b30ccedae0396452c1fc268d5ad9976522b5f1c995e4ca78aa95c592b953cad5",
+      "vigente": "122e0585f257715465cd510a702c318281add5cb7ebfbe152910d571ef552a76",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          292,
+          289
+        ]
+      ]
+    },
+    "69317": {
+      "original": "0c30951a67214d2a3fc1a68ee39cf839d11708a4863030c62c3655cb522336bc",
+      "vigente": "f1dd7089ff802333d455385f313ec8576d18560b02f28d3106667826bb104d4b",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          427,
+          424
+        ]
+      ]
+    },
+    "69318": {
+      "original": "acdc4cdd36c2ec3a005fa1dbaa0ef12ead1ecbfba4e87309ffeec751a9d1f04d",
+      "vigente": "1ba0200c9bd098acf35627a0d5ebffec1a23e7d9a722a44c116619cd0580a236",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          427,
+          424
+        ]
+      ]
+    },
+    "69323": {
+      "original": "867a9d9a4a46f8015493b42a496c5581f78addd2f176ffed2ff11dfe02df444d",
+      "vigente": "12aa25acd6e0a7be108b93b552e586ca40d4b752dedeaac2c511a959dcd41cab",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          358,
+          355
+        ]
+      ]
+    },
+    "69326": {
+      "original": "a0fe944d59902394a5b5effb5f1c8027c418a0fadaca2648899d06ea49069b44",
+      "vigente": "61a2d9fe0ad7c7654cdc87fed4091c1e66a94fbc1529c5f5c5d93c332f791f50",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          370,
+          367
+        ]
+      ]
+    },
+    "69327": {
+      "original": "7eeb07b9a4cfbc27481656e0510f012aa3917d2fb1cca637011accecfdc76036",
+      "vigente": "8bdc435c63196f8e68a2574ff64fb16c2fd44ee1522f0721e1ae8787e7739df2",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          370,
+          367
+        ]
+      ]
+    },
+    "69330": {
+      "original": "ba9bf1ec2e67faa5b34f2acb9c426a88e444b6330427b14ff92bec7ac293cebf",
+      "vigente": "bffab1f607b389550e0603cc08b6ec759edb8a68431e92965b62c648caf1b158",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          360,
+          357
+        ]
+      ]
+    },
+    "69332": {
+      "original": "1da97a61e994b6acf0e8d0df301c28448ca8772c6f1d800ee98a98e1414b8cff",
+      "vigente": "9975ea8ed3bda4d600fde4d74ff919a63aad42484820cdd7f49606f35ace7450",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          376,
+          373
+        ]
+      ]
+    },
+    "69384": {
+      "original": "7463094ed9b5f4768ee840b6e745080ba455b3650faca64a95c7539c1118c6c4",
+      "vigente": "3e07ace0c814f27ce3f7c041a35a96c356ece7e7153614b89ffaff124294df9f",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          357,
+          354
+        ]
+      ]
+    },
+    "69385": {
+      "original": "ad70bff64551a98d6f6d69584610f218c7400209473fd7ab9f1f7e1694d350fc",
+      "vigente": "b7b2a09f8428caa5895aade684294b090d17a55bcdfdb96c4260bc7eb56d37e4",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          370,
+          367
+        ]
+      ]
+    },
+    "69388": {
+      "original": "300afcd52c51256912b2b4e93c12c8c0c0ab95a137a898916d5d631d1c1414e4",
+      "vigente": "110f58e532a272b7588c248a3d07d1cc1082653b6846949f15a3a7dd39e881fe",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          360,
+          357
+        ]
+      ]
+    },
+    "69389": {
+      "original": "d54d98a39e35c9a2a2e8745749793044857fb6b19906ecc8d375eaa19af404a3",
+      "vigente": "808a5303ca008286abba62f18da560159d1f7dbcc12ce4c8b93b00a0adf49591",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          372,
+          369
+        ]
+      ]
+    },
+    "69390": {
+      "original": "1a48aecd4317c16f1bcecfee6df758085b25069a10931c491a863b7687a17c82",
+      "vigente": "73c060c640921802f0fa2dbe0f8e49cca02cc94ffb3b25bf6fcf83c95d77d107",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          376,
+          373
+        ]
+      ]
+    },
+    "69392": {
+      "original": "b26d029b128e60f107ebe729acaa06a85b5b9356786e44663c0f2bf4b57c46a1",
+      "vigente": "cddc8ff45ffbc741a53201ee1b93f53fb8639351867f49db02264a5f0717620f",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          367,
+          364
+        ]
+      ]
+    },
+    "69393": {
+      "original": "0e6572e0ae8925c6e0d1924555287e5bb86cc246ce6d80408bb4796d67fee510",
+      "vigente": "4d800e2d5c77a9b2b817659eab5f69e2772d836ed767fda1480ce182262e3581",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          358,
+          355
+        ]
+      ]
+    },
+    "69437": {
+      "original": "f4ca69037bad77b42483f419068d2af6506639bcac2aff62abe541c9944dd9d5",
+      "vigente": "08d825dec2623a946b90a26dce5c96d023e8c8a53fd3703e7593202ac46bb282",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          356,
+          353
+        ]
+      ]
+    },
+    "69439": {
+      "original": "8296c5152b4fefba6c42091bccddaca4b1c344c1930e73c779401d0eb68b2091",
+      "vigente": "f54ed433a9e1b0b25123ec7a006cf6e6a0b42916b0c1b32c1699c52291e10451",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          352,
+          349
+        ]
+      ]
+    },
+    "69440": {
+      "original": "10585ec1271d6d8c7d996771566d01e45c8bae955619e3eff22e0e40881c37a8",
+      "vigente": "211800b068262a49cb486b558229c4eddbda6b50b362270f093e815ba6165331",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          352,
+          349
+        ]
+      ]
+    },
+    "69441": {
+      "original": "20feb3e3e036029ea579fd16d06a38e0d29f6a3f117a5149d0a0624412743e33",
+      "vigente": "1cff88c741d5834e12cf0fea37eef1b021f1a9affee83e61e0f40e75c4da603d",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          347,
+          344
+        ]
+      ]
+    },
+    "69442": {
+      "original": "981d10164df3ce43e69fe9e7532e18feb4967a2e67e95a4a6dd1129d4ef63493",
+      "vigente": "4160f3ac806d126fc8412ed37bc39a22613d3ada654a55f468340fa61eb34d79",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          347,
+          344
+        ]
+      ]
+    },
+    "69443": {
+      "original": "50dc959461199ba1ed1f7de1b8eb8db57fdf10f52782ad1a3736eb0806167fa5",
+      "vigente": "f663a314d77b5ceadec35024f2ead24bc41a92b9d0a2595de47c1fb1763796c1",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          347,
+          344
+        ]
+      ]
+    },
+    "69444": {
+      "original": "27ca96b6ad32ea4a0bad9323e231c746991c20264eebb297dd7cfb0905a9428a",
+      "vigente": "c2d1ad6bed95dd8054f280f039ea5df790e06ae71ae529b565ed4209ad495efd",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          347,
+          344
+        ]
+      ]
+    },
+    "69446": {
+      "original": "4ff1f5aa20459e8493cf4c3be8ce88620dab705042eb21bd1746a7444d729763",
+      "vigente": "5b290e3eb80e31bafcf1bfc42170871457c419da32bab75a60952f5e31c4f6bf",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          367,
+          364
+        ]
+      ]
+    },
+    "69447": {
+      "original": "fbd30aa195460cd1717fcd673b409e4dbc47b2bf8cbd992eac7bf92263a74cde",
+      "vigente": "916de26b632a6159ae044adab2537eafa7ba0b96cc280c7e4a2d47c462c4dd31",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          371,
+          368
+        ]
+      ]
+    },
+    "69448": {
+      "original": "1c05f4b234fae6e313a3646d6214b1c5d81f4abc65ac8e17c636c1057d2acc65",
+      "vigente": "6f726d8f37b5625fa99f35f4a119dbd5e1762556aa7fc67573e4b99105f36094",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          347,
+          344
+        ]
+      ]
+    },
+    "69467": {
+      "original": "6955fd4baf2f6c9409f4a6dbac85fb632bb7b6a81636025309308877f3e2e946",
+      "vigente": "9cf9b3393cdae1d00fff9ab6bad5f6cd494059fc07e4019ff9facb720d93f0d1",
+      "diferencas": [
+        [
+          "/visao",
+          "conjunta",
+          "vigente"
+        ],
+        [
+          "/epigrafe/orgaos/0/prioridadeOrgao",
+          371,
+          368
+        ]
+      ]
+    }
+  }
+}

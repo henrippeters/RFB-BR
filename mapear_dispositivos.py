@@ -98,7 +98,20 @@ def carregar_revisoes():
     return itens
 
 
+def classificar_revisao(ident, sha, original, pares):
+    if sha == original:
+        return "mesmo_hash"
+    par = pares.get(ident)
+    if (par and sha and par.get("original") == original and par.get("vigente") == sha
+            and par.get("diferencas") and all(
+                campo in ("/visao", "/epigrafe/orgaos/0/prioridadeOrgao")
+                for campo, antes, depois in par["diferencas"])):
+        return "par_com_texto_identico"
+    return "conferir_outra_versao"
+
+
 def main():
+    pares = json.loads(Path("auditoria/efeitos/pares-sijut-151.json").read_bytes())["pares"]
     revisoes = carregar_revisoes()
     cruzamento, motivos, grupos = Counter(), Counter(), Counter()
     OUT.mkdir(parents=True, exist_ok=True)
@@ -116,9 +129,11 @@ def main():
             meta = state.get(ident, {})
             sha = meta.get("sha256")
             revisao = revisoes.get(ident)
-            vinculada = bool(revisao and sha == revisao[0])
+            vinculada = False
             if revisao:
-                cruzamento["mesmo_hash" if vinculada else "conferir_outra_versao"] += 1
+                classe = classificar_revisao(ident, sha, revisao[0], pares)
+                cruzamento[classe] += 1
+                vinculada = classe != "conferir_outra_versao"
             if not sha:
                 totals["sem_redacao_segmentada"] += 1
                 continue
