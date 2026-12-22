@@ -1,21 +1,48 @@
 {
-  "corte_indice": "2026-12-21",
-  "indexados": 116683,
+  "motivos_sobrepostos": {
+    "outra_clausula_temporal": 18402,
+    "referencia_dou_inconclusiva": 214,
+    "revisar_historico_ou_integridade": 5309,
+    "datas_divergentes": 20,
+    "segmento_vinculado_ou_inseguro": 5
+  },
+  "grupos_exclusivos": {
+    "outra_clausula_temporal + referencia_dou_inconclusiva": 135,
+    "outra_clausula_temporal + referencia_dou_inconclusiva + revisar_historico_ou_integridade": 10,
+    "outra_clausula_temporal + revisar_historico_ou_integridade": 3149,
+    "revisar_historico_ou_integridade": 2133,
+    "outra_clausula_temporal": 15092,
+    "referencia_dou_inconclusiva": 61,
+    "referencia_dou_inconclusiva + revisar_historico_ou_integridade": 6,
+    "datas_divergentes + revisar_historico_ou_integridade": 3,
+    "datas_divergentes": 4,
+    "datas_divergentes + outra_clausula_temporal + revisar_historico_ou_integridade": 5,
+    "outra_clausula_temporal + revisar_historico_ou_integridade + segmento_vinculado_ou_inseguro": 3,
+    "datas_divergentes + outra_clausula_temporal": 6,
+    "datas_divergentes + outra_clausula_temporal + referencia_dou_inconclusiva": 2,
+    "segmento_vinculado_ou_inseguro": 2
+  },
+  "refis_revisoes_parciais": {
+    "conferir_outra_versao": 74,
+    "fora_do_indice": 0
+  },
+  "corte_indice": "2026-12-22",
+  "indexados": 116690,
   "totais": {
-    "redacoes_examinadas": 113252,
+    "redacoes_examinadas": 113259,
     "sem_sinal_textual": 23127,
-    "atos_com_sinais": 90125,
-    "segmentos_sinalizados": 211527,
+    "atos_com_sinais": 90132,
+    "segmentos_sinalizados": 211560,
     "segmentos_tachados": 3,
     "sem_redacao_segmentada": 3431,
     "revisar": 20611,
     "clausula_e_cadastro_coincidentes": 15445
   },
   "sinais_sobrepostos": {
-    "revogacao": 12133,
-    "vigencia": 90874,
-    "prazo": 88346,
-    "efeitos": 35146,
+    "revogacao": 12134,
+    "vigencia": 90882,
+    "prazo": 88369,
+    "efeitos": 35149,
     "transicao": 10955
   },
   "alcance": "Conferência de cláusulas expressas de entrada na publicação com a ficha, o índice e a referência bibliográfica do SIJUT. Não confere o fac-símile nem determina aplicabilidade. Triagem por expressões. Artigo indicativo pode pertencer a citação. Conferir fonte, contexto, anexos, alterações e trechos tachados. Não determina vigência."
