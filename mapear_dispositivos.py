@@ -38,6 +38,47 @@ def scan(doc):
                        tachado=bool(segment.get("tachado")), sinais=matches,
                        sha256_texto_integra=hashlib.sha256(raw.encode()).hexdigest())
 
+
+CLAUSE = re.compile(
+    r"Art\.\s*(\d+)(?:º|°|o|\.)?\s*[-–]?\s*"
+    r"(?:Est[ae]|O presente|A presente) (?:Portaria|Instrução Normativa|Resolução|"
+    r"Ato Declaratório Executivo|Ato Declaratório|Ato Declaratório Interpretativo|"
+    r"Decreto|Lei|Ato|Ordem de Serviço) entra em vigor na data de (?:sua|sua própria) "
+    r"publicação(?: no Diário Oficial da União)?\.", re.I)
+
+def validar_clausula(doc, row, hits):
+    import datetime as dt
+    candidates = [h for h in hits if "vigencia" in h["sinais"]]
+    if len(candidates) != 1:
+        return
+    hit = candidates[0]
+    segment = doc["outrosSegmentos"][hit["posicao"]-1]
+    body = " ".join(html.unescape(TAG.sub(" ", segment["textoIntegra"])).split())
+    match = CLAUSE.fullmatch(body)
+    if not match:
+        return
+    reasons = []
+    if any(segment.get(k) for k in ("agendado","tachado","omitir","ancorasDestino","ancorasOrigem")) or not hit["id_segmento"]:
+        reasons.append("segmento_vinculado_ou_inseguro")
+    if doc.get("ehRepublicado") or doc.get("dataRepublicador") or doc.get("historico") or doc.get("integro") is not True:
+        reasons.append("revisar_historico_ou_integridade")
+    if any(set(h["sinais"]) & {"efeitos","transicao","prazo"} for h in hits):
+        reasons.append("outra_clausula_temporal")
+    pub = doc.get("dataPublicacao")
+    try:
+        date = dt.date.fromisoformat(pub)
+        display = date.strftime("%d/%m/%Y")
+        if row.get("dataPublicacao") != display or doc.get("dataVigenciaInicio") != pub:
+            reasons.append("datas_divergentes")
+        if re.search(r"página 0\b",doc.get("dadosPublicacao") or "") or not re.match(r"^Publicado\(a\) no DOU de "+re.escape(display)+r"(?=,|$)",doc.get("dadosPublicacao") or ""):
+            reasons.append("referencia_dou_inconclusiva")
+    except (ValueError, TypeError):
+        reasons.append("data_invalida")
+    return dict(artigo=match[1], id_segmento=hit["id_segmento"], posicao=hit["posicao"],
+                sha256_texto_integra=hit["sha256_texto_integra"], referencia=doc.get("dadosPublicacao"),
+                inicio_cadastral=doc.get("dataVigenciaInicio"), motivos=reasons,
+                resultado="revisar" if reasons else "clausula_e_cadastro_coincidentes")
+
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
     state = json.loads(Path("coleta-textos.json").read_bytes())
@@ -75,6 +116,10 @@ def main():
             record = dict(id=int(ident), arquivo=str(path), sha256=sha,
                           visao=doc.get("visao"), publicacao=doc.get("dataPublicacao"),
                           fonte=row.get("urlVisualizacao"), segmentos=hits)
+            check = validar_clausula(doc, row, hits)
+            if check:
+                record["conferencia_publicacao"] = check
+                totals[check["resultado"]] += 1
             lines.append(json.dumps(record, ensure_ascii=False, separators=(",",":"))+"\n")
         (OUT/(part.stem+".jsonl.gz")).write_bytes(gzip.compress("".join(lines).encode(),compresslevel=5,mtime=0))
         print(part.stem, len(lines), flush=True)
@@ -82,7 +127,7 @@ def main():
         raise ValueError("Corte incompleto")
     report = dict(corte_indice=index["consulta"], indexados=len(seen), totais=totals,
                   sinais_sobrepostos=categories,
-                  alcance="Triagem por expressões. Artigo indicativo pode pertencer a citação. Conferir fonte, contexto, anexos, alterações e trechos tachados. Não determina vigência.")
+                  alcance="Conferência de cláusulas expressas de entrada na publicação com a ficha, o índice e a referência bibliográfica do SIJUT. Não confere o fac-símile nem determina aplicabilidade. Triagem por expressões. Artigo indicativo pode pertencer a citação. Conferir fonte, contexto, anexos, alterações e trechos tachados. Não determina vigência.")
     (OUT/"resumo.json").write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\n",encoding="utf8")
     print(json.dumps(report,ensure_ascii=False))
 
