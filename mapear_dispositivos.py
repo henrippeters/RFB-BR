@@ -115,6 +115,61 @@ MESES = "janeiro fevereiro março abril maio junho julho agosto setembro outubro
 DATA = r"(\d{1,2})(?:º|°|o)? de (" + "|".join(MESES) + r") de (\d{4})"
 EFEITO = re.compile(r"(?:(?:produz(?:indo|irá|em|irão)?|surt(?:indo|irá|em|irão)?) (?:os )?(?:seus )?efeitos(?: financeiros| tributários)? (?:a partir de|desde|a contar de|em)|com efeitos (?:a partir de|desde|a contar de)|efeitos retroativos a) (?:o dia |dia )?" + DATA + r"(?=$|[.,;:\s])",re.I)
 
+
+def classificar_efeito(body, pub):
+    """Leitura documental, sem projetar datas para outros dispositivos."""
+    import datetime as dt
+    s = body.lower()
+    achados = {}
+    flags = []
+    for tag, regra in (
+        ("negacao",r"\bnão (?:produz\w*|surt\w*|terá|terão) (?:quaisquer )?efeitos?"),
+        ("recurso",r"efeito (?:suspensivo|devolutivo)|sem efeito suspensivo"),
+        ("desfazimento",r"(?:torn\w+|fic\w+|declar\w+|deix\w+) sem efeito"),
+        ("condicao",r"\b(?:se |caso |depende|condicion\w+|desde que|na hipótese|sob pena|após |mediante )"),
+        ("relativo",r"(?:mês|dia|ano|semestre|trimestre|período)\s+(?:imediatamente )?(?:subsequente|seguinte)|a contar da|a partir da|a partir do|contados? d[ao]"),
+        ("publicacao",r"(?:data d[ae] (?:sua )?publicação|publicação (?:deste|desta))"),
+        ("retroatividade",r"\bretro(?:ag\w+|ativ\w+)"),
+        ("escopo",r"\bpara (?:os |todos os |fins e )?efeitos?\b"),
+        ("ressalva",r"\b(?:salvo|exceto|ressalvad\w+|observad\w+|sem prejuízo)\b"),
+    ):
+        if re.search(regra,s):
+            flags.append(tag)
+    datas = list(re.finditer(r"\b(\d{1,2})([./-])(\d{1,2})\2(\d{4})\b",s))
+    elo = re.search(r"\b(?:efeitos?(?: tributários| financeiros)? (?:a partir de|desde|em|a contar de)|efeitos? retroativos? a|eficácia a partir de) (?:o dia |dia )?(\d{1,2})([./-])(\d{1,2})\2(\d{4})\b",s)
+    if elo:
+        try:
+            data = dt.date(int(elo[4]),int(elo[3]),int(elo[1]))
+            inicio = dt.date.fromisoformat(pub)
+        except (ValueError,TypeError):
+            return dict(tipo="data_invalida",alertas=flags)
+        achados.update(data_mencionada=data.isoformat(), expressao=elo[0],
+                        relacao_publicacao="anterior" if data<inicio else "posterior" if data>inicio else "mesma_data")
+        if len(datas)>1 or re.search(DATA,s,re.I):
+            flags.append("outras_datas")
+    if elo:
+        tipo="data_numerica_revisar" if flags else "data_numerica_expressa"
+    elif "recurso" in flags:
+        tipo="efeito_processual"
+    elif "negacao" in flags:
+        tipo="negacao_de_efeitos"
+    elif "desfazimento" in flags:
+        tipo="ato_sem_efeito"
+    elif "retroatividade" in flags:
+        tipo="retroatividade"
+    elif "relativo" in flags:
+        tipo="marco_relativo"
+    elif "condicao" in flags:
+        tipo="condicao"
+    elif "publicacao" in flags:
+        tipo="mencao_publicacao"
+    elif "escopo" in flags and not re.search(r"produz|surtirá|eficácia|a partir|desde |vigor|até |retroag",s):
+        tipo="expressao_de_escopo"
+    else:
+        tipo="contexto_pendente"
+    return dict(tipo=tipo,alertas=flags,**achados)
+
+
 def detalhar(doc, hits, check, stats):
     import datetime as dt
     partes = []
@@ -148,6 +203,7 @@ def detalhar(doc, hits, check, stats):
                 classe = "data_expressa_revisar_contexto" if risco else "data_expressa_em_artigo"
         elif "efeitos" in h["sinais"]:
             classe = "efeito_sem_padrao_de_data_unica"
+            rec["leitura"] = classificar_efeito(body,doc.get("dataPublicacao"))
         elif "transicao" in h["sinais"]:
             classe = "transicao_ou_ressalva"
         else:
@@ -172,6 +228,7 @@ def main():
         raise ValueError("Segmentos ausentes ou duplicados na revisão")
     ligados = set()
     controle = Counter()
+    leituras, marcas = Counter(), Counter()
     pares = json.loads(Path("auditoria/efeitos/pares-sijut-151.json").read_bytes())["pares"]
     revisoes = carregar_revisoes()
     cruzamento, motivos, grupos = Counter(), Counter(), Counter()
@@ -226,6 +283,9 @@ def main():
                 if check["resultado"] == "revisar":
                     record["analise_adicional"] = detalhar(doc,hits,check,detalhe)
                     for seg in record["analise_adicional"]:
+                        if "leitura" in seg:
+                            leituras[seg["leitura"]["tipo"]] += 1
+                            marcas.update(seg["leitura"]["alertas"])
                         if seg["classe"] != "data_expressa_revisar_contexto":
                             continue
                         chave = (int(ident),seg["posicao"])
@@ -262,7 +322,9 @@ def main():
     if detalhe["atos_com_segmentos_adicionais"] + detalhe["atos_sem_segmento_adicional_sinalizado"] != totals["revisar"]:
         raise ValueError("Fila incompleta")
     controle.update(vinculados=len(ligados), sem_vinculo_na_base=len(datas)-len(ligados))
-    report = dict(revisao_datas=controle, analise_adicional=detalhe, motivos_sobrepostos=motivos, grupos_exclusivos=grupos,
+    if sum(leituras.values()) != detalhe["segmentos_efeito_sem_padrao_de_data_unica"]:
+        raise ValueError("Faltam segmentos na classificação")
+    report = dict(efeitos_por_tipo=leituras,alertas_sobrepostos=marcas,revisao_datas=controle, analise_adicional=detalhe, motivos_sobrepostos=motivos, grupos_exclusivos=grupos,
                   refis_revisoes_parciais=cruzamento,
                   corte_indice=index["consulta"], indexados=len(seen), totais=totals,
                   sinais_sobrepostos=categories,
