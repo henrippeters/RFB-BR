@@ -165,6 +165,13 @@ def detalhar(doc, hits, check, stats):
 
 def main():
     detalhe = Counter()
+    arquivo_datas = "auditoria/efeitos/revisao-648.json"
+    base_datas = json.loads(Path(arquivo_datas).read_bytes())
+    datas = {(r["id"], r["posicao"]): r for r in base_datas["segmentos"]}
+    if len(datas) != base_datas["datas"]:
+        raise ValueError("Segmentos ausentes ou duplicados na revisão")
+    ligados = set()
+    controle = Counter()
     pares = json.loads(Path("auditoria/efeitos/pares-sijut-151.json").read_bytes())["pares"]
     revisoes = carregar_revisoes()
     cruzamento, motivos, grupos = Counter(), Counter(), Counter()
@@ -218,6 +225,28 @@ def main():
                 totals[check["resultado"]] += 1
                 if check["resultado"] == "revisar":
                     record["analise_adicional"] = detalhar(doc,hits,check,detalhe)
+                    for seg in record["analise_adicional"]:
+                        if seg["classe"] != "data_expressa_revisar_contexto":
+                            continue
+                        chave = (int(ident),seg["posicao"])
+                        r = datas.get(chave)
+                        if not r:
+                            controle["novos"] += 1
+                            continue
+                        if (r["sha256"] != sha or r["sha256_segmento"] != seg["sha256_texto_integra"]
+                            or r["segmento"] != seg["id_segmento"] or r["efeito"] != seg["data_mencionada"]
+                            or r["segmento_vigencia"] != check["id_segmento"] or r["publicacao"] != doc["dataPublicacao"]
+                            or r["inicio_cadastral"] != check["inicio_cadastral"]
+                            or sorted(r["ressalvas"]) != sorted(set(check["motivos"]) - {"outra_clausula_temporal"})):
+                            controle["divergentes"] += 1
+                            continue
+                        ligados.add(chave)
+                        seg["revisao_documental"] = arquivo_datas
+                        seg["objeto"] = r["objeto"]
+                        seg["ressalvas"] = r["ressalvas"]
+                        for campo in ("fim_expresso","condicao","dispositivo","janela_opcao","continuacao_do_segmento_anterior"):
+                            if campo in r:
+                                seg[campo] = r[campo]
                     motivos.update(check["motivos"])
                     grupos[" + ".join(sorted(set(check["motivos"])))] += 1
                     if vinculada:
@@ -232,7 +261,8 @@ def main():
         raise ValueError("Contagem de revisões inconsistente")
     if detalhe["atos_com_segmentos_adicionais"] + detalhe["atos_sem_segmento_adicional_sinalizado"] != totals["revisar"]:
         raise ValueError("Fila incompleta")
-    report = dict(analise_adicional=detalhe, motivos_sobrepostos=motivos, grupos_exclusivos=grupos,
+    controle.update(vinculados=len(ligados), sem_vinculo_na_base=len(datas)-len(ligados))
+    report = dict(revisao_datas=controle, analise_adicional=detalhe, motivos_sobrepostos=motivos, grupos_exclusivos=grupos,
                   refis_revisoes_parciais=cruzamento,
                   corte_indice=index["consulta"], indexados=len(seen), totais=totals,
                   sinais_sobrepostos=categories,
