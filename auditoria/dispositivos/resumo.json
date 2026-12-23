@@ -1,4 +1,29 @@
 {
+  "efeitos_por_tipo": {
+    "condicao": 549,
+    "expressao_de_escopo": 977,
+    "contexto_pendente": 770,
+    "ato_sem_efeito": 568,
+    "efeito_processual": 349,
+    "marco_relativo": 879,
+    "retroatividade": 208,
+    "negacao_de_efeitos": 740,
+    "data_numerica_revisar": 265,
+    "data_numerica_expressa": 244,
+    "mencao_publicacao": 4
+  },
+  "alertas_sobrepostos": {
+    "condicao": 1544,
+    "escopo": 1378,
+    "ressalva": 119,
+    "desfazimento": 568,
+    "negacao": 747,
+    "recurso": 349,
+    "relativo": 1827,
+    "retroatividade": 211,
+    "publicacao": 1002,
+    "outras_datas": 258
+  },
   "revisao_datas": {
     "vinculados": 648,
     "sem_vinculo_na_base": 0
