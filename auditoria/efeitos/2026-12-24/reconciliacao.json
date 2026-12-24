@@ -1,0 +1,1747 @@
+{
+ "consulta": "2026-12-24",
+ "janela": [
+  "2026-12-17",
+  "2026-12-24"
+ ],
+ "indice": "743cab3ccb",
+ "registros_janela": 167,
+ "ausentes_do_indice": 0,
+ "novos": 54,
+ "alterados": 9,
+ "alvos_adicionais": [
+  92278,
+  154694,
+  152616
+ ],
+ "metodo": "Comparação com JSON local anterior à reconsulta. Corpo por segmentos após remover HTML e normalizar espaços. Para publicações de 22 a 24/12 confronto alfanumérico com páginas indicadas do DOU. Conferência de células por presença, sem teste de posição. Datas cadastrais não provam efeitos. Os anexos referenciados sem bytes de atos anteriores exigem conferência separada. Os IDs temporais indicam trechos, não certificam todas as condições individuais.",
+ "dou": {
+  "j51523122026_369": [
+   "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=369&data=23/12/2026&captchafield=firstAccess",
+   "b0a7943cd5c176322f94b8d1dc3d91bbd1b19c61945c0429a65f1dc2d61a4dbb"
+  ],
+  "j51523122026_370": [
+   "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=370&data=23/12/2026&captchafield=firstAccess",
+   "8810c591c12a5ae5ba36ed3d898b8cbcccc1c6d51a2a12c94ff55aa5fbdc13d0"
+  ],
+  "j51523122026_371": [
+   "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=371&data=23/12/2026&captchafield=firstAccess",
+   "22ded34cc7ed8cb6ceb0608dd0b676ce4b16472024c3b2ed84164887049963a2"
+  ],
+  "j51523122026_372": [
+   "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=372&data=23/12/2026&captchafield=firstAccess",
+   "0e713702c1566e19c95764f7e26b868a327827e59bb873abc6f247f9ccad8801"
+  ],
+  "j51523122026_373": [
+   "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=373&data=23/12/2026&captchafield=firstAccess",
+   "06054be922f28608e6861173dd7c2aa5ad80f2bac9afb7bfb77ece84c4e14490"
+  ],
+  "j51523122026_374": [
+   "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=374&data=23/12/2026&captchafield=firstAccess",
+   "1e5a61c0eb364caaf959d528bbc2aa55115aec20c2206a8ab38e3cc1ba5a5606"
+  ],
+  "j51523122026_375": [
+   "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=375&data=23/12/2026&captchafield=firstAccess",
+   "d94e8ab648eb987999863fbfb236a94258b0f2075514be786d735763ebfac3c9"
+  ],
+  "j51523122026_376": [
+   "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=376&data=23/12/2026&captchafield=firstAccess",
+   "d00662d704f7338e5c5cf002c9a43ccf0c9879e9e78493b2c353962b31e4890b"
+  ],
+  "j60222122026_6": [
+   "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=602&pagina=6&data=22/12/2026&captchafield=firstAccess",
+   "48fbd572aab29b9dd5c04f97f386bcc6c51f74e40ef3e25ea2f58f8bd4501977"
+  ],
+  "j60222122026_7": [
+   "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=602&pagina=7&data=22/12/2026&captchafield=firstAccess",
+   "9f516c3f8105aca6a951c64f7939555c00fd948ac435bf28b83b52fc3c1c3f62"
+  ],
+  "j60222122026_8": [
+   "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=602&pagina=8&data=22/12/2026&captchafield=firstAccess",
+   "77779cd714759822345198cb59508cab3abb960d78bfdfb668b1573f3727fe8e"
+  ],
+  "j60222122026_9": [
+   "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=602&pagina=9&data=22/12/2026&captchafield=firstAccess",
+   "7c075dd0b02d0bb0d3e03a7bdc21a8826104eb4a05cc17c7b4ba9732f3423e11"
+  ],
+  "j60223122026_1": [
+   "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=602&pagina=1&data=23/12/2026&captchafield=firstAccess",
+   "010c0492413e889dcd201287493b636af243dd9a94ba61f43f220fcd669dccab"
+  ],
+  "j60223122026_2": [
+   "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=602&pagina=2&data=23/12/2026&captchafield=firstAccess",
+   "058b6d1501f85db915e6c5c2c9c6128a5f73378210b33d6215d443a3ff2b5770"
+  ],
+  "j60223122026_3": [
+   "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=602&pagina=3&data=23/12/2026&captchafield=firstAccess",
+   "fe96cb6b035ea5d7783f0cca8f847d9fdb99fe3b44e6fa0563439b8e1aea0bcd"
+  ],
+  "j60223122026_4": [
+   "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=602&pagina=4&data=23/12/2026&captchafield=firstAccess",
+   "c5aad718ffe07d51b88c25098e02d8eb4ccb769af04c83725cd100b08f46981e"
+  ],
+  "j51524122026_48": [
+   "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=48&data=24/12/2026&captchafield=firstAccess",
+   "2b8cf504946f0c18402e0aac0b2986f33e180da5a8663818bb71cb7640996b32"
+  ],
+  "j51524122026_49": [
+   "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=49&data=24/12/2026&captchafield=firstAccess",
+   "a970321b181e9cf3a738e2d4c9f757462789763d703c5da489bf76e3d878068b"
+  ],
+  "j51524122026_50": [
+   "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=50&data=24/12/2026&captchafield=firstAccess",
+   "b607dbaba759eb69dea6f2b5c5b89bf7510f9091312039442a7f57f7b2edefdd"
+  ],
+  "j51524122026_51": [
+   "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=51&data=24/12/2026&captchafield=firstAccess",
+   "bfd517d37eb96eef470b624377c43e01aee9e921903a991f4160e1513cd6c668"
+  ],
+  "j51524122026_52": [
+   "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=52&data=24/12/2026&captchafield=firstAccess",
+   "b836392434a5c82bacb0415501a448e5269b8f8dfc0f2604d6ba554e5142ca6b"
+  ],
+  "j51524122026_53": [
+   "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=53&data=24/12/2026&captchafield=firstAccess",
+   "53661ab6819d84a27c366e0e64e1a8213bc1394f4a5142711e2a76d594ca4214"
+  ]
+ },
+ "cgibs": {
+  "fonte": "https://www.cgibs.gov.br/atos-conjuntos",
+  "sha256": "3bdd9f5d093ac6858a4b55be2f3870fc769570e3274eb59f7d52178c98c6d692",
+  "disponibilizacao": "2026-12-23",
+  "atos": [
+   24,
+   25,
+   26,
+   27
+  ]
+ },
+ "atos": [
+  {
+   "id": 124468,
+   "ato": "Ato Declaratório Executivo DRF/POA nº 37, de 10/06/2022",
+   "publicacao": "Publicado(a) no DOU de 13/06/2022, seção 1, página 29",
+   "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/124468/visao/vigente",
+   "sha256_consulta": "9bd2f0aa6e72c3e15d4be43b98c3d9dbe6345f6d35847afbfa838bf582cee7ce",
+   "sha256_acervo": "6f16ec939c0ccd2f63f71a4b7a5426dacecb284985b57120f1ebbf58ea35c99e",
+   "corpo_igual": true,
+   "anexos_iguais": true,
+   "anexos": [],
+   "segmentos_com_texto": 4,
+   "inicio_cadastral": "2022-06-13",
+   "campos_distintos": [
+    "ancorasNoAto",
+    "epigrafe",
+    "outrosSegmentos",
+    "vigente"
+   ],
+   "vinculos": [
+    [
+     155327,
+     "[Revogado(a) pelo(a) Ato Declaratório Executivo DRF/SOR nº 1866, de 21 de dezembro de 2026]",
+     "01/01/2026"
+    ]
+   ],
+   "anexos_referenciados_sem_bytes": []
+  },
+  {
+   "id": 125364,
+   "ato": "Ato Declaratório Executivo DRF/POA nº 37, de 10/06/2022",
+   "publicacao": "Publicado(a) no DOU de 04/08/2022, seção 1, página 30",
+   "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/125364/visao/vigente",
+   "sha256_consulta": "0e79f61cfd6e3bfe1563e945b034575dc4746eb917130f81cf6bdc4f66ac0e46",
+   "sha256_acervo": "484262a6c13f95b70e6af82149aea36b50f5e8c39daf29d81287569a071b8a0c",
+   "corpo_igual": true,
+   "anexos_iguais": true,
+   "anexos": [],
+   "segmentos_com_texto": 3,
+   "inicio_cadastral": "2022-08-04",
+   "campos_distintos": [
+    "ancorasNoAto",
+    "epigrafe",
+    "outrosSegmentos",
+    "vigente"
+   ],
+   "vinculos": [
+    [
+     155327,
+     "[Revogado(a) pelo(a) Ato Declaratório Executivo DRF/SOR nº 1866, de 21 de dezembro de 2026]",
+     "01/01/2026"
+    ]
+   ],
+   "anexos_referenciados_sem_bytes": []
+  },
+  {
+   "id": 134260,
+   "ato": "Ato Declaratório Executivo SRRF04 nº 8, de 20/10/2023",
+   "publicacao": "Publicado(a) no DOU de 25/10/2023, seção 1, página 32",
+   "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/134260/visao/vigente",
+   "sha256_consulta": "06d56632c7956e6023cf67bd9e3009061757535f2e2635b3036c40ed7842a8f9",
+   "sha256_acervo": "b2dd1f9a0510e78d98ea49a8c17600510f05caeb33a1ca715c84cbe92a3101bf",
+   "corpo_igual": true,
+   "anexos_iguais": true,
+   "anexos": [],
+   "segmentos_com_texto": 9,
+   "inicio_cadastral": "2023-10-25",
+   "campos_distintos": [
+    "ancorasNoAto",
+    "epigrafe",
+    "outrosSegmentos",
+    "vigente"
+   ],
+   "vinculos": [
+    [
+     155328,
+     "[Revogado(a) pelo(a) Ato Declaratório Executivo SRRF04 nº 11, de 22 de dezembro de 2026]",
+     "23/12/2026"
+    ]
+   ],
+   "anexos_referenciados_sem_bytes": []
+  },
+  {
+   "id": 135055,
+   "ato": "Ato Declaratório Executivo DRF/SOR nº 766, de 29/11/2023",
+   "publicacao": "Publicado(a) no DOU de 30/11/2023, seção 1, página 46",
+   "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/135055/visao/vigente",
+   "sha256_consulta": "15117183feecc0d9a9ac53e511eb42f3efea225bbf4c55899dd6f6f37d37d34a",
+   "sha256_acervo": "6721ea36a2ccd5d609b4b351673cd86b14e9ae423018d76d140c4d0eb3777b34",
+   "corpo_igual": true,
+   "anexos_iguais": true,
+   "anexos": [],
+   "segmentos_com_texto": 7,
+   "inicio_cadastral": "2023-11-30",
+   "campos_distintos": [
+    "ancorasNoAto",
+    "epigrafe",
+    "outrosSegmentos",
+    "vigente"
+   ],
+   "vinculos": [
+    [
+     155331,
+     "[Revogado(a) pelo(a) Ato Declaratório Executivo DRF/SOR nº 1870, de 22 de dezembro de 2026]",
+     "23/12/2026"
+    ]
+   ],
+   "anexos_referenciados_sem_bytes": []
+  },
+  {
+   "id": 135056,
+   "ato": "Ato Declaratório Executivo DRF/SOR nº 767, de 29/11/2023",
+   "publicacao": "Publicado(a) no DOU de 30/11/2023, seção 1, página 47",
+   "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/135056/visao/vigente",
+   "sha256_consulta": "6f925d43e6bd2d5c84d4925724a9373f5b6b31bacb35cab78ba80f41cbf5dc49",
+   "sha256_acervo": "a801a8efe1f9e6293b163d9ca32fc4501370ee86a8ddfca8f1fa022c5090813b",
+   "corpo_igual": true,
+   "anexos_iguais": true,
+   "anexos": [],
+   "segmentos_com_texto": 7,
+   "inicio_cadastral": "2023-11-30",
+   "campos_distintos": [
+    "ancorasNoAto",
+    "epigrafe",
+    "outrosSegmentos",
+    "vigente"
+   ],
+   "vinculos": [
+    [
+     155318,
+     "[Revogado(a) pelo(a) Ato Declaratório Executivo DRF/SOR nº 1871, de 22 de dezembro de 2026]",
+     "23/12/2026"
+    ]
+   ],
+   "anexos_referenciados_sem_bytes": []
+  },
+  {
+   "id": 147161,
+   "ato": "Ato Declaratório Executivo SRRF05 nº 12, de 17/10/2025",
+   "publicacao": "Publicado(a) no DOU de 21/10/2025, seção 1, página 24",
+   "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/147161/visao/vigente",
+   "sha256_consulta": "2463992e2c4bd784bb84f2d286ec79cd7eaded5270a148d0b659f98018abcda8",
+   "sha256_acervo": "fcab0d023cd70e39700dba6b2cf57fd9ea40f738291e5672a07ad68a37b9a53a",
+   "corpo_igual": true,
+   "anexos_iguais": true,
+   "anexos": [],
+   "segmentos_com_texto": 14,
+   "inicio_cadastral": "2025-10-21",
+   "campos_distintos": [
+    "ancorasNoAto",
+    "epigrafe",
+    "outrosSegmentos",
+    "vigente"
+   ],
+   "vinculos": [
+    [
+     155326,
+     "[Revogado(a) pelo(a) Ato Declaratório Executivo SRRF05 nº 14, de 21 de dezembro de 2026]",
+     "23/12/2026"
+    ]
+   ],
+   "anexos_referenciados_sem_bytes": []
+  },
+  {
+   "id": 152616,
+   "ato": "Ato Conjunto RFB / CGIBS nº 4, de 30/07/2026",
+   "publicacao": "Publicado(a) no DOU de 31/07/2026, seção 1, página 25",
+   "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/152616/visao/vigente",
+   "sha256_consulta": "13877860cf929dff47a6f1ba2a6a09a3f12c5067f664434d3266e7201a6184e3",
+   "sha256_acervo": "979d7b3e319e79d4cccc3dba469a325568f9ab0e28b8aed8e88b84784152a9d8",
+   "corpo_igual": false,
+   "anexos_iguais": true,
+   "anexos": [],
+   "segmentos_com_texto": 88,
+   "inicio_cadastral": "2026-07-31",
+   "campos_distintos": [
+    "historico",
+    "outrosSegmentos"
+   ],
+   "alterador": 155343,
+   "anexos_referenciados_sem_bytes": []
+  },
+  {
+   "id": 153871,
+   "ato": "Ato Declaratório Executivo SRRF02 nº 4, de 29/09/2026",
+   "publicacao": "Publicado(a) no DOU de 01/10/2026, seção 1, página 36",
+   "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/153871/visao/vigente",
+   "sha256_consulta": "0ac8ce5c96cad0c3acaee7432885052c41f73553ddce9e3caf031c20d4a97b1b",
+   "sha256_acervo": "0ac8ce5c96cad0c3acaee7432885052c41f73553ddce9e3caf031c20d4a97b1b",
+   "corpo_igual": true,
+   "anexos_iguais": true,
+   "anexos": [],
+   "segmentos_com_texto": 17,
+   "inicio_cadastral": "2026-10-01",
+   "vinculos": [
+    [
+     155332,
+     "[Revogado(a) pelo(a) Ato Declaratório Executivo SRRF02 nº 9, de 22 de dezembro de 2026]",
+     "23/12/2026"
+    ]
+   ],
+   "anexos_referenciados_sem_bytes": []
+  },
+  {
+   "id": 153933,
+   "ato": "Ato Declaratório Executivo SRRF02 nº 4, de 29/09/2026",
+   "publicacao": "Publicado(a) no DOU de 05/10/2026, seção 1, página 53",
+   "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/153933/visao/vigente",
+   "sha256_consulta": "0fb4c191ba0741208c12e44f2bc58966db0f02a38caf4a983d6e8046570fa0bd",
+   "sha256_acervo": "0fb4c191ba0741208c12e44f2bc58966db0f02a38caf4a983d6e8046570fa0bd",
+   "corpo_igual": true,
+   "anexos_iguais": true,
+   "anexos": [],
+   "segmentos_com_texto": 5,
+   "inicio_cadastral": "2026-10-05",
+   "vinculos": [
+    [
+     155332,
+     "[Revogado(a) pelo(a) Ato Declaratório Executivo SRRF02 nº 9, de 22 de dezembro de 2026]",
+     "23/12/2026"
+    ]
+   ],
+   "anexos_referenciados_sem_bytes": []
+  },
+  {
+   "id": 154694,
+   "ato": "Resolução CGSN nº 196, de 16/11/2026",
+   "publicacao": "Publicado(a) no DOU de 24/11/2026, seção 1, página 38",
+   "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/154694/visao/vigente",
+   "sha256_consulta": "27da222ad9bce989456a01ce72d9613500e905f9e902aa15aedfb16f1edc01e7",
+   "sha256_acervo": "b6e06ae2661e0e61004021c25c3aa4c76c7afd9d7df5c7e1f4141b3ae2c098f0",
+   "corpo_igual": false,
+   "anexos_iguais": true,
+   "anexos": [],
+   "segmentos_com_texto": 140,
+   "inicio_cadastral": "2026-11-24",
+   "campos_distintos": [
+    "historico",
+    "outrosSegmentos"
+   ],
+   "alterador": 155314,
+   "anexos_referenciados_sem_bytes": [
+    87477,
+    87478,
+    87479,
+    87480,
+    87481
+   ]
+  },
+  {
+   "id": 155314,
+   "ato": "Resolução CGSN nº 199, de 18/12/2026",
+   "publicacao": "Publicado(a) no DOU de 22/12/2026, seção 1-C, página 6",
+   "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/155314/visao/vigente",
+   "sha256_consulta": "2f1fad606ced2276dbd655e81c164096fdbe7c4f7d56dfb2694f687e405324a1",
+   "sha256_acervo": "8c2b2989c66d5e9d4e083674069b2a24cc60a7d7112cce5d999b71b5f45113a5",
+   "corpo_igual": false,
+   "anexos_iguais": false,
+   "anexos": [
+    "1b757af11bc3fe160adc212b8f6a86477758b8aa6472c45bc6d43b4f0a7f05fc"
+   ],
+   "segmentos_com_texto": 25,
+   "inicio_cadastral": "2026-12-22",
+   "campos_distintos": [
+    "dadosPublicacao",
+    "ementas",
+    "outrosSegmentos"
+   ],
+   "paginas_consultadas": [
+    "j60222122026_6",
+    "j60222122026_7",
+    "j60222122026_8"
+   ],
+   "nao_localizados_no_DOU": [],
+   "temporais": [
+    2765062
+   ],
+   "anexos_externos": [
+    {
+     "id": 87878,
+     "url": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/155314/anexo/87878",
+     "sha256": "80e6679b95c219173d73e829a254a9654e5c99c1b0128eead746a640398248b0",
+     "caracteres_extraidos": 8257
+    }
+   ],
+   "tabela_html": {
+    "celulas": 26,
+    "nao_localizadas": 0
+   }
+  },
+  {
+   "id": 155315,
+   "ato": "Solução de Consulta Disit/SRRF03 nº 3063, de 22/12/2026",
+   "publicacao": "Publicado(a) no DOU de 23/12/2026, seção 1, página 372",
+   "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/155315/visao/vigente",
+   "sha256_consulta": "b34c083070f5fd58733f17cc31cdf153135d2cd1c25ad3caba048b3a23f5638c",
+   "sha256_acervo": "b34c083070f5fd58733f17cc31cdf153135d2cd1c25ad3caba048b3a23f5638c",
+   "corpo_igual": true,
+   "anexos_iguais": true,
+   "anexos": [],
+   "segmentos_com_texto": 1,
+   "inicio_cadastral": "2026-12-23",
+   "paginas_consultadas": [
+    "j51523122026_372",
+    "j51523122026_373",
+    "j51523122026_374"
+   ],
+   "nao_localizados_no_DOU": [],
+   "temporais": [],
+   "anexos_externos": []
+  },
+  {
+   "id": 155316,
+   "ato": "Ato Declaratório Executivo Cofis nº 20, de 22/12/2026",
+   "publicacao": "Publicado(a) no DOU de 23/12/2026, seção 1, página 370",
+   "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/155316/visao/vigente",
+   "sha256_consulta": "9152afb477743f75c0d797676a238127d3633a4a1fa9bce35a63c56df4ce2ee0",
+   "sha256_acervo": "9152afb477743f75c0d797676a238127d3633a4a1fa9bce35a63c56df4ce2ee0",
+   "corpo_igual": true,
+   "anexos_iguais": true,
+   "anexos": [],
+   "segmentos_com_texto": 7,
+   "inicio_cadastral": "2026-12-23",
+   "paginas_consultadas": [
+    "j51523122026_370",
+    "j51523122026_371",
+    "j51523122026_372"
+   ],
+   "nao_localizados_no_DOU": [],
+   "temporais": [
+    2765093
+   ],
+   "anexos_externos": [
+    {
+     "id": 87887,
+     "url": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/155316/anexo/87887",
+     "sha256": "688f3ede387fd7278d06fb5678450c3561199c7b94bdcb873ae40a51703d1842",
+     "caracteres_extraidos": 15216
+    }
+   ]
+  },
+  {
+   "id": 155317,
+   "ato": "Ato Declaratório Executivo DRF/UBL nº 135, de 21/12/2026",
+   "publicacao": "Publicado(a) no DOU de 23/12/2026, seção 1, página 374",
+   "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/155317/visao/vigente",
+   "sha256_consulta": "028ab0c1b286a4c989f71fe897360b50e36e2932941aa34e0adfe0c0fd5db06c",
+   "sha256_acervo": "028ab0c1b286a4c989f71fe897360b50e36e2932941aa34e0adfe0c0fd5db06c",
+   "corpo_igual": true,
+   "anexos_iguais": true,
+   "anexos": [],
+   "segmentos_com_texto": 6,
+   "inicio_cadastral": "2026-12-23",
+   "paginas_consultadas": [
+    "j51523122026_374",
+    "j51523122026_375",
+    "j51523122026_376"
+   ],
+   "nao_localizados_no_DOU": [],
+   "temporais": [
+    2765108
+   ],
+   "anexos_externos": []
+  },
+  {
+   "id": 155318,
+   "ato": "Ato Declaratório Executivo DRF/SOR nº 1871, de 22/12/2026",
+   "publicacao": "Publicado(a) no DOU de 23/12/2026, seção 1, página 374",
+   "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/155318/visao/vigente",
+   "sha256_consulta": "93d16863748050c539dfae87bbd2ebc7f41e8a01c025e92f75cdc47757430193",
+   "sha256_acervo": "93d16863748050c539dfae87bbd2ebc7f41e8a01c025e92f75cdc47757430193",
+   "corpo_igual": true,
+   "anexos_iguais": true,
+   "anexos": [],
+   "segmentos_com_texto": 5,
+   "inicio_cadastral": "2026-12-23",
+   "paginas_consultadas": [
+    "j51523122026_374",
+    "j51523122026_375",
+    "j51523122026_376"
+   ],
+   "nao_localizados_no_DOU": [],
+   "temporais": [
+    2765114
+   ],
+   "anexos_externos": []
+  },
+  {
+   "id": 155319,
+   "ato": "Ato Declaratório Executivo DRF/JPA nº 8, de 21/12/2026",
+   "publicacao": "Publicado(a) no DOU de 23/12/2026, seção 1, página 373",
+   "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/155319/visao/vigente",
+   "sha256_consulta": "a61976f474ffe468e4432225072d4efbd325d1cc3290797bb50d90b51bbd3aa4",
+   "sha256_acervo": "a61976f474ffe468e4432225072d4efbd325d1cc3290797bb50d90b51bbd3aa4",
+   "corpo_igual": true,
+   "anexos_iguais": true,
+   "anexos": [],
+   "segmentos_com_texto": 11,
+   "inicio_cadastral": "2026-12-23",
+   "paginas_consultadas": [
+    "j51523122026_373",
+    "j51523122026_374",
+    "j51523122026_375"
+   ],
+   "nao_localizados_no_DOU": [],
+   "temporais": [
+    2765126
+   ],
+   "anexos_externos": []
+  },
+  {
+   "id": 155320,
+   "ato": "Ato Declaratório Executivo DRF/JPA nº 6, de 21/12/2026",
+   "publicacao": "Publicado(a) no DOU de 23/12/2026, seção 1, página 373",
+   "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/155320/visao/vigente",
+   "sha256_consulta": "4027e2747822bb7b269165127d42c10c8a76e8b7e7f17698e5ea42a91b04a186",
+   "sha256_acervo": "4027e2747822bb7b269165127d42c10c8a76e8b7e7f17698e5ea42a91b04a186",
+   "corpo_igual": true,
+   "anexos_iguais": true,
+   "anexos": [],
+   "segmentos_com_texto": 11,
+   "inicio_cadastral": "2026-12-23",
+   "paginas_consultadas": [
+    "j51523122026_373",
+    "j51523122026_374",
+    "j51523122026_375"
+   ],
+   "nao_localizados_no_DOU": [],
+   "temporais": [
+    2765138
+   ],
+   "anexos_externos": []
+  },
+  {
+   "id": 155321,
+   "ato": "Ato Declaratório Executivo Coana nº 167, de 22/12/2026",
+   "publicacao": "Publicado(a) no DOU de 23/12/2026, seção 1, página 369",
+   "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/155321/visao/vigente",
+   "sha256_consulta": "0f4bf5edb4ade45996786a457f2be6e87c31572eeb0001a203cb14e3b06967ce",
+   "sha256_acervo": "0f4bf5edb4ade45996786a457f2be6e87c31572eeb0001a203cb14e3b06967ce",
+   "corpo_igual": true,
+   "anexos_iguais": true,
+   "anexos": [],
+   "segmentos_com_texto": 31,
+   "inicio_cadastral": "2026-12-23",
+   "paginas_consultadas": [
+    "j51523122026_369",
+    "j51523122026_370",
+    "j51523122026_371"
+   ],
+   "nao_localizados_no_DOU": [],
+   "temporais": [
+    2765170
+   ],
+   "anexos_externos": []
+  },
+  {
+   "id": 155322,
+   "ato": "Ato Declaratório Executivo ALF/MNS nº 124, de 21/12/2026",
+   "publicacao": "Publicado(a) no DOU de 23/12/2026, seção 1, página 372",
+   "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/155322/visao/vigente",
+   "sha256_consulta": "b777c9627b8a74a22d8e295c665417492688eeb5485868682586cbb3dc1f0815",
+   "sha256_acervo": "b777c9627b8a74a22d8e295c665417492688eeb5485868682586cbb3dc1f0815",
+   "corpo_igual": true,
+   "anexos_iguais": true,
+   "anexos": [],
+   "segmentos_com_texto": 5,
+   "inicio_cadastral": "2026-12-23",
+   "paginas_consultadas": [
+    "j51523122026_372",
+    "j51523122026_373",
+    "j51523122026_374"
+   ],
+   "nao_localizados_no_DOU": [],
+   "temporais": [
+    2765176
+   ],
+   "anexos_externos": []
+  },
+  {
+   "id": 155323,
+   "ato": "Ato Declaratório Executivo ALF/MNS nº 125, de 22/12/2026",
+   "publicacao": "Publicado(a) no DOU de 23/12/2026, seção 1, página 372",
+   "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/155323/visao/vigente",
+   "sha256_consulta": "75d4f6a84fe9dbc077ef21f68cd8bcbb4286d723cdc6c03876265b0cc6944fbf",
+   "sha256_acervo": "75d4f6a84fe9dbc077ef21f68cd8bcbb4286d723cdc6c03876265b0cc6944fbf",
+   "corpo_igual": true,
+   "anexos_iguais": true,
+   "anexos": [],
+   "segmentos_com_texto": 25,
+   "inicio_cadastral": "2026-12-23",
+   "paginas_consultadas": [
+    "j51523122026_372",
+    "j51523122026_373",
+    "j51523122026_374"
+   ],
+   "nao_localizados_no_DOU": [],
+   "temporais": [
+    2765202
+   ],
+   "anexos_externos": []
+  },
+  {
+   "id": 155324,
+   "ato": "Ato Declaratório Executivo DRF/JPA nº 7, de 21/12/2026",
+   "publicacao": "Publicado(a) no DOU de 23/12/2026, seção 1, página 373",
+   "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/155324/visao/vigente",
+   "sha256_consulta": "4b12966c4b1cc9b1e69ca19a133022838d1cfdb262a510e02b9faa99985cc1b0",
+   "sha256_acervo": "4b12966c4b1cc9b1e69ca19a133022838d1cfdb262a510e02b9faa99985cc1b0",
+   "corpo_igual": true,
+   "anexos_iguais": true,
+   "anexos": [],
+   "segmentos_com_texto": 11,
+   "inicio_cadastral": "2026-12-23",
+   "paginas_consultadas": [
+    "j51523122026_373",
+    "j51523122026_374",
+    "j51523122026_375"
+   ],
+   "nao_localizados_no_DOU": [],
+   "temporais": [
+    2765214
+   ],
+   "anexos_externos": []
+  },
+  {
+   "id": 155325,
+   "ato": "Ato Declaratório Executivo DRF/SOR nº 1876, de 22/12/2026",
+   "publicacao": "Publicado(a) no DOU de 23/12/2026, seção 1, página 375",
+   "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/155325/visao/vigente",
+   "sha256_consulta": "896d0d7634d903e4b9078cb3f2b94637e6979fe43affc1c50402a3d1af9f7894",
+   "sha256_acervo": "896d0d7634d903e4b9078cb3f2b94637e6979fe43affc1c50402a3d1af9f7894",
+   "corpo_igual": true,
+   "anexos_iguais": true,
+   "anexos": [],
+   "segmentos_com_texto": 7,
+   "inicio_cadastral": "2026-12-23",
+   "paginas_consultadas": [
+    "j51523122026_375",
+    "j51523122026_376"
+   ],
+   "nao_localizados_no_DOU": [],
+   "temporais": [
+    2765222
+   ],
+   "anexos_externos": []
+  },
+  {
+   "id": 155326,
+   "ato": "Ato Declaratório Executivo SRRF05 nº 14, de 21/12/2026",
+   "publicacao": "Publicado(a) no DOU de 23/12/2026, seção 1, página 373",
+   "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/155326/visao/vigente",
+   "sha256_consulta": "99c96ee6a9b57c028c614ea8e3de8f4d4a27fbcb9207e96e803a51ca1d9d905d",
+   "sha256_acervo": "99c96ee6a9b57c028c614ea8e3de8f4d4a27fbcb9207e96e803a51ca1d9d905d",
+   "corpo_igual": true,
+   "anexos_iguais": true,
+   "anexos": [],
+   "segmentos_com_texto": 14,
+   "inicio_cadastral": "2026-12-23",
+   "paginas_consultadas": [
+    "j51523122026_373",
+    "j51523122026_374",
+    "j51523122026_375"
+   ],
+   "nao_localizados_no_DOU": [],
+   "temporais": [
+    2765237
+   ],
+   "anexos_externos": []
+  },
+  {
+   "id": 155327,
+   "ato": "Ato Declaratório Executivo DRF/SOR nº 1866, de 21/12/2026",
+   "publicacao": "Publicado(a) no DOU de 23/12/2026, seção 1, página 374",
+   "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/155327/visao/vigente",
+   "sha256_consulta": "432f20daaa279060c0d37645fd16a1a66b7f9a1afb7e889ad0b08cb74582bdeb",
+   "sha256_acervo": "432f20daaa279060c0d37645fd16a1a66b7f9a1afb7e889ad0b08cb74582bdeb",
+   "corpo_igual": true,
+   "anexos_iguais": true,
+   "anexos": [],
+   "segmentos_com_texto": 5,
+   "inicio_cadastral": "2026-12-23",
+   "paginas_consultadas": [
+    "j51523122026_374",
+    "j51523122026_375",
+    "j51523122026_376"
+   ],
+   "nao_localizados_no_DOU": [],
+   "temporais": [
+    2765243
+   ],
+   "anexos_externos": []
+  },
+  {
+   "id": 155328,
+   "ato": "Ato Declaratório Executivo SRRF04 nº 11, de 22/12/2026",
+   "publicacao": "Publicado(a) no DOU de 23/12/2026, seção 1, página 373",
+   "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/155328/visao/vigente",
+   "sha256_consulta": "e857293915e6f3295275cfcb2533e9395959f0cff42e8728af36f28512604792",
+   "sha256_acervo": "e857293915e6f3295275cfcb2533e9395959f0cff42e8728af36f28512604792",
+   "corpo_igual": true,
+   "anexos_iguais": true,
+   "anexos": [],
+   "segmentos_com_texto": 9,
+   "inicio_cadastral": "2026-12-23",
+   "paginas_consultadas": [
+    "j51523122026_373",
+    "j51523122026_374",
+    "j51523122026_375"
+   ],
+   "nao_localizados_no_DOU": [],
+   "temporais": [],
+   "anexos_externos": []
+  },
+  {
+   "id": 155329,
+   "ato": "Ato Declaratório Executivo DRF/SOR nº 1872, de 22/12/2026",
+   "publicacao": "Publicado(a) no DOU de 23/12/2026, seção 1, página 374",
+   "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/155329/visao/vigente",
+   "sha256_consulta": "55c095a74fd63d6c82ca158684f7bf913be03f50e40e49ccb0b9a2686b643a43",
+   "sha256_acervo": "55c095a74fd63d6c82ca158684f7bf913be03f50e40e49ccb0b9a2686b643a43",
+   "corpo_igual": true,
+   "anexos_iguais": true,
+   "anexos": [],
+   "segmentos_com_texto": 7,
+   "inicio_cadastral": "2026-12-23",
+   "paginas_consultadas": [
+    "j51523122026_374",
+    "j51523122026_375",
+    "j51523122026_376"
+   ],
+   "nao_localizados_no_DOU": [],
+   "temporais": [
+    2765261
+   ],
+   "anexos_externos": []
+  },
+  {
+   "id": 155330,
+   "ato": "Ato Declaratório Executivo DRF/SOR nº 1875, de 22/12/2026",
+   "publicacao": "Publicado(a) no DOU de 23/12/2026, seção 1, página 375",
+   "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/155330/visao/vigente",
+   "sha256_consulta": "fbae75af04725222f8d39b4cbebc20a89025caa5e7ef326bd19b834475ac5aae",
+   "sha256_acervo": "fbae75af04725222f8d39b4cbebc20a89025caa5e7ef326bd19b834475ac5aae",
+   "corpo_igual": true,
+   "anexos_iguais": true,
+   "anexos": [],
+   "segmentos_com_texto": 7,
+   "inicio_cadastral": "2026-12-23",
+   "paginas_consultadas": [
+    "j51523122026_375",
+    "j51523122026_376"
+   ],
+   "nao_localizados_no_DOU": [],
+   "temporais": [
+    2765269
+   ],
+   "anexos_externos": []
+  },
+  {
+   "id": 155331,
+   "ato": "Ato Declaratório Executivo DRF/SOR nº 1870, de 22/12/2026",
+   "publicacao": "Publicado(a) no DOU de 23/12/2026, seção 1, página 374",
+   "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/155331/visao/vigente",
+   "sha256_consulta": "909b0f578dee384c14e3389ffaf38f99b760b8756f23bef6333ac25d28f1bfae",
+   "sha256_acervo": "909b0f578dee384c14e3389ffaf38f99b760b8756f23bef6333ac25d28f1bfae",
+   "corpo_igual": true,
+   "anexos_iguais": true,
+   "anexos": [],
+   "segmentos_com_texto": 5,
+   "inicio_cadastral": "2026-12-23",
+   "paginas_consultadas": [
+    "j51523122026_374",
+    "j51523122026_375",
+    "j51523122026_376"
+   ],
+   "nao_localizados_no_DOU": [],
+   "temporais": [
+    2765275
+   ],
+   "anexos_externos": []
+  },
+  {
+   "id": 155332,
+   "ato": "Ato Declaratório Executivo SRRF02 nº 9, de 22/12/2026",
+   "publicacao": "Publicado(a) no DOU de 23/12/2026, seção 1, página 371",
+   "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/155332/visao/vigente",
+   "sha256_consulta": "06436e15a2ea619d5c2280e6f0c6e176a200e3a600940bf07ee7988bb8c5999f",
+   "sha256_acervo": "06436e15a2ea619d5c2280e6f0c6e176a200e3a600940bf07ee7988bb8c5999f",
+   "corpo_igual": true,
+   "anexos_iguais": true,
+   "anexos": [],
+   "segmentos_com_texto": 16,
+   "inicio_cadastral": "2026-12-23",
+   "paginas_consultadas": [
+    "j51523122026_371",
+    "j51523122026_372",
+    "j51523122026_373"
+   ],
+   "nao_localizados_no_DOU": [],
+   "temporais": [
+    2765292
+   ],
+   "anexos_externos": []
+  },
+  {
+   "id": 155333,
+   "ato": "Ato Declaratório Executivo DRF/SOR nº 1874, de 22/12/2026",
+   "publicacao": "Publicado(a) no DOU de 23/12/2026, seção 1, página 375",
+   "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/155333/visao/vigente",
+   "sha256_consulta": "0559888792ba60dcef378519676f8efe1c06b197c8b5f1233c8c5a10eb7861e3",
+   "sha256_acervo": "0559888792ba60dcef378519676f8efe1c06b197c8b5f1233c8c5a10eb7861e3",
+   "corpo_igual": true,
+   "anexos_iguais": true,
+   "anexos": [],
+   "segmentos_com_texto": 7,
+   "inicio_cadastral": "2026-12-23",
+   "paginas_consultadas": [
+    "j51523122026_375",
+    "j51523122026_376"
+   ],
+   "nao_localizados_no_DOU": [],
+   "temporais": [
+    2765300
+   ],
+   "anexos_externos": []
+  },
+  {
+   "id": 155334,
+   "ato": "Solução de Consulta Disit/SRRF03 nº 3064, de 22/12/2026",
+   "publicacao": "Publicado(a) no DOU de 23/12/2026, seção 1, página 372",
+   "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/155334/visao/vigente",
+   "sha256_consulta": "4c409a154d18cf09653f48508218ab4788f00cc9d2a618ba4ff882879772e61d",
+   "sha256_acervo": "4c409a154d18cf09653f48508218ab4788f00cc9d2a618ba4ff882879772e61d",
+   "corpo_igual": true,
+   "anexos_iguais": true,
+   "anexos": [],
+   "segmentos_com_texto": 1,
+   "inicio_cadastral": "2026-12-23",
+   "paginas_consultadas": [
+    "j51523122026_372",
+    "j51523122026_373",
+    "j51523122026_374"
+   ],
+   "nao_localizados_no_DOU": [],
+   "temporais": [],
+   "anexos_externos": []
+  },
+  {
+   "id": 155335,
+   "ato": "Ato Declaratório Executivo DRF/REC nº 31, de 22/12/2026",
+   "publicacao": "Publicado(a) no DOU de 23/12/2026, seção 1, página 373",
+   "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/155335/visao/vigente",
+   "sha256_consulta": "7af4a3c617ff7e094b343773f6c35bf37081448d1075643f8a4e3d922c57ff46",
+   "sha256_acervo": "7af4a3c617ff7e094b343773f6c35bf37081448d1075643f8a4e3d922c57ff46",
+   "corpo_igual": true,
+   "anexos_iguais": true,
+   "anexos": [
+    "a9a6ee932a5859cceba09ebf169a3f1ca9b6f8026394ece5ac0101603785c16d"
+   ],
+   "segmentos_com_texto": 4,
+   "inicio_cadastral": "2026-12-23",
+   "paginas_consultadas": [
+    "j51523122026_373",
+    "j51523122026_374",
+    "j51523122026_375"
+   ],
+   "nao_localizados_no_DOU": [
+    2765328
+   ],
+   "temporais": [],
+   "anexos_externos": [],
+   "tabela_html": {
+    "celulas": 9,
+    "nao_localizadas": 0
+   }
+  },
+  {
+   "id": 155336,
+   "ato": "Ato Declaratório Executivo DRF/SOR nº 1873, de 22/12/2026",
+   "publicacao": "Publicado(a) no DOU de 23/12/2026, seção 1, página 374",
+   "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/155336/visao/vigente",
+   "sha256_consulta": "cce67db9751126458af5975e4c1a1ab84f122dc828dd06891881cc11ff4aed3f",
+   "sha256_acervo": "cce67db9751126458af5975e4c1a1ab84f122dc828dd06891881cc11ff4aed3f",
+   "corpo_igual": true,
+   "anexos_iguais": true,
+   "anexos": [],
+   "segmentos_com_texto": 7,
+   "inicio_cadastral": "2026-12-23",
+   "paginas_consultadas": [
+    "j51523122026_374",
+    "j51523122026_375",
+    "j51523122026_376"
+   ],
+   "nao_localizados_no_DOU": [],
+   "temporais": [
+    2765336
+   ],
+   "anexos_externos": []
+  },
+  {
+   "id": 155337,
+   "ato": "Ato Declaratório Executivo Coana nº 166, de 22/12/2026",
+   "publicacao": "Publicado(a) no DOU de 23/12/2026, seção 1, página 369",
+   "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/155337/visao/vigente",
+   "sha256_consulta": "9b48eb5af452ed3d67a84dbb498a60cebc7bbe73058973b399f442352258c8f1",
+   "sha256_acervo": "9b48eb5af452ed3d67a84dbb498a60cebc7bbe73058973b399f442352258c8f1",
+   "corpo_igual": true,
+   "anexos_iguais": true,
+   "anexos": [],
+   "segmentos_com_texto": 13,
+   "inicio_cadastral": "2026-12-23",
+   "paginas_consultadas": [
+    "j51523122026_369",
+    "j51523122026_370",
+    "j51523122026_371"
+   ],
+   "nao_localizados_no_DOU": [],
+   "temporais": [
+    2765350
+   ],
+   "anexos_externos": []
+  },
+  {
+   "id": 155338,
+   "ato": "Portaria ALF/STS nº 213, de 22/12/2026",
+   "publicacao": "Publicado(a) no DOU de 23/12/2026, seção 1, página 374",
+   "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/155338/visao/vigente",
+   "sha256_consulta": "87ce3cee4f3989a19ce1b55252c0874c8c228b58b116c0e91c1da245be2f50f2",
+   "sha256_acervo": "87ce3cee4f3989a19ce1b55252c0874c8c228b58b116c0e91c1da245be2f50f2",
+   "corpo_igual": true,
+   "anexos_iguais": true,
+   "anexos": [],
+   "segmentos_com_texto": 20,
+   "inicio_cadastral": "2026-12-23",
+   "paginas_consultadas": [
+    "j51523122026_374",
+    "j51523122026_375",
+    "j51523122026_376"
+   ],
+   "nao_localizados_no_DOU": [],
+   "temporais": [
+    2765371
+   ],
+   "anexos_externos": []
+  },
+  {
+   "id": 155339,
+   "ato": "Portaria Conjunta STN / RFB nº 18, de 21/12/2026",
+   "publicacao": "Publicado(a) no DOU de 22/12/2026, seção 1-C, página 8",
+   "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/155339/visao/vigente",
+   "sha256_consulta": "1ae3da320eb3d4a7807edcb63aef0af816e3b4198d265af60d6474a1fb1a462c",
+   "sha256_acervo": "1ae3da320eb3d4a7807edcb63aef0af816e3b4198d265af60d6474a1fb1a462c",
+   "corpo_igual": true,
+   "anexos_iguais": true,
+   "anexos": [],
+   "segmentos_com_texto": 16,
+   "inicio_cadastral": "2027-01-01",
+   "paginas_consultadas": [
+    "j60222122026_8",
+    "j60222122026_9"
+   ],
+   "nao_localizados_no_DOU": [],
+   "temporais": [
+    2765389
+   ],
+   "anexos_externos": []
+  },
+  {
+   "id": 155341,
+   "ato": "Ato Conjunto RFB / CGIBS nº 24, de 22/12/2026",
+   "publicacao": "Publicado(a) no DOU de 23/12/2026, seção 1-C, página 1",
+   "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/155341/visao/vigente",
+   "sha256_consulta": "8f98e2a224575235d65e362dc672d070a61f91df59761c1a33302ca5ec75d05d",
+   "sha256_acervo": "8f98e2a224575235d65e362dc672d070a61f91df59761c1a33302ca5ec75d05d",
+   "corpo_igual": true,
+   "anexos_iguais": true,
+   "anexos": [],
+   "segmentos_com_texto": 49,
+   "inicio_cadastral": "2026-12-23",
+   "paginas_consultadas": [
+    "j60223122026_1",
+    "j60223122026_2",
+    "j60223122026_3"
+   ],
+   "nao_localizados_no_DOU": [],
+   "temporais": [
+    2765458
+   ],
+   "cgibs": {
+    "fonte": "https://www.cgibs.gov.br/upload/arquivos/202612/23212108-cgibs-24-2212-assinado-261223-211848.pdf",
+    "sha256": "283f4f8d57410efa257f174d181892f7ad9954fb714dded3305447725ee8b7d0",
+    "nao_localizados": []
+   },
+   "anexos_externos": []
+  },
+  {
+   "id": 155342,
+   "ato": "Ato Conjunto RFB / CGIBS nº 26, de 22/12/2026",
+   "publicacao": "Publicado(a) no DOU de 23/12/2026, seção 1-C, página 3",
+   "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/155342/visao/vigente",
+   "sha256_consulta": "7d79c2acfc81d0f4fa15e0caf2290005b5b32a9626576277c7928b6e4761d933",
+   "sha256_acervo": "75807740ce30c846b75720e353710ad80f594f41a89019097d14dde94a7a4269",
+   "corpo_igual": true,
+   "anexos_iguais": true,
+   "anexos": [],
+   "segmentos_com_texto": 70,
+   "inicio_cadastral": "2026-12-23",
+   "campos_distintos": [
+    "outrosSegmentos"
+   ],
+   "paginas_consultadas": [
+    "j60223122026_3",
+    "j60223122026_4"
+   ],
+   "nao_localizados_no_DOU": [],
+   "temporais": [
+    2765476,
+    2765531
+   ],
+   "cgibs": {
+    "fonte": "https://www.cgibs.gov.br/upload/arquivos/202612/23212129-minuta-ato-conjunto-rfb-cgibs-26-2212-pdf-261223-212037.pdf",
+    "sha256": "398d89da7b13aa9d88ae3f75cd697040ed4f2efadd25ed9bde19ad9da7d25124",
+    "nao_localizados": []
+   },
+   "anexos_externos": []
+  },
+  {
+   "id": 155343,
+   "ato": "Ato Conjunto RFB / CGIBS nº 27, de 22/12/2026",
+   "publicacao": "Publicado(a) no DOU de 23/12/2026, seção 1-C, página 4",
+   "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/155343/visao/vigente",
+   "sha256_consulta": "1e5dc71050e42b97024bed0f77824c8fa9d647e905275454ab058a61b555aa96",
+   "sha256_acervo": "1e5dc71050e42b97024bed0f77824c8fa9d647e905275454ab058a61b555aa96",
+   "corpo_igual": true,
+   "anexos_iguais": true,
+   "anexos": [],
+   "segmentos_com_texto": 12,
+   "inicio_cadastral": "2026-12-23",
+   "paginas_consultadas": [
+    "j60223122026_4"
+   ],
+   "nao_localizados_no_DOU": [],
+   "temporais": [
+    2765549
+   ],
+   "cgibs": {
+    "fonte": "https://www.cgibs.gov.br/upload/arquivos/202612/23212123-ato-conjunto-rfb-cgibs-27pdf-261223-212048.pdf",
+    "sha256": "5f6c71e0ef0fc5740e5d5e34fc5feb6bdc30a0e47eb2ec138d6fc37e0aac38ea",
+    "nao_localizados": []
+   },
+   "anexos_externos": []
+  },
+  {
+   "id": 155344,
+   "ato": "Ato Conjunto RFB / CGIBS nº 25, de 22/12/2026",
+   "publicacao": "Publicado(a) no DOU de 23/12/2026, seção 1-C, página 2",
+   "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/155344/visao/vigente",
+   "sha256_consulta": "f8bf588f5275f9600c7eec3fb4087c7b93f1a51dd5d6bc11ad8631b67d6467e1",
+   "sha256_acervo": "f8bf588f5275f9600c7eec3fb4087c7b93f1a51dd5d6bc11ad8631b67d6467e1",
+   "corpo_igual": true,
+   "anexos_iguais": true,
+   "anexos": [],
+   "segmentos_com_texto": 53,
+   "inicio_cadastral": "2026-12-23",
+   "paginas_consultadas": [
+    "j60223122026_2",
+    "j60223122026_3",
+    "j60223122026_4"
+   ],
+   "nao_localizados_no_DOU": [],
+   "temporais": [
+    2765605
+   ],
+   "cgibs": {
+    "fonte": "https://www.cgibs.gov.br/upload/arquivos/202612/23212139-minuta-ato-conjunto-rfb-cgibs-25-assinado-261223-211904.pdf",
+    "sha256": "026acf9621ff9519b0bf9ef3d3c67f4d13303ab3a9ebd313db79557ce64fcaee",
+    "nao_localizados": []
+   },
+   "anexos_externos": []
+  },
+  {
+   "id": 155345,
+   "ato": "Ato Declaratório Executivo SRRF07 nº 19, de 23/12/2026",
+   "publicacao": "Publicado(a) no DOU de 24/12/2026, seção 1, página 49",
+   "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/155345/visao/vigente",
+   "sha256_consulta": "0fb6ff3dcdc90b9adda81f89ced77e4c9d704f0c63d05baf4fc48b37eb9a7165",
+   "sha256_acervo": "6bf7af6841e915d2a8642801f085c4edef070f4370f16438df20a0e76b6a3ebb",
+   "corpo_igual": true,
+   "anexos_iguais": true,
+   "anexos": [],
+   "segmentos_com_texto": 10,
+   "inicio_cadastral": "2026-12-24",
+   "campos_distintos": [
+    "outrosSegmentos"
+   ],
+   "paginas_consultadas": [
+    "j51524122026_49",
+    "j51524122026_50",
+    "j51524122026_51"
+   ],
+   "nao_localizados_no_DOU": [],
+   "temporais": [
+    2765618
+   ],
+   "anexos_externos": []
+  },
+  {
+   "id": 155346,
+   "ato": "Ato Declaratório Executivo Coana nº 168, de 23/12/2026",
+   "publicacao": "Publicado(a) no DOU de 24/12/2026, seção 1, página 48",
+   "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/155346/visao/vigente",
+   "sha256_consulta": "5f02a7d4d43f253212d9d47bae17c5f79c3184d8e5d3fb2f3e4c026783fa3fff",
+   "sha256_acervo": "5f02a7d4d43f253212d9d47bae17c5f79c3184d8e5d3fb2f3e4c026783fa3fff",
+   "corpo_igual": true,
+   "anexos_iguais": true,
+   "anexos": [],
+   "segmentos_com_texto": 22,
+   "inicio_cadastral": "2026-12-24",
+   "paginas_consultadas": [
+    "j51524122026_48",
+    "j51524122026_49",
+    "j51524122026_50"
+   ],
+   "nao_localizados_no_DOU": [],
+   "temporais": [
+    2765641
+   ],
+   "anexos_externos": []
+  },
+  {
+   "id": 155347,
+   "ato": "Ato Declaratório Executivo ALF/CTA nº 126, de 23/12/2026",
+   "publicacao": "Publicado(a) no DOU de 24/12/2026, seção 1, página 53",
+   "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/155347/visao/vigente",
+   "sha256_consulta": "64eaf0854091d63875dd5a5ae43b7d7f291a702af417dde917f285b658f9d1fb",
+   "sha256_acervo": "64eaf0854091d63875dd5a5ae43b7d7f291a702af417dde917f285b658f9d1fb",
+   "corpo_igual": true,
+   "anexos_iguais": true,
+   "anexos": [],
+   "segmentos_com_texto": 22,
+   "inicio_cadastral": "2026-12-24",
+   "paginas_consultadas": [
+    "j51524122026_53"
+   ],
+   "nao_localizados_no_DOU": [],
+   "temporais": [
+    2765664
+   ],
+   "anexos_externos": []
+  },
+  {
+   "id": 155348,
+   "ato": "Ato Declaratório Executivo DRF/SOR nº 1887, de 23/12/2026",
+   "publicacao": "Publicado(a) no DOU de 24/12/2026, seção 1, página 51",
+   "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/155348/visao/vigente",
+   "sha256_consulta": "2345b0ee807f3ca33ddf5045793fd42eb6165a51ec8cf0d58099c8983921a8f3",
+   "sha256_acervo": "2345b0ee807f3ca33ddf5045793fd42eb6165a51ec8cf0d58099c8983921a8f3",
+   "corpo_igual": true,
+   "anexos_iguais": true,
+   "anexos": [],
+   "segmentos_com_texto": 9,
+   "inicio_cadastral": "2026-12-24",
+   "paginas_consultadas": [
+    "j51524122026_51",
+    "j51524122026_52",
+    "j51524122026_53"
+   ],
+   "nao_localizados_no_DOU": [],
+   "temporais": [
+    2765674
+   ],
+   "anexos_externos": []
+  },
+  {
+   "id": 155349,
+   "ato": "Ato Declaratório Executivo DRF/SOR nº 1890, de 23/12/2026",
+   "publicacao": "Publicado(a) no DOU de 24/12/2026, seção 1, página 52",
+   "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/155349/visao/vigente",
+   "sha256_consulta": "9a738e8d74817ba1563b4edf803f5994db3040a71a7e1348176d3f2eca91abd2",
+   "sha256_acervo": "9a738e8d74817ba1563b4edf803f5994db3040a71a7e1348176d3f2eca91abd2",
+   "corpo_igual": true,
+   "anexos_iguais": true,
+   "anexos": [],
+   "segmentos_com_texto": 9,
+   "inicio_cadastral": "2026-12-24",
+   "paginas_consultadas": [
+    "j51524122026_52",
+    "j51524122026_53"
+   ],
+   "nao_localizados_no_DOU": [],
+   "temporais": [
+    2765684
+   ],
+   "anexos_externos": []
+  },
+  {
+   "id": 155350,
+   "ato": "Ato Declaratório Executivo Coana nº 169, de 22/12/2026",
+   "publicacao": "Publicado(a) no DOU de 24/12/2026, seção 1, página 49",
+   "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/155350/visao/vigente",
+   "sha256_consulta": "4aa63c8ef5fa657e5deb3aad4060fac7fec3cd04fd7c13b98cad401a89a576db",
+   "sha256_acervo": "4aa63c8ef5fa657e5deb3aad4060fac7fec3cd04fd7c13b98cad401a89a576db",
+   "corpo_igual": true,
+   "anexos_iguais": true,
+   "anexos": [],
+   "segmentos_com_texto": 6,
+   "inicio_cadastral": "2026-12-24",
+   "paginas_consultadas": [
+    "j51524122026_49",
+    "j51524122026_50",
+    "j51524122026_51"
+   ],
+   "nao_localizados_no_DOU": [],
+   "temporais": [
+    2765691
+   ],
+   "anexos_externos": []
+  },
+  {
+   "id": 155351,
+   "ato": "Ato Declaratório Executivo ALF/RJO nº 70, de 16/12/2026",
+   "publicacao": "Publicado(a) no DOU de 24/12/2026, seção 1, página 49",
+   "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/155351/visao/vigente",
+   "sha256_consulta": "7ca8c2fdc9eb275befaeb271078b7151a115e8ba8390557b9d413f3b5cdd9415",
+   "sha256_acervo": "7ca8c2fdc9eb275befaeb271078b7151a115e8ba8390557b9d413f3b5cdd9415",
+   "corpo_igual": true,
+   "anexos_iguais": true,
+   "anexos": [],
+   "segmentos_com_texto": 29,
+   "inicio_cadastral": "2026-12-24",
+   "paginas_consultadas": [
+    "j51524122026_49",
+    "j51524122026_50",
+    "j51524122026_51"
+   ],
+   "nao_localizados_no_DOU": [],
+   "temporais": [
+    2765721
+   ],
+   "anexos_externos": []
+  },
+  {
+   "id": 155352,
+   "ato": "Ato Declaratório Executivo DRF/SOR nº 1886, de 23/12/2026",
+   "publicacao": "Publicado(a) no DOU de 24/12/2026, seção 1, página 51",
+   "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/155352/visao/vigente",
+   "sha256_consulta": "c67e30c928f401b9620eb73ce210ee9dd3568dd1df9e66426ef10a6e5436025b",
+   "sha256_acervo": "efc3264f39a9ccb7864cdfad75d2dc6b5a41305aa2ae0a1aa465e39c2728b2d6",
+   "corpo_igual": true,
+   "anexos_iguais": true,
+   "anexos": [],
+   "segmentos_com_texto": 4,
+   "inicio_cadastral": "2026-12-24",
+   "campos_distintos": [
+    "outrosSegmentos"
+   ],
+   "paginas_consultadas": [
+    "j51524122026_51",
+    "j51524122026_52",
+    "j51524122026_53"
+   ],
+   "nao_localizados_no_DOU": [],
+   "temporais": [
+    2765726
+   ],
+   "anexos_externos": []
+  },
+  {
+   "id": 155353,
+   "ato": "Ato Declaratório Executivo DRF/SOR nº 1878, de 23/12/2026",
+   "publicacao": "Publicado(a) no DOU de 24/12/2026, seção 1, página 50",
+   "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/155353/visao/vigente",
+   "sha256_consulta": "c8e2b8b495e7ea363ff37e7b51edeb3a50c884ba43819d6a02581f5e08533537",
+   "sha256_acervo": "c8e2b8b495e7ea363ff37e7b51edeb3a50c884ba43819d6a02581f5e08533537",
+   "corpo_igual": true,
+   "anexos_iguais": true,
+   "anexos": [],
+   "segmentos_com_texto": 7,
+   "inicio_cadastral": "2026-12-24",
+   "paginas_consultadas": [
+    "j51524122026_50",
+    "j51524122026_51",
+    "j51524122026_52"
+   ],
+   "nao_localizados_no_DOU": [],
+   "temporais": [
+    2765734
+   ],
+   "anexos_externos": []
+  },
+  {
+   "id": 155354,
+   "ato": "Ato Declaratório Executivo DRF/SOR nº 1881, de 23/12/2026",
+   "publicacao": "Publicado(a) no DOU de 24/12/2026, seção 1, página 50",
+   "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/155354/visao/vigente",
+   "sha256_consulta": "1a17099f52294cef1584a4110fbc3bbb468017e4a89ccad3e5af77acda3d1159",
+   "sha256_acervo": "1a17099f52294cef1584a4110fbc3bbb468017e4a89ccad3e5af77acda3d1159",
+   "corpo_igual": true,
+   "anexos_iguais": true,
+   "anexos": [],
+   "segmentos_com_texto": 9,
+   "inicio_cadastral": "2026-12-24",
+   "paginas_consultadas": [
+    "j51524122026_50",
+    "j51524122026_51",
+    "j51524122026_52"
+   ],
+   "nao_localizados_no_DOU": [],
+   "temporais": [
+    2765744
+   ],
+   "anexos_externos": []
+  },
+  {
+   "id": 155355,
+   "ato": "Ato Declaratório Executivo DRF/SOR nº 1885, de 23/12/2026",
+   "publicacao": "Publicado(a) no DOU de 24/12/2026, seção 1, página 51",
+   "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/155355/visao/vigente",
+   "sha256_consulta": "54528f5dfae6c826f2d41a30ffcdccf800ebe60b09fcabd91cf79e270b1384a9",
+   "sha256_acervo": "54528f5dfae6c826f2d41a30ffcdccf800ebe60b09fcabd91cf79e270b1384a9",
+   "corpo_igual": true,
+   "anexos_iguais": true,
+   "anexos": [],
+   "segmentos_com_texto": 9,
+   "inicio_cadastral": "2026-12-24",
+   "paginas_consultadas": [
+    "j51524122026_51",
+    "j51524122026_52",
+    "j51524122026_53"
+   ],
+   "nao_localizados_no_DOU": [],
+   "temporais": [
+    2765754
+   ],
+   "anexos_externos": []
+  },
+  {
+   "id": 155356,
+   "ato": "Ato Declaratório Executivo DRF/SOR nº 1888, de 23/12/2026",
+   "publicacao": "Publicado(a) no DOU de 24/12/2026, seção 1, página 51",
+   "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/155356/visao/vigente",
+   "sha256_consulta": "4ea26c643fe2a8227d5da3db45db0ecd2c555f486017a2e21d490938a6eeedf5",
+   "sha256_acervo": "4ea26c643fe2a8227d5da3db45db0ecd2c555f486017a2e21d490938a6eeedf5",
+   "corpo_igual": true,
+   "anexos_iguais": true,
+   "anexos": [],
+   "segmentos_com_texto": 9,
+   "inicio_cadastral": "2026-12-24",
+   "paginas_consultadas": [
+    "j51524122026_51",
+    "j51524122026_52",
+    "j51524122026_53"
+   ],
+   "nao_localizados_no_DOU": [],
+   "temporais": [
+    2765764
+   ],
+   "anexos_externos": []
+  },
+  {
+   "id": 155357,
+   "ato": "Ato Declaratório Executivo DRF/SOR nº 1882, de 23/12/2026",
+   "publicacao": "Publicado(a) no DOU de 24/12/2026, seção 1, página 50",
+   "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/155357/visao/vigente",
+   "sha256_consulta": "14b948ef0d8faaf026bf75eb994deec3c39e9f911a2cda48b56089c3210038d6",
+   "sha256_acervo": "14b948ef0d8faaf026bf75eb994deec3c39e9f911a2cda48b56089c3210038d6",
+   "corpo_igual": true,
+   "anexos_iguais": true,
+   "anexos": [],
+   "segmentos_com_texto": 9,
+   "inicio_cadastral": "2026-12-24",
+   "paginas_consultadas": [
+    "j51524122026_50",
+    "j51524122026_51",
+    "j51524122026_52"
+   ],
+   "nao_localizados_no_DOU": [],
+   "temporais": [
+    2765774
+   ],
+   "anexos_externos": []
+  },
+  {
+   "id": 155358,
+   "ato": "Ato Declaratório Executivo DRF/SOR nº 1889, de 23/12/2026",
+   "publicacao": "Publicado(a) no DOU de 24/12/2026, seção 1, página 52",
+   "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/155358/visao/vigente",
+   "sha256_consulta": "4253ad6bbbee722183e6df2d190eb493de60e418ee06a4425c76a585b938dd91",
+   "sha256_acervo": "4253ad6bbbee722183e6df2d190eb493de60e418ee06a4425c76a585b938dd91",
+   "corpo_igual": true,
+   "anexos_iguais": true,
+   "anexos": [],
+   "segmentos_com_texto": 9,
+   "inicio_cadastral": "2026-12-24",
+   "paginas_consultadas": [
+    "j51524122026_52",
+    "j51524122026_53"
+   ],
+   "nao_localizados_no_DOU": [],
+   "temporais": [
+    2765784
+   ],
+   "anexos_externos": []
+  },
+  {
+   "id": 155359,
+   "ato": "Ato Declaratório Executivo DRF/SOR nº 1879, de 23/12/2026",
+   "publicacao": "Publicado(a) no DOU de 24/12/2026, seção 1, página 50",
+   "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/155359/visao/vigente",
+   "sha256_consulta": "05c91a758c269fe158082092b0ccf890a32ab377ad1ab586fe323128d3f309e3",
+   "sha256_acervo": "3c0ee7d470886670f4405d0621509ef793fdf495286245ee1ed37e4f837dcff8",
+   "corpo_igual": true,
+   "anexos_iguais": true,
+   "anexos": [],
+   "segmentos_com_texto": 5,
+   "inicio_cadastral": "2026-12-24",
+   "campos_distintos": [
+    "outrosSegmentos"
+   ],
+   "paginas_consultadas": [
+    "j51524122026_50",
+    "j51524122026_51",
+    "j51524122026_52"
+   ],
+   "nao_localizados_no_DOU": [],
+   "temporais": [
+    2765790
+   ],
+   "anexos_externos": []
+  },
+  {
+   "id": 155360,
+   "ato": "Ato Declaratório Executivo DRF/SOR nº 1877, de 22/12/2026",
+   "publicacao": "Publicado(a) no DOU de 24/12/2026, seção 1, página 50",
+   "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/155360/visao/vigente",
+   "sha256_consulta": "b32e95e5f78436e2c1dffa1e2c7a5681cfbf10ee869f17b3d0b97655768cea9e",
+   "sha256_acervo": "c812a428a67f14e704441332d4ddcd9332e670eb7995176285664fb2b7c7e53c",
+   "corpo_igual": true,
+   "anexos_iguais": true,
+   "anexos": [],
+   "segmentos_com_texto": 9,
+   "inicio_cadastral": "2026-12-24",
+   "campos_distintos": [
+    "outrosSegmentos"
+   ],
+   "paginas_consultadas": [
+    "j51524122026_50",
+    "j51524122026_51",
+    "j51524122026_52"
+   ],
+   "nao_localizados_no_DOU": [],
+   "temporais": [
+    2765800
+   ],
+   "anexos_externos": []
+  },
+  {
+   "id": 155361,
+   "ato": "Ato Declaratório Executivo DRF/SOR nº 1880, de 23/12/2026",
+   "publicacao": "Publicado(a) no DOU de 24/12/2026, seção 1, página 50",
+   "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/155361/visao/vigente",
+   "sha256_consulta": "e5580136d63a56d38758f411fe5519496ecdcbfeb5e02c662f5feee8f87dc813",
+   "sha256_acervo": "e5580136d63a56d38758f411fe5519496ecdcbfeb5e02c662f5feee8f87dc813",
+   "corpo_igual": true,
+   "anexos_iguais": true,
+   "anexos": [],
+   "segmentos_com_texto": 7,
+   "inicio_cadastral": "2026-12-24",
+   "paginas_consultadas": [
+    "j51524122026_50",
+    "j51524122026_51",
+    "j51524122026_52"
+   ],
+   "nao_localizados_no_DOU": [],
+   "temporais": [
+    2765808
+   ],
+   "anexos_externos": []
+  },
+  {
+   "id": 155362,
+   "ato": "Ato Declaratório Executivo DRF/SOR nº 1891, de 23/12/2026",
+   "publicacao": "Publicado(a) no DOU de 24/12/2026, seção 1, página 52",
+   "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/155362/visao/vigente",
+   "sha256_consulta": "fbb7f9c3b37228bb71ac50a5c9df9821a6bd6c99ac073d713efadd02839fb463",
+   "sha256_acervo": "fbb7f9c3b37228bb71ac50a5c9df9821a6bd6c99ac073d713efadd02839fb463",
+   "corpo_igual": true,
+   "anexos_iguais": true,
+   "anexos": [],
+   "segmentos_com_texto": 9,
+   "inicio_cadastral": "2026-12-24",
+   "paginas_consultadas": [
+    "j51524122026_52",
+    "j51524122026_53"
+   ],
+   "nao_localizados_no_DOU": [],
+   "temporais": [
+    2765818
+   ],
+   "anexos_externos": []
+  },
+  {
+   "id": 155363,
+   "ato": "Ato Declaratório Executivo DRF/SOR nº 1883, de 23/12/2026",
+   "publicacao": "Publicado(a) no DOU de 24/12/2026, seção 1, página 51",
+   "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/155363/visao/vigente",
+   "sha256_consulta": "1729069f2c3b27fe1be5e7fff212423f57dd74ba3d0a7db6edb5bcc9a9441094",
+   "sha256_acervo": "3794b6b1845dfd31a5544f56f0ee2bac93e5b17cb3e0b372dc1c1a49883892a5",
+   "corpo_igual": true,
+   "anexos_iguais": true,
+   "anexos": [],
+   "segmentos_com_texto": 4,
+   "inicio_cadastral": "2026-12-24",
+   "campos_distintos": [
+    "outrosSegmentos"
+   ],
+   "paginas_consultadas": [
+    "j51524122026_51",
+    "j51524122026_52",
+    "j51524122026_53"
+   ],
+   "nao_localizados_no_DOU": [],
+   "temporais": [
+    2765823
+   ],
+   "anexos_externos": []
+  },
+  {
+   "id": 155364,
+   "ato": "Ato Declaratório Executivo ALF/VIT nº 43, de 23/12/2026",
+   "publicacao": "Publicado(a) no DOU de 24/12/2026, seção 1, página 49",
+   "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/155364/visao/vigente",
+   "sha256_consulta": "9ad6270a7ed5b7c3d2bf4720b538a8e16120bbd4b58f3a15b5aec15eee276c8e",
+   "sha256_acervo": "ad3d8c00c6c3ee7db7f9b287abd7c423c9659ccfd97165a65277bb168749c99d",
+   "corpo_igual": true,
+   "anexos_iguais": true,
+   "anexos": [],
+   "segmentos_com_texto": 15,
+   "inicio_cadastral": "2026-12-24",
+   "campos_distintos": [
+    "outrosSegmentos"
+   ],
+   "paginas_consultadas": [
+    "j51524122026_49",
+    "j51524122026_50",
+    "j51524122026_51"
+   ],
+   "nao_localizados_no_DOU": [],
+   "temporais": [],
+   "anexos_externos": []
+  },
+  {
+   "id": 155365,
+   "ato": "Ato Declaratório Executivo DRF/SOR nº 1884, de 23/12/2026",
+   "publicacao": "Publicado(a) no DOU de 24/12/2026, seção 1, página 51",
+   "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/155365/visao/vigente",
+   "sha256_consulta": "2a850cde77dc5a629bac45aed4b4b96dccf8eb122c1da4c1930fbdf7723b8d6c",
+   "sha256_acervo": "646b4eee53199de9b41852478ec13088e9b7ee4079ec543ccd8688b0911b0ed0",
+   "corpo_igual": true,
+   "anexos_iguais": true,
+   "anexos": [],
+   "segmentos_com_texto": 4,
+   "inicio_cadastral": "2026-12-24",
+   "campos_distintos": [
+    "outrosSegmentos"
+   ],
+   "paginas_consultadas": [
+    "j51524122026_51",
+    "j51524122026_52",
+    "j51524122026_53"
+   ],
+   "nao_localizados_no_DOU": [],
+   "temporais": [
+    2765844
+   ],
+   "anexos_externos": []
+  },
+  {
+   "id": 155366,
+   "ato": "Ato Declaratório Executivo DRF/SOR nº 1893, de 23/12/2026",
+   "publicacao": "Publicado(a) no DOU de 24/12/2026, seção 1, página 53",
+   "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/155366/visao/vigente",
+   "sha256_consulta": "f15611089908776b3352bed600104e026e4c43c172bf3f6516159bc004f6514b",
+   "sha256_acervo": "f15611089908776b3352bed600104e026e4c43c172bf3f6516159bc004f6514b",
+   "corpo_igual": true,
+   "anexos_iguais": true,
+   "anexos": [],
+   "segmentos_com_texto": 7,
+   "inicio_cadastral": "2026-12-24",
+   "paginas_consultadas": [
+    "j51524122026_53"
+   ],
+   "nao_localizados_no_DOU": [],
+   "temporais": [
+    2765852
+   ],
+   "anexos_externos": []
+  },
+  {
+   "id": 155367,
+   "ato": "Ato Declaratório Executivo ALF/SFS nº 6, de 23/12/2026",
+   "publicacao": "Publicado(a) no DOU de 24/12/2026, seção 1, página 53",
+   "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/155367/visao/vigente",
+   "sha256_consulta": "551b0089b2c122ee55e682ae21ee72570f20c24c4ff1d33d1e2501e53ef58e59",
+   "sha256_acervo": "551b0089b2c122ee55e682ae21ee72570f20c24c4ff1d33d1e2501e53ef58e59",
+   "corpo_igual": true,
+   "anexos_iguais": true,
+   "anexos": [
+    "b546e99836a4e46f5d0e78500499fd3c546da4596845111bd7ba2817a1554059"
+   ],
+   "segmentos_com_texto": 8,
+   "inicio_cadastral": "2026-12-24",
+   "paginas_consultadas": [
+    "j51524122026_53"
+   ],
+   "nao_localizados_no_DOU": [],
+   "temporais": [
+    2765861
+   ],
+   "anexos_externos": [],
+   "tabela_html": {
+    "celulas": 6,
+    "nao_localizadas": 0
+   }
+  },
+  {
+   "id": 155368,
+   "ato": "Ato Declaratório Executivo DRF/SOR nº 1892, de 23/12/2026",
+   "publicacao": "Publicado(a) no DOU de 24/12/2026, seção 1, página 52",
+   "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/155368/visao/vigente",
+   "sha256_consulta": "9e151bcc3a9da84cee6086eb4a6dc6287a9902c2481e24e94112016aa415ac00",
+   "sha256_acervo": "9e151bcc3a9da84cee6086eb4a6dc6287a9902c2481e24e94112016aa415ac00",
+   "corpo_igual": true,
+   "anexos_iguais": true,
+   "anexos": [],
+   "segmentos_com_texto": 9,
+   "inicio_cadastral": "2026-12-24",
+   "paginas_consultadas": [
+    "j51524122026_52",
+    "j51524122026_53"
+   ],
+   "nao_localizados_no_DOU": [],
+   "temporais": [
+    2765871
+   ],
+   "anexos_externos": []
+  },
+  {
+   "id": 155369,
+   "ato": "Ato Declaratório Executivo ALF/MNS nº 126, de 23/12/2026",
+   "publicacao": "Publicado(a) no DOU de 24/12/2026, seção 1, página 49",
+   "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/155369/visao/vigente",
+   "sha256_consulta": "065fafecd98e1afea33954bc96082bc5668a173c697ddf19623d55351a257667",
+   "sha256_acervo": "065fafecd98e1afea33954bc96082bc5668a173c697ddf19623d55351a257667",
+   "corpo_igual": true,
+   "anexos_iguais": true,
+   "anexos": [],
+   "segmentos_com_texto": 7,
+   "inicio_cadastral": "2026-12-24",
+   "paginas_consultadas": [
+    "j51524122026_49",
+    "j51524122026_50",
+    "j51524122026_51"
+   ],
+   "nao_localizados_no_DOU": [],
+   "temporais": [
+    2765879
+   ],
+   "anexos_externos": []
+  },
+  {
+   "id": 92278,
+   "ato": "Resolução CGSN nº 140, de 22/05/2018",
+   "publicacao": "Publicado(a) no DOU de 24/05/2018, seção 1, página 20",
+   "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/92278/visao/vigente",
+   "sha256_consulta": "d4871ae02e7478c375ba7f70c701ae867959706ad8083cb1a4f62da0ae29a4bb",
+   "sha256_acervo": "65a0fb7732b77baf60b5e33c407949339f5559421886151e426449281eaa9608",
+   "corpo_igual": false,
+   "anexos_iguais": true,
+   "anexos": [],
+   "segmentos_com_texto": 1818,
+   "inicio_cadastral": "2018-05-24",
+   "campos_distintos": [
+    "historico",
+    "outrosSegmentos"
+   ],
+   "alterador": 155314,
+   "anexos_referenciados_sem_bytes": [
+    48430,
+    48431,
+    48432,
+    48433,
+    48446,
+    48458,
+    50966,
+    48436,
+    50967,
+    54769,
+    58338,
+    48459,
+    48460,
+    48439,
+    48461,
+    52778,
+    54307,
+    54308,
+    54995,
+    59531,
+    64455,
+    77593,
+    81177,
+    58339
+   ]
+  }
+ ],
+ "efeitos": {
+  "155314": "Resolução CGSN 199. Vigência 22/12/2026. Efeitos gerais a partir de 01/01/2027, art. 5º. Art. 1º altera os arts. 45-B, 144-H, 144-I e 144-J da Resolução 140. Art. 2º altera a tabela do Anexo I para 2029. Art. 3º substitui o Anexo V com faixas temporais próprias. Art. 4º revoga alterações específicas da Resolução 196, sem revogação integral. Ficha mudou de 1E para 1-C. Preservar resposta anterior.",
+  "155316": "ADE Cofis 20, leiaute Dmed 2027. Vigência na publicação em 23/12/2026, art. 3º.",
+  "155327": "Vigência na publicação, em 23/12/2026. Efeitos retroativos a 01/01/2026. Consultar vínculos dos registros 124468 e 125364.",
+  "155335": "Marcador textual Tabela não localizado. As nove células constam na publicação.",
+  "155339": "Portaria Conjunta STN/RFB/MF 18, pré-autorização de pagamentos. Art. 7º a partir de 01/01/2027.",
+  "155341": "Ato Conjunto RFB/CGIBS 24. Art. 9º vigência 23/12/2026 e efeitos até 31/12/2027. Art. 8º habilitação transitória de 01/01 a 31/03/2027, observar requisitos e habilitação do § 4º desde 01/04/2027.",
+  "155342": "Ato Conjunto RFB/CGIBS 26. Art. 11 vigência em 23/12/2026 e efeitos para fatos geradores desde 01/01/2027, observada habilitação do art. 3º.",
+  "155343": "Ato Conjunto RFB/CGIBS 27. Vigência em 23/12/2026 pelo art. 2º. Altera o art. 1º do Ato Conjunto 4. Inciso III, alíneas e, f e g e § 1º com marco em 01/03/2027 e ressalvas de enquadramento.",
+  "155344": "Ato Conjunto RFB/CGIBS 25, parâmetros relativos a imóveis. Vigência em 23/12/2026 conforme art. 8º.",
+  "155360": "Vigência em 24/12/2026 e efeitos tributários desde 29/10/2026. Ver também auditoria/dou/2026-12-24-ade.json."
+ }
+}

@@ -126,6 +126,40 @@ def intercalar_reconsultas(fila, reconsultas, limite):
     usados = set(reserva)
     return (reserva + [key for key in fila if key not in usados])[:limite]
 
+def revisar_lote(rows, state, report):
+    priority = {}
+    for proof in report.get("atos", []):
+        key = str(proof["id"])
+        if key not in rows:
+            continue
+        meta = state.get(key, {})
+        if meta.get("revisao_documental") == report["consulta"]:
+            continue
+        if proof.get("campos_distintos") and meta.get("sha256") == proof["sha256_acervo"]:
+            priority[key] = proof
+        if proof.get("anexos_externos"):
+            priority[key] = proof
+    return priority
+
+
+def anexos_conferidos(row, proof):
+    ident = int(row["idAto"])
+    files = []
+    for part in proof.get("anexos_externos", []):
+        num = int(part["id"])
+        url = f"{BASE}/{ident}/anexo/{num}"
+        if part["url"] != url:
+            raise ValueError("Vínculo de anexo divergente")
+        path = ROOT / "textos" / str(int(row["anoAto"])) / f"{ident}-anexos" / f"{num}-{part['sha256'][:16]}.pdf"
+        with urllib.request.urlopen(url, timeout=30) as response:
+            data = response.read()
+        if not data.startswith(b"%PDF-") or hashlib.sha256(data).hexdigest() != part["sha256"]:
+            raise ValueError("Anexo alterado desde a conferência")
+        save(path, data)
+        files.append(dict(arquivo=path.relative_to(ROOT).as_posix(), fonte=url, sha256=part["sha256"]))
+    return files
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--limite", default=150, type=int)
@@ -139,18 +173,27 @@ def main():
             rows[str(row["idAto"])] = row
     if not rows:
         raise SystemExit("Indice ausente")
+    report_path = ROOT / "auditoria/efeitos/2026-12-24/reconciliacao.json"
+    report = json.loads(report_path.read_bytes()) if report_path.exists() else {}
+    priority_docs = revisar_lote(rows, state, report)
     def priority(key):
         meta = state.get(key, {})
         row = rows[key]
         text = (row["ementa"] or "").casefold()
-        topic = any(term in text for term in ("split payment", "liquidação financeira", "irpf", "irpj", "imposto sobre a renda", "imposto seletivo", "contribuição sobre bens e serviços", "reforma tributária"))
+        topic = any(term in text for term in ("split payment", "liquidação financeira", "irpf", "irpj", "csll", "ibs", "cbs", "imposto sobre a renda", "imposto seletivo", "contribuição sobre bens e serviços", "reforma tributária"))
         code = row["tipoAto"]["siglaTipoAto"]
         return (meta.get("tentativa", ""), key not in ("57670","81268"), not topic, code not in ("IN","Ato Conj.","Res."), -int(row["anoAto"] or 0), -int(key))
     ok = 0
     blocked = None
     def attempt(key):
         try:
-            return collect(rows[key], state.get(key, {})), None
+            extra = anexos_conferidos(rows[key], priority_docs.get(key, {}))
+            record = collect(rows[key], state.get(key, {}))
+            if key in priority_docs:
+                record["revisao_documental"] = report["consulta"]
+                if extra:
+                    record["pdfs_complementares"] = extra
+            return record, None
         except (ValueError, OSError) as err:
             return None, err
 
@@ -166,6 +209,7 @@ def main():
         keys = list(dict.fromkeys(new[:max(1, args.limite // 10)] + recovery))[:args.limite]
     else:
         keys = intercalar_reconsultas(eligible, retries, args.limite)
+    keys = list(dict.fromkeys([*priority_docs, *keys]))[:args.limite]
     recovery_keys = set(recovery)
     if not keys:
         print("Fila do dia concluída.")
