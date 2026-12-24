@@ -1,32 +1,40 @@
 {
- "corte": "2026-12-23",
- "metodo": "Conferência automatizada por ID, posição a partir de 1, segmento e hashes SIJUT. Data documental é uma menção extraída do trecho ou de uma coluna explícita de efeito. Não implica eficácia atual. Linhas e colunas HTML numeradas a partir de 1. Anos abreviados conservados. Meses calculados pela publicação cadastrada, sem presumir ciência, protocolo, adesão, decisão ou renovação. Classificação indicativa, manter alertas do inventário e conferir remissões e condições.",
- "totais": {
-  "contexto_pendente": {
-   "condicional": 130,
-   "revisao": 328,
-   "alcance": 203,
-   "data_documental": 109
+  "corte_inventario": "2026-12-23",
+  "reconsulta": "2026-12-24",
+  "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/{id}/visao/original",
+  "segmentos": 1857,
+  "segmentos_revistos": 464,
+  "atos_reconsultados": 384,
+  "totais": {
+    "contexto_pendente": {
+      "condicional": 202,
+      "alcance": 383,
+      "data_documental": 150,
+      "regra_publicacao": 34,
+      "revisao": 1
+    },
+    "marco_relativo": {
+      "condicional": 366,
+      "alcance": 55,
+      "regra_publicacao": 177,
+      "data_documental": 232,
+      "data_parcial": 13,
+      "revisao": 36
+    },
+    "retroatividade": {
+      "data_documental": 94,
+      "alcance": 11,
+      "condicional": 103
+    }
   },
-  "marco_relativo": {
-   "condicional": 320,
-   "revisao": 136,
-   "regra_publicacao": 169,
-   "alcance": 34,
-   "data_documental": 220
+  "revisoes_464": {
+    "alcance": 201,
+    "data_documental": 53,
+    "condicional": 118,
+    "regra_publicacao": 42,
+    "data_parcial": 13,
+    "revisao": 37
   },
-  "retroatividade": {
-   "data_documental": 94,
-   "alcance": 11,
-   "condicional": 103
-  }
- },
- "revisao": "2026-12-24",
- "fonte": "https://normas.receita.fazenda.gov.br/sijut2consulta/link.action?idAto={id}",
- "limites": "Conferência de 1586 respostas arquivadas, por hash e posição em outrosSegmentos. Publicação segundo o cadastro. Data documental pode referir-se a operação individual ou condicionada. Regra de publicação pode indicar duração sem determinar o último dia. Condicional depende de prova do evento ou enquadramento. Alcance trata do conteúdo ou de título. Revisão mantém a pendência. Não usar isoladamente para determinar vigência. Nenhum ano abreviado ou incompleto foi expandido. A URL identifica a ficha. O hash refere-se à resposta JSON arquivada, não ao HTML ou necessariamente à visão original.",
- "visoes_arquivadas": {
-  "vigente": 1392,
-  "conjunta": 188,
-  "exclusiva": 6
- }
+  "metodo": "Nos 464 segmentos houve correspondência do idSegmento e do texto sem HTML e espaços redundantes na resposta ao pedido de visão original. A resposta pode trazer versões juntas. O hash de reconsulta corresponde ao JSON recebido. A posição é da base anterior. Páginas consultadas documentam pesquisa, não certificam todas as linhas.",
+  "limites": "Alcance identifica o tema ou uma remissão, não determina uma data. Condicional depende de evento, requisito ou outro dispositivo. Regra de publicação pode ser apenas a vigência geral. Data documental pode se referir a destinatário, competência ou operação específica. Não usar como afirmação de vigência atual. A data parcial preserva o ano literal com dois dígitos. Casos de revisão sem data segura não admitem aplicação automática. As linhas das tabelas começam em 1. O registro anterior permanece no histórico Git."
 }
