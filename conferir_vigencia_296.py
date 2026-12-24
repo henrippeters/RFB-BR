@@ -4,6 +4,9 @@ import hashlib
 import json
 import os
 import urllib.request
+import urllib.error
+import http.client
+import time
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -18,9 +21,21 @@ OUTPUT = AUDIT / "vigencia-296-atual.jsonl"
 def fetch(ident):
     ident = int(ident)
     url = f"{BASE}/{ident}/visao/original"
-    with urllib.request.urlopen(url, timeout=45) as response:
-        raw = response.read()
-    doc = json.loads(raw)
+    for attempt in range(3):
+        try:
+            with urllib.request.urlopen(url, timeout=45) as response:
+                raw = response.read()
+            doc = json.loads(raw)
+            break
+        except urllib.error.HTTPError as exc:
+            if exc.code not in (408, 429, 500, 502, 503, 504) or attempt == 2:
+                raise
+        except (urllib.error.URLError, TimeoutError, ConnectionError,
+                http.client.IncompleteRead, json.JSONDecodeError):
+            if attempt == 2:
+                raise
+        print(f"Nova tentativa SIJUT para o ato {ident} após falha transitória", flush=True)
+        time.sleep(3 * (2 ** attempt))
     if doc.get("idAto") != ident or doc.get("internet") is not True or doc.get("publicado") is not True:
         raise ValueError(f"Identidade ou publicação divergente para {ident}")
     return doc, url, hashlib.sha256(raw).hexdigest()
