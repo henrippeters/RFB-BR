@@ -25,22 +25,23 @@
     "outras_datas": 258
   },
   "revisao_datas": {
-    "vinculados": 648,
-    "sem_vinculo_na_base": 0
+    "divergentes": 6,
+    "vinculados": 642,
+    "sem_vinculo_na_base": 6
   },
   "analise_adicional": {
-    "atos_com_segmentos_adicionais": 18413,
-    "segmentos_prazo_ou_marco": 22935,
+    "atos_com_segmentos_adicionais": 18427,
+    "segmentos_prazo_ou_marco": 22954,
     "atos_sem_segmento_adicional_sinalizado": 2209,
     "segmentos_efeito_sem_padrao_de_data_unica": 5553,
-    "segmentos_transicao_ou_ressalva": 2562,
+    "segmentos_transicao_ou_ressalva": 2567,
     "segmentos_segmento_inseguro": 1750,
     "segmentos_data_expressa_revisar_contexto": 648,
     "segmentos_data_expressa_em_artigo": 10,
     "atos_com_data_expressa_em_artigo": 10
   },
   "motivos_sobrepostos": {
-    "outra_clausula_temporal": 18413,
+    "outra_clausula_temporal": 18427,
     "referencia_dou_inconclusiva": 214,
     "revisar_historico_ou_integridade": 5309,
     "datas_divergentes": 20,
@@ -51,7 +52,7 @@
     "outra_clausula_temporal + referencia_dou_inconclusiva + revisar_historico_ou_integridade": 10,
     "outra_clausula_temporal + revisar_historico_ou_integridade": 3149,
     "revisar_historico_ou_integridade": 2133,
-    "outra_clausula_temporal": 15103,
+    "outra_clausula_temporal": 15117,
     "referencia_dou_inconclusiva": 61,
     "referencia_dou_inconclusiva + revisar_historico_ou_integridade": 6,
     "datas_divergentes + revisar_historico_ou_integridade": 3,
@@ -67,24 +68,24 @@
     "revisar_com_evidencia_parcial": 74,
     "fora_do_indice": 0
   },
-  "corte_indice": "2026-12-23",
-  "indexados": 116718,
+  "corte_indice": "2026-12-24",
+  "indexados": 116772,
   "totais": {
-    "redacoes_examinadas": 113287,
-    "sem_sinal_textual": 23127,
-    "atos_com_sinais": 90160,
-    "segmentos_sinalizados": 211637,
+    "redacoes_examinadas": 113341,
+    "sem_sinal_textual": 23130,
+    "atos_com_sinais": 90211,
+    "segmentos_sinalizados": 211779,
     "segmentos_tachados": 8,
     "sem_redacao_segmentada": 3431,
-    "revisar": 20622,
-    "clausula_e_cadastro_coincidentes": 15447
+    "revisar": 20636,
+    "clausula_e_cadastro_coincidentes": 15450
   },
   "sinais_sobrepostos": {
-    "revogacao": 12141,
-    "vigencia": 90925,
-    "prazo": 88400,
-    "efeitos": 35159,
-    "transicao": 10960
+    "revogacao": 12152,
+    "vigencia": 90975,
+    "prazo": 88466,
+    "efeitos": 35180,
+    "transicao": 10977
   },
   "alcance": "Conferência de cláusulas expressas de entrada na publicação com a ficha, o índice e a referência bibliográfica do SIJUT. Não confere o fac-símile nem determina aplicabilidade. Datas mencionadas são comparadas à publicação, sem inferir destinatário, ocorrência de condições ou início dos efeitos do ato inteiro. Triagem por expressões. Artigo indicativo pode pertencer a citação. Conferir fonte, contexto, anexos, alterações e trechos tachados. Não determina vigência."
 }
