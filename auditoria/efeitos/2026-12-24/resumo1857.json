@@ -1,1 +1,32 @@
-{"corte": "2026-12-23", "metodo": "Conferência automatizada por ID, posição a partir de 1, segmento e hashes SIJUT. Data documental é uma menção extraída do trecho ou de uma coluna explícita de efeito. Não implica eficácia atual. Linhas e colunas HTML numeradas a partir de 1. Anos abreviados conservados. Meses calculados pela publicação cadastrada, sem presumir ciência, protocolo, adesão, decisão ou renovação. Classificação indicativa, manter alertas do inventário e conferir remissões e condições.", "totais": {"contexto_pendente": {"condicional": 121, "revisao": 337, "alcance": 203, "data_documental": 109}, "marco_relativo": {"condicional": 281, "revisao": 180, "alcance": 34, "data_documental": 216, "regra_publicacao": 168}, "retroatividade": {"data_documental": 94, "alcance": 11, "condicional": 103}}, "revisao": "2026-12-24", "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/{id}/visao/original", "limites": "Conferência de 1586 respostas arquivadas, por hash e posição em outrosSegmentos. Publicação segundo o cadastro. Data documental pode referir-se a operação individual ou condicionada. Regra de publicação pode indicar duração sem determinar o último dia. Condicional depende de prova do evento ou enquadramento. Alcance trata do conteúdo ou de título. Revisão mantém a pendência. Não usar isoladamente para determinar vigência. Nenhum ano abreviado ou incompleto foi expandido."}
+{
+ "corte": "2026-12-23",
+ "metodo": "Conferência automatizada por ID, posição a partir de 1, segmento e hashes SIJUT. Data documental é uma menção extraída do trecho ou de uma coluna explícita de efeito. Não implica eficácia atual. Linhas e colunas HTML numeradas a partir de 1. Anos abreviados conservados. Meses calculados pela publicação cadastrada, sem presumir ciência, protocolo, adesão, decisão ou renovação. Classificação indicativa, manter alertas do inventário e conferir remissões e condições.",
+ "totais": {
+  "contexto_pendente": {
+   "condicional": 121,
+   "revisao": 337,
+   "alcance": 203,
+   "data_documental": 109
+  },
+  "marco_relativo": {
+   "condicional": 281,
+   "revisao": 180,
+   "alcance": 34,
+   "data_documental": 216,
+   "regra_publicacao": 168
+  },
+  "retroatividade": {
+   "data_documental": 94,
+   "alcance": 11,
+   "condicional": 103
+  }
+ },
+ "revisao": "2026-12-24",
+ "fonte": "https://normas.receita.fazenda.gov.br/sijut2consulta/link.action?idAto={id}",
+ "limites": "Conferência de 1586 respostas arquivadas, por hash e posição em outrosSegmentos. Publicação segundo o cadastro. Data documental pode referir-se a operação individual ou condicionada. Regra de publicação pode indicar duração sem determinar o último dia. Condicional depende de prova do evento ou enquadramento. Alcance trata do conteúdo ou de título. Revisão mantém a pendência. Não usar isoladamente para determinar vigência. Nenhum ano abreviado ou incompleto foi expandido. A URL identifica a ficha. O hash refere-se à resposta JSON arquivada, não ao HTML ou necessariamente à visão original.",
+ "visoes_arquivadas": {
+  "vigente": 1392,
+  "conjunta": 188,
+  "exclusiva": 6
+ }
+}
