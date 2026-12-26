@@ -25,9 +25,9 @@
     "outras_datas": 258
   },
   "revisao_datas": {
-    "divergentes": 7,
-    "vinculados": 641,
-    "sem_vinculo_na_base": 7
+    "divergentes": 10,
+    "vinculados": 638,
+    "sem_vinculo_na_base": 10
   },
   "analise_adicional": {
     "atos_com_segmentos_adicionais": 18427,
@@ -44,12 +44,12 @@
     "outra_clausula_temporal": 18427,
     "referencia_dou_inconclusiva": 214,
     "revisar_historico_ou_integridade": 5310,
-    "datas_divergentes": 20,
+    "datas_divergentes": 21,
     "segmento_vinculado_ou_inseguro": 5
   },
   "grupos_exclusivos": {
     "outra_clausula_temporal + referencia_dou_inconclusiva": 135,
-    "outra_clausula_temporal + referencia_dou_inconclusiva + revisar_historico_ou_integridade": 10,
+    "outra_clausula_temporal + referencia_dou_inconclusiva + revisar_historico_ou_integridade": 9,
     "outra_clausula_temporal + revisar_historico_ou_integridade": 3149,
     "revisar_historico_ou_integridade": 2134,
     "outra_clausula_temporal": 15117,
@@ -60,6 +60,7 @@
     "datas_divergentes + outra_clausula_temporal + revisar_historico_ou_integridade": 5,
     "outra_clausula_temporal + revisar_historico_ou_integridade + segmento_vinculado_ou_inseguro": 3,
     "datas_divergentes + outra_clausula_temporal": 6,
+    "datas_divergentes + outra_clausula_temporal + referencia_dou_inconclusiva + revisar_historico_ou_integridade": 1,
     "datas_divergentes + outra_clausula_temporal + referencia_dou_inconclusiva": 2,
     "segmento_vinculado_ou_inseguro": 2
   },
@@ -68,7 +69,7 @@
     "revisar_com_evidencia_parcial": 74,
     "fora_do_indice": 0
   },
-  "corte_indice": "2026-12-25",
+  "corte_indice": "2026-12-26",
   "indexados": 116774,
   "totais": {
     "redacoes_examinadas": 113343,
