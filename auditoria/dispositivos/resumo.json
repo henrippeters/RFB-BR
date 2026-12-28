@@ -5,7 +5,7 @@
     "contexto_pendente": 770,
     "ato_sem_efeito": 568,
     "efeito_processual": 349,
-    "marco_relativo": 879,
+    "marco_relativo": 882,
     "retroatividade": 208,
     "negacao_de_efeitos": 740,
     "data_numerica_revisar": 265,
@@ -19,29 +19,29 @@
     "desfazimento": 568,
     "negacao": 747,
     "recurso": 349,
-    "relativo": 1827,
+    "relativo": 1830,
     "retroatividade": 211,
     "publicacao": 1002,
     "outras_datas": 258
   },
   "revisao_datas": {
-    "divergentes": 12,
-    "vinculados": 636,
-    "sem_vinculo_na_base": 12
+    "divergentes": 19,
+    "vinculados": 629,
+    "sem_vinculo_na_base": 19
   },
   "analise_adicional": {
-    "atos_com_segmentos_adicionais": 18427,
-    "segmentos_prazo_ou_marco": 22954,
+    "atos_com_segmentos_adicionais": 18437,
+    "segmentos_prazo_ou_marco": 22985,
     "atos_sem_segmento_adicional_sinalizado": 2210,
-    "segmentos_efeito_sem_padrao_de_data_unica": 5553,
-    "segmentos_transicao_ou_ressalva": 2567,
+    "segmentos_efeito_sem_padrao_de_data_unica": 5556,
+    "segmentos_transicao_ou_ressalva": 2568,
     "segmentos_segmento_inseguro": 1750,
     "segmentos_data_expressa_revisar_contexto": 648,
     "segmentos_data_expressa_em_artigo": 10,
     "atos_com_data_expressa_em_artigo": 10
   },
   "motivos_sobrepostos": {
-    "outra_clausula_temporal": 18427,
+    "outra_clausula_temporal": 18437,
     "referencia_dou_inconclusiva": 214,
     "revisar_historico_ou_integridade": 5310,
     "datas_divergentes": 21,
@@ -52,7 +52,7 @@
     "outra_clausula_temporal + referencia_dou_inconclusiva + revisar_historico_ou_integridade": 9,
     "outra_clausula_temporal + revisar_historico_ou_integridade": 3149,
     "revisar_historico_ou_integridade": 2134,
-    "outra_clausula_temporal": 15117,
+    "outra_clausula_temporal": 15127,
     "referencia_dou_inconclusiva": 61,
     "referencia_dou_inconclusiva + revisar_historico_ou_integridade": 6,
     "datas_divergentes + revisar_historico_ou_integridade": 3,
@@ -69,24 +69,24 @@
     "revisar_com_evidencia_parcial": 74,
     "fora_do_indice": 0
   },
-  "corte_indice": "2026-12-27",
-  "indexados": 116774,
+  "corte_indice": "2026-12-28",
+  "indexados": 116790,
   "totais": {
-    "redacoes_examinadas": 113343,
-    "sem_sinal_textual": 23130,
-    "atos_com_sinais": 90213,
-    "segmentos_sinalizados": 211784,
+    "redacoes_examinadas": 113359,
+    "sem_sinal_textual": 23131,
+    "atos_com_sinais": 90228,
+    "segmentos_sinalizados": 211839,
     "segmentos_tachados": 8,
     "sem_redacao_segmentada": 3431,
-    "revisar": 20637,
-    "clausula_e_cadastro_coincidentes": 15449
+    "revisar": 20647,
+    "clausula_e_cadastro_coincidentes": 15450
   },
   "sinais_sobrepostos": {
-    "revogacao": 12152,
-    "vigencia": 90978,
-    "prazo": 88469,
-    "efeitos": 35182,
-    "transicao": 10977
+    "revogacao": 12157,
+    "vigencia": 90994,
+    "prazo": 88505,
+    "efeitos": 35185,
+    "transicao": 10978
   },
   "alcance": "Conferência de cláusulas expressas de entrada na publicação com a ficha, o índice e a referência bibliográfica do SIJUT. Não confere o fac-símile nem determina aplicabilidade. Datas mencionadas são comparadas à publicação, sem inferir destinatário, ocorrência de condições ou início dos efeitos do ato inteiro. Triagem por expressões. Artigo indicativo pode pertencer a citação. Conferir fonte, contexto, anexos, alterações e trechos tachados. Não determina vigência."
 }
