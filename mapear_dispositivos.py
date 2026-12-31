@@ -227,6 +227,7 @@ def main():
     if len(datas) != base_datas["datas"]:
         raise ValueError("Segmentos ausentes ou duplicados na revisão")
     ligados = set()
+    diferencas = []
     controle = Counter()
     leituras, marcas = Counter(), Counter()
     pares = json.loads(Path("auditoria/efeitos/pares-sijut-151.json").read_bytes())["pares"]
@@ -293,11 +294,17 @@ def main():
                         if not r:
                             controle["novos"] += 1
                             continue
-                        if (r["sha256"] != sha or r["sha256_segmento"] != seg["sha256_texto_integra"]
-                            or r["segmento"] != seg["id_segmento"] or r["efeito"] != seg["data_mencionada"]
-                            or r["segmento_vigencia"] != check["id_segmento"] or r["publicacao"] != doc["dataPublicacao"]
-                            or r["inicio_cadastral"] != check["inicio_cadastral"]
-                            or sorted(r["ressalvas"]) != sorted(set(check["motivos"]) - {"outra_clausula_temporal"})):
+                        atuais = dict(sha256=sha, sha256_segmento=seg["sha256_texto_integra"],
+                            segmento=seg["id_segmento"], efeito=seg["data_mencionada"],
+                            segmento_vigencia=check["id_segmento"], publicacao=doc["dataPublicacao"],
+                            inicio_cadastral=check["inicio_cadastral"],
+                            ressalvas=sorted(set(check["motivos"]) - {"outra_clausula_temporal"}))
+                        campos = {k:[r[k],v] for k,v in atuais.items()
+                                  if (sorted(r[k]) if k=="ressalvas" else r[k]) != v}
+                        if campos:
+                            diferencas.append(dict(id=int(ident),posicao=seg["posicao"],
+                                fonte=row.get("urlVisualizacao"),campos=campos,
+                                segmento_inalterado=r["sha256_segmento"]==atuais["sha256_segmento"]))
                             controle["divergentes"] += 1
                             continue
                         ligados.add(chave)
@@ -324,6 +331,12 @@ def main():
     controle.update(vinculados=len(ligados), sem_vinculo_na_base=len(datas)-len(ligados))
     if sum(leituras.values()) != detalhe["segmentos_efeito_sem_padrao_de_data_unica"]:
         raise ValueError("Faltam segmentos na classificação")
+    (OUT/"confronto-datas.json").write_text(json.dumps(dict(
+        criterio="Pares anterior e atual. Mesmo segmento não basta para validar efeito do ato.",
+        campos=Counter(k for item in diferencas for k in item["campos"]),
+        divergencias=diferencas,
+        sem_correspondencia=sorted(set(datas)-ligados-{(x["id"],x["posicao"]) for x in diferencas})),
+        ensure_ascii=False,indent=2)+"\n",encoding="utf8")
     report = dict(efeitos_por_tipo=leituras,alertas_sobrepostos=marcas,revisao_datas=controle, analise_adicional=detalhe, motivos_sobrepostos=motivos, grupos_exclusivos=grupos,
                   refis_revisoes_parciais=cruzamento,
                   corte_indice=index["consulta"], indexados=len(seen), totais=totals,

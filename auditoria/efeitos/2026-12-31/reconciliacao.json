@@ -1828,7 +1828,13 @@
    "sha256_extracao": "a7993ef93185c9c28e8a1171a207328fb1415b082ef57d0385e0e42913a5c6b4",
    "arquivo": "auditoria/efeitos/2026-12-31/ato-conjunto-30.txt",
    "disponibilizacao_cgibs": "2026-12-31",
-   "dou": "pendente de confirmação"
+   "dou": "30/12/2026, edição 245-E, seção 1 extra E, página 6",
+   "url_dou": "https://www.in.gov.br/en/web/dou/-/ato-conjunto-rfb/cgibs-n-30-de-30-de-dezembro-de-2026-753415551",
+   "sha256_html_dou": "8c97825dde22d8f102b0cefaeff24b22b4bb8eb1cfc92a3c4b630921e21a634e",
+   "sha256_alfanumerico_comum": "66c6f5232e587ddb1c7a63ed6eec387bbd5bb6ad85d0511b13ed22bfd01788a0",
+   "confronto": "DOU e PDF CGIBS coincidem do título ao final usando NFKD, minúsculas, a-z e 0-9, sem paginação e rótulos de assinatura digital. 9 artigos. HTML integral pode mudar por elementos do portal.",
+   "vigencia_documentada": "2026-12-31",
+   "criterio": "Último requisito observado: disponibilização CGIBS em 31/12 após DOU de 30/12. Preservar eventuais evidências de publicação anterior."
   },
   {
    "numero": 31,
@@ -1837,7 +1843,13 @@
    "sha256_extracao": "b91bf83ac39fbe06373785e873754eb2fc14ce4d3687e8a0819dee7dd4601cc6",
    "arquivo": "auditoria/efeitos/2026-12-31/ato-conjunto-31.txt",
    "disponibilizacao_cgibs": "2026-12-31",
-   "dou": "pendente de confirmação"
+   "dou": "30/12/2026, edição 245-E, seção 1 extra E, página 6",
+   "url_dou": "https://www.in.gov.br/en/web/dou/-/ato-conjunto-rfb/cgibs-n-31-de-30-de-dezembro-de-2026-753415635",
+   "sha256_html_dou": "d58cf66141bec9904b8b3f68077b0ae2abf97d5d9ff8764f790d2314fd670e38",
+   "sha256_alfanumerico_comum": "0638f30cbbd6f8f72e4de2580325d78a3e9348601420dab91819b49192936c52",
+   "confronto": "DOU e PDF CGIBS coincidem do título ao final usando NFKD, minúsculas, a-z e 0-9, sem paginação e rótulos de assinatura digital. 10 artigos. As 27 linhas do Anexo Único coincidem inclusive nas vírgulas decimais. HTML integral pode mudar por elementos do portal.",
+   "vigencia_documentada": "2026-12-31",
+   "criterio": "Último requisito observado: disponibilização CGIBS em 31/12 após DOU de 30/12. Preservar eventuais evidências de publicação anterior."
   }
  ],
  "fonte_cgibs": "https://www.cgibs.gov.br/atos-conjuntos",
@@ -1845,8 +1857,8 @@
  "efeitos": {
   "28": "Ato 5 (152862), prorrogação até 28/02/2027 condicionada aos efeitos do acordo nas ADIs 8053 e 8071.",
   "29": "Art. 8º, efeitos para fatos geradores de 2027.",
-  "30": "Pendente DOU (art. 9º). Art. 2º substitui 31/12/26 e 01/01/27 por 28/02 e 01/03/27 nos Atos 11, 21, 22 e 23. Art. 3º excepciona art. 8º I a e §1º do Ato 11. Art. 4º operações imobiliárias de 01/09/26 a 28/02/27. Arts. 5º e 6º preservam obrigações acessórias com ressalva para CNPJ de pessoa física em 01/03/27. Art. 7º verificar Decreto 12955 art. 465 e Resolução CGIBS 6 art. 466. Art. 8º depende da continuidade dos efeitos do acordo nas ADIs 8053 e 8071.",
-  "31": "Pendente DOU. Art. 10 prevê efeitos para fatos geradores desde 01/01/2027, observar parágrafo único e fatores do anexo único.",
+  "30": "Art. 9º, dupla publicação documentada. Art. 2º substitui 31/12/26 e 01/01/27 por 28/02 e 01/03/27 nos Atos 11, 21, 22 e 23. Art. 3º excepciona art. 8º I a e §1º do Ato 11. Art. 4º operações imobiliárias de 01/09/26 a 28/02/27. Arts. 5º e 6º preservam obrigações acessórias com ressalva para CNPJ de pessoa física em 01/03/27. Art. 7º verificar Decreto 12955 art. 465 e Resolução CGIBS 6 art. 466. Art. 8º depende da continuidade dos efeitos do acordo nas ADIs 8053 e 8071.",
+  "31": "Art. 10, dupla publicação documentada. Efeitos para fatos geradores desde 01/01/2027. Parágrafo único: no IBS, base de cálculo a partir da vigência das alíquotas específicas sobre combustíveis. Até então, quantidades usadas no cálculo de 2027 e 2028. Art. 9º remete aos fatores do Anexo Único.",
   "CGSN 200 (155520)": "DOU 29/12 extra B pp. 19-20. Art. 2º vigência na publicação. Art. 1º suspende de 01/01 a 28/02/2027 a eficácia dos dispositivos de alteração dos regimes em decorrência da cobrança do IBS/CBS nas Resoluções 186, 190, 196 e 199 e respectivos efeitos revogatórios. Preserva sistemática de 31/12/2026. Conferir parágrafos para aplicação individual.",
   "RFB 776 (155558)": "Conferir data de 30/12 do art. 11 frente à publicação informada de 31/12 e anexos. Pendente."
  }
