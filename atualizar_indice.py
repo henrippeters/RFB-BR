@@ -90,7 +90,7 @@ def main():
     with ThreadPoolExecutor(3) as pool:
         for ids in pool.map(collect, periods):
             seen.update(ids)
-    report = dict(consulta=TODAY.isoformat(), registros_unicos=len(seen), total_consulta=total,
+    report = dict(consulta=TODAY.isoformat(), periodo="tarde" if datetime.datetime.now().hour >= 12 else "manha", registros_unicos=len(seen), total_consulta=total,
                   diferenca=total-len(seen), api=API, criterio="Atos publicos do sistema por data de publicacao")
     (ROOT / "cobertura.json").write_text(json.dumps(report, indent=2), encoding="utf-8")
     print(report)
