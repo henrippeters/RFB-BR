@@ -1,0 +1,405 @@
+{
+  "criterio": "Pares anterior e atual. Mesmo segmento não basta para validar efeito do ato.",
+  "campos": {
+    "sha256": 33
+  },
+  "divergencias": [
+    {
+      "id": 133386,
+      "posicao": 2,
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/133386",
+      "campos": {
+        "sha256": [
+          "bbcfc863e4628e91827ad58fe10b167496a410c3f48a762b099ffb0e9a86a65b",
+          "1b674cfeea13c589c8309df38eb243fcc795d585472ba3a23a7b4fa8018dacda"
+        ]
+      },
+      "segmento_inalterado": true
+    },
+    {
+      "id": 133842,
+      "posicao": 2,
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/133842",
+      "campos": {
+        "sha256": [
+          "896a4ec520bf871aa3c5a3b57ec6882586064a67054b18067e2388021ae97c39",
+          "d2d2a887c077c8a355383bcf7a161114a95d584589b337d806adb1c371e897ca"
+        ]
+      },
+      "segmento_inalterado": true
+    },
+    {
+      "id": 134838,
+      "posicao": 2,
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/134838",
+      "campos": {
+        "sha256": [
+          "539e3a3ee01da2a974f81f1b37fabbe05fe656a0b1e4c7b78e955784af6f79d1",
+          "cfc20c03036eeeed62cb447b8822b53a672d50e4d8cb519697cbaf7893c65612"
+        ]
+      },
+      "segmento_inalterado": true
+    },
+    {
+      "id": 135200,
+      "posicao": 2,
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/135200",
+      "campos": {
+        "sha256": [
+          "62f35f8f61e5560ca3c26b75db7e7481eec9c472d9f8be694763ee4d9a1921b3",
+          "20e384438189dd196860c54fa4e48102964287d85321681bdca812de6769f02d"
+        ]
+      },
+      "segmento_inalterado": true
+    },
+    {
+      "id": 135318,
+      "posicao": 2,
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/135318",
+      "campos": {
+        "sha256": [
+          "c5c31c8a09c8c5806521d886372d5a01cc8db44e181c1d2eddcaab3be060efcb",
+          "587715eb4bfee7a3ada3c2e45dba6702eaba4418c964a5ebb51f009068592f19"
+        ]
+      },
+      "segmento_inalterado": true
+    },
+    {
+      "id": 135574,
+      "posicao": 2,
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/135574",
+      "campos": {
+        "sha256": [
+          "6f8abf3a412b7baed60549b6184c3c92dbdef371cad88300a6f73e3b37c11d4c",
+          "f0bd93f36a6ea71299731c6206d748aa5fdd6d4d4f9b78a6b22da602904713a1"
+        ]
+      },
+      "segmento_inalterado": true
+    },
+    {
+      "id": 135643,
+      "posicao": 2,
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/135643",
+      "campos": {
+        "sha256": [
+          "36c6c5737c6e042fb11bed40e73d0c3e34d14d58a701d3fd38cc85e1e803a42a",
+          "bb2cd7970ed4521cb1dcfec86fe07162808dc90a30b19fe5cd9c0ad1a26c7f02"
+        ]
+      },
+      "segmento_inalterado": true
+    },
+    {
+      "id": 136591,
+      "posicao": 2,
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/136591",
+      "campos": {
+        "sha256": [
+          "3b3b2cae678e74e9466bbbc870b506b12d2974728874c45a4caf25ffb5c60e1f",
+          "d638945392a52418f967959e1b8540b154e1c1760f92ac02256f603700a38b9f"
+        ]
+      },
+      "segmento_inalterado": true
+    },
+    {
+      "id": 137176,
+      "posicao": 2,
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/137176",
+      "campos": {
+        "sha256": [
+          "7414cb11d78f2973c2ee5b0b4cd3afadcc41d7216b5b71089cc89e45cc797e63",
+          "095b85b28012b975d2b63f99380ed625cdddb44fce757b1cbc023f04162b5ba0"
+        ]
+      },
+      "segmento_inalterado": true
+    },
+    {
+      "id": 137177,
+      "posicao": 2,
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/137177",
+      "campos": {
+        "sha256": [
+          "1aecb0cbf4f72744b0f24fac4c9ad9c47d8e8a14cb2ee3bb448ce2b70e426061",
+          "92e5015ccd1d075916063db953480a784aea1a36323e71c12501f67b7c80c20c"
+        ]
+      },
+      "segmento_inalterado": true
+    },
+    {
+      "id": 137971,
+      "posicao": 2,
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/137971",
+      "campos": {
+        "sha256": [
+          "c40db03221bae5402fd79b6398d23ac4383bbd0973b464d1d1b6b5cf73ae7c12",
+          "4406c05d1f4ea43a85b0bf942ff22e358fd9459d5b199cf7c4178a1a1a3bf215"
+        ]
+      },
+      "segmento_inalterado": true
+    },
+    {
+      "id": 138098,
+      "posicao": 2,
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/138098",
+      "campos": {
+        "sha256": [
+          "4c4a5d60c99d77ef60d8c12d9e0691a8614b33ce33a53fd94e04376de52a73ca",
+          "3e7a101de1cf91ed44994dc20974ed99419e4a860935e6ebdfe679b260c670db"
+        ]
+      },
+      "segmento_inalterado": true
+    },
+    {
+      "id": 139130,
+      "posicao": 2,
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/139130",
+      "campos": {
+        "sha256": [
+          "505c8e182081a824ae4687964c407965e43736a89aa09577f9681165bb4f6479",
+          "71f6456c90e55b3edd106d8404e49a6185d1c3c8203583b321193d7b2384b3a3"
+        ]
+      },
+      "segmento_inalterado": true
+    },
+    {
+      "id": 139461,
+      "posicao": 2,
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/139461",
+      "campos": {
+        "sha256": [
+          "3f17d73fbf99abc25a791ff37f241690b872645dfb31a059f5d2091f71b71601",
+          "98199d791b22b750d0b5cbd77f7b454291887a07d1228dd85f69a18cf95753b2"
+        ]
+      },
+      "segmento_inalterado": true
+    },
+    {
+      "id": 141417,
+      "posicao": 2,
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/141417",
+      "campos": {
+        "sha256": [
+          "b0ff816c016445e6fd1f133633fd84a93814d31a020148f9bbf910f9e6e2d6de",
+          "3fd242b23a8ee9e659cd55f9e24d76cef6a60c75e0bd5eb5236dd14bd29ee44f"
+        ]
+      },
+      "segmento_inalterado": true
+    },
+    {
+      "id": 141535,
+      "posicao": 2,
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/141535",
+      "campos": {
+        "sha256": [
+          "d79d2a86f0ed0313c3311c5c0392106de2a504fd0a63ddc3454c5299b28ce969",
+          "e486f31bd98d602ecdbf46b5aff42f344857ae21d9463395a8b73089e8f9e5d6"
+        ]
+      },
+      "segmento_inalterado": true
+    },
+    {
+      "id": 141775,
+      "posicao": 2,
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/141775",
+      "campos": {
+        "sha256": [
+          "a481543aa95a219d174a9eb4cc56ed75e5e14ffde71e2e9de8224db026f2ee2f",
+          "feb5889ead27dc6292a4e543e6d2ef072a0c9a58971e402d3925874512d67a3b"
+        ]
+      },
+      "segmento_inalterado": true
+    },
+    {
+      "id": 141778,
+      "posicao": 2,
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/141778",
+      "campos": {
+        "sha256": [
+          "8bc9440d36637b4ed367c5ed1be672d471ae43e6e19a3759726f38d9a816a38e",
+          "e82eb94876171f8c54bdfb40564610afacd4036c7ba6b8cab7520972a4ab9b7c"
+        ]
+      },
+      "segmento_inalterado": true
+    },
+    {
+      "id": 141834,
+      "posicao": 2,
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/141834",
+      "campos": {
+        "sha256": [
+          "2b79eb13fbb144184827620359b897f3848db53aaffaa1789a8b658848e9b438",
+          "66f2962bf676675b0132cbd5058fdb9202653726c1cc5f57488ae59d9f43112f"
+        ]
+      },
+      "segmento_inalterado": true
+    },
+    {
+      "id": 142013,
+      "posicao": 2,
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/142013",
+      "campos": {
+        "sha256": [
+          "8437aec0518752a3e20893b26ffaa15ab83add04909c09f804e1a0757a65f461",
+          "f7792a2d20d235449b64d4db9eaa0090f38aed3b3d281de88dcbf766a1ba3d18"
+        ]
+      },
+      "segmento_inalterado": true
+    },
+    {
+      "id": 142356,
+      "posicao": 2,
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/142356",
+      "campos": {
+        "sha256": [
+          "0012d1a9ee28a4eafc9cb32f161fdec99c0d60a71fa932e5e25a0e9a1489cb89",
+          "21c024ee49fecce04abf304f36e5a301b008f5187134038b861ea520847d4318"
+        ]
+      },
+      "segmento_inalterado": true
+    },
+    {
+      "id": 143939,
+      "posicao": 2,
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/143939",
+      "campos": {
+        "sha256": [
+          "c3d78f087251afcc21bdd9fe09fcba9e50d36cd36c95548a23ef9c57624ef6a3",
+          "e82a61cedc31ce0cbc8847c1e553e1a3f91e20343c1dd986eef0c89fdadb3316"
+        ]
+      },
+      "segmento_inalterado": true
+    },
+    {
+      "id": 144494,
+      "posicao": 2,
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/144494",
+      "campos": {
+        "sha256": [
+          "ef679c76ba0dd1d7e5f3b2e2408fb91b45e8d1d87e74cc96a62b8a9b2fcfed44",
+          "2b36eb462327d156291974cdcb105624df15c799111b6bc1266d47f9bee60418"
+        ]
+      },
+      "segmento_inalterado": true
+    },
+    {
+      "id": 146785,
+      "posicao": 2,
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/146785",
+      "campos": {
+        "sha256": [
+          "9e616404c9179347cdfcdc3ecac25fc995aa9584177a14543067e4bcd017f23a",
+          "695d7532f195c32646555cf815ed790697d08038971536a3e1f91887eff134e2"
+        ]
+      },
+      "segmento_inalterado": true
+    },
+    {
+      "id": 147745,
+      "posicao": 2,
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/147745",
+      "campos": {
+        "sha256": [
+          "9c96e609120dcb529efe20ed3e9fae118d152182dc248826dd5c7ee7e007f5ce",
+          "68c0a3c9c376fd418d6ce6fca837f523831c33d9a06f95f012e772b2c65013e7"
+        ]
+      },
+      "segmento_inalterado": true
+    },
+    {
+      "id": 147750,
+      "posicao": 2,
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/147750",
+      "campos": {
+        "sha256": [
+          "014d774ea204ed958405aeae80c4829782ec5e493d2bb8088d481eb3683348bd",
+          "d06ef2d1502bf28ede2051cad3214a7388820ec3abe7a59b20d7f41df2d16798"
+        ]
+      },
+      "segmento_inalterado": true
+    },
+    {
+      "id": 149870,
+      "posicao": 2,
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/149870",
+      "campos": {
+        "sha256": [
+          "5c4bf7c2561140867bbb7658b9b1389cc4eecec63d42255b6e86f6014290755f",
+          "69e7ae836311a8ed20b3698cadea5b3fe0e62fa398249ecb7a295aa0e18e8242"
+        ]
+      },
+      "segmento_inalterado": true
+    },
+    {
+      "id": 150490,
+      "posicao": 2,
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/150490",
+      "campos": {
+        "sha256": [
+          "eec0d8fedccefd7ad5a97a3630c146676f40ff8aab0225c5460434321d92b56a",
+          "7519afe8464f4906eb60d63d756014f21a995698173aa588c2fa453672e0f619"
+        ]
+      },
+      "segmento_inalterado": true
+    },
+    {
+      "id": 150491,
+      "posicao": 2,
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/150491",
+      "campos": {
+        "sha256": [
+          "0ba3804ab8a404ec4d51add21506fca9a4895494b759a444d2928cc6a15caaae",
+          "da0aa4e0fa8b980953ab5029e73d047864943a8accc808c4e57ba99930c52936"
+        ]
+      },
+      "segmento_inalterado": true
+    },
+    {
+      "id": 151616,
+      "posicao": 2,
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/151616",
+      "campos": {
+        "sha256": [
+          "5f6e96678d5f37104d43b34f0b1501fee2dbb8b1c61b8a261d53eea6ca73bd9e",
+          "691e9fe8ea86d2643f67814e6fd63cb15d752acdad051197887979709b983dd8"
+        ]
+      },
+      "segmento_inalterado": true
+    },
+    {
+      "id": 152027,
+      "posicao": 2,
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/152027",
+      "campos": {
+        "sha256": [
+          "965fda7381fce0be76a4fcdfdd15b96c1c8378cc60dce5f38ffd613f9542086c",
+          "d4beafcaab73634d5b42a708628b2fd176404740b164b0a9b085ac1cf543120f"
+        ]
+      },
+      "segmento_inalterado": true
+    },
+    {
+      "id": 152871,
+      "posicao": 2,
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/152871",
+      "campos": {
+        "sha256": [
+          "338eaef10766b29750836faf77998587fc0c38747ccd0e6256b870ce9582524e",
+          "f27626ca5bbdd73f8675f2151cb9674dbf0aa95ffa4aa27a2d1c41be855f6b58"
+        ]
+      },
+      "segmento_inalterado": true
+    },
+    {
+      "id": 153308,
+      "posicao": 2,
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/153308",
+      "campos": {
+        "sha256": [
+          "21b066a0b3adbb402b2deecf7709ed279e850f1bddabb8a64a53c0086dcc3d7b",
+          "605d3e28c56d00725507134c81c98890fcbb3dcfcf5660b0263badc1958bdcdf"
+        ]
+      },
+      "segmento_inalterado": true
+    }
+  ],
+  "sem_correspondencia": []
+}
