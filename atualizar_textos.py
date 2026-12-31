@@ -133,7 +133,7 @@ def revisar_lote(rows, state, report):
         if key not in rows:
             continue
         meta = state.get(key, {})
-        if meta.get("revisao_documental") == report["consulta"]:
+        if (meta.get("revisao_documental") or "") >= report["consulta"]:
             continue
         if proof.get("campos_distintos") and meta.get("sha256") == proof["sha256_acervo"]:
             priority[key] = proof
@@ -173,9 +173,15 @@ def main():
             rows[str(row["idAto"])] = row
     if not rows:
         raise SystemExit("Indice ausente")
-    report_path = ROOT / "auditoria/efeitos/2026-12-24/reconciliacao.json"
-    report = json.loads(report_path.read_bytes()) if report_path.exists() else {}
-    priority_docs = revisar_lote(rows, state, report)
+    priority_docs = {}
+    review_dates = {}
+    for report_path in sorted((ROOT / "auditoria/efeitos").glob("*/reconciliacao.json")):
+        report = json.loads(report_path.read_bytes())
+        if not report.get("consulta") or not isinstance(report.get("atos"), list):
+            continue
+        batch = revisar_lote(rows, state, report)
+        priority_docs.update(batch)
+        review_dates.update(dict.fromkeys(batch, report["consulta"]))
     def priority(key):
         meta = state.get(key, {})
         row = rows[key]
@@ -190,7 +196,7 @@ def main():
             extra = anexos_conferidos(rows[key], priority_docs.get(key, {}))
             record = collect(rows[key], state.get(key, {}))
             if key in priority_docs:
-                record["revisao_documental"] = report["consulta"]
+                record["revisao_documental"] = review_dates[key]
                 if extra:
                     record["pdfs_complementares"] = extra
             return record, None

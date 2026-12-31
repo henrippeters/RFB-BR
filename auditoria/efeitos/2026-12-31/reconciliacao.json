@@ -1,0 +1,1853 @@
+{
+ "consulta": "2026-12-31",
+ "janela": [
+  "2026-12-23",
+  "2026-12-31"
+ ],
+ "registros_sijut": 244,
+ "metodo": "Redação comparada por segmentos após remover marcação e uniformizar espaços. Hash de anexo apenas quando há Base64 no JSON. Páginas do DOU consultadas por código, com busca alfanumérica. Trechos temporais são localizadores. Conferir exceções antes de aplicar.",
+ "atos": [
+  {
+   "id": 125781,
+   "ato": "Ato Declaratório Executivo DRF/MCR nº 74, de 24/08/2022",
+   "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/125781/visao/vigente",
+   "sha256": "93c53318c0e76248bc05c9a04278c8179ecc3fc417e46868d12e61a1c3d395dc",
+   "publicacao": "Publicado(a) no DOU de 30/08/2022, seção 1, página 80",
+   "inicio_cadastral": "2022-08-30",
+   "anexos_id_hash_base64": [
+    [
+     66467,
+     "5c61ed9b120bc5d38ea5ff6ded06cb440484d6cb104e3bbcdc0dfe4939d23497"
+    ]
+   ],
+   "segmentos": 9,
+   "sha256_local": "a77a6019897166d5776195bcf11a038dc5baab85ae3309bedb0c8510c5f71aae",
+   "corpo_igual": true,
+   "anexos_iguais": true,
+   "vinculos": [
+    [
+     155534,
+     "[Revogado(a) pelo(a) Ato Declaratório Executivo DRF/SOR nº 1931, de 29 de dezembro de 2026]",
+     "30/12/2026"
+    ]
+   ],
+   "campos_distintos": [
+    "ancorasNoAto",
+    "epigrafe",
+    "outrosSegmentos",
+    "vigente"
+   ],
+   "sha256_acervo": "a77a6019897166d5776195bcf11a038dc5baab85ae3309bedb0c8510c5f71aae",
+   "alfanumerico_igual": true,
+   "referencias_virada": []
+  },
+  {
+   "id": 139926,
+   "ato": "Ato Declaratório Executivo SRRF08 nº 50, de 12/08/2024",
+   "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/139926/visao/vigente",
+   "sha256": "6ee00d05668af650e45b1a7c847465a5cf4ad233a6b23ef56d1c7c5ce5b9daeb",
+   "publicacao": "Publicado(a) no DOU de 19/08/2024, seção 1, página 76",
+   "inicio_cadastral": "2024-08-19",
+   "anexos_id_hash_base64": [],
+   "segmentos": 9,
+   "sha256_local": "e833f35e7c49ba4cc12d22e3386e5fab32d82c4d9b0d53cc115ca30da496ec2e",
+   "corpo_igual": true,
+   "anexos_iguais": true,
+   "vinculos": [
+    [
+     155530,
+     "[Revogado(a) pelo(a) Ato Declaratório Executivo SRRF08 nº 79, de 28 de dezembro de 2026]",
+     "30/12/2026"
+    ]
+   ],
+   "campos_distintos": [
+    "ancorasNoAto",
+    "epigrafe",
+    "outrosSegmentos",
+    "vigente"
+   ],
+   "sha256_acervo": "e833f35e7c49ba4cc12d22e3386e5fab32d82c4d9b0d53cc115ca30da496ec2e",
+   "alfanumerico_igual": true,
+   "referencias_virada": []
+  },
+  {
+   "id": 140140,
+   "ato": "Ato Declaratório Executivo SRRF08 nº 50, de 12/08/2024",
+   "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/140140/visao/vigente",
+   "sha256": "667d81ac492dce12353e5ac646b1df3a5fe307fe125d74d9fc37804942bbf217",
+   "publicacao": "Publicado(a) no DOU de 27/08/2024, seção 1, página 44",
+   "inicio_cadastral": "2024-08-27",
+   "anexos_id_hash_base64": [],
+   "segmentos": 3,
+   "sha256_local": "f3839597f238666baf5647eba98a84f3daa29236c71672cdf69ce9889426b6a0",
+   "corpo_igual": true,
+   "anexos_iguais": true,
+   "vinculos": [
+    [
+     155530,
+     "[Revogado(a) pelo(a) Ato Declaratório Executivo SRRF08 nº 79, de 28 de dezembro de 2026]",
+     "30/12/2026"
+    ]
+   ],
+   "campos_distintos": [
+    "ancorasNoAto",
+    "epigrafe",
+    "outrosSegmentos",
+    "vigente"
+   ],
+   "sha256_acervo": "f3839597f238666baf5647eba98a84f3daa29236c71672cdf69ce9889426b6a0",
+   "alfanumerico_igual": true,
+   "referencias_virada": []
+  },
+  {
+   "id": 146453,
+   "ato": "Ato Declaratório Executivo DRF/SOR nº 1163, de 16/09/2025",
+   "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/146453/visao/vigente",
+   "sha256": "21d5aa8b1a2c1e9a2cb6ddf36c86bfe7512888c6f4f90c6fa68035924ae1bed3",
+   "publicacao": "Publicado(a) no DOU de 17/09/2025, seção 1, página 50",
+   "inicio_cadastral": "2025-09-17",
+   "anexos_id_hash_base64": [],
+   "segmentos": 7,
+   "sha256_local": "02e1103d3c3378be939700a5159ba8a2ef607b49762bc38c6f4f6c08e1463dee",
+   "corpo_igual": true,
+   "anexos_iguais": true,
+   "vinculos": [
+    [
+     155536,
+     "[Revogado(a) pelo(a) Ato Declaratório Executivo DRF/SOR nº 1923, de 29 de dezembro de 2026]",
+     "30/12/2026"
+    ]
+   ],
+   "campos_distintos": [
+    "ancorasNoAto",
+    "epigrafe",
+    "outrosSegmentos",
+    "vigente"
+   ],
+   "sha256_acervo": "02e1103d3c3378be939700a5159ba8a2ef607b49762bc38c6f4f6c08e1463dee",
+   "alfanumerico_igual": true,
+   "referencias_virada": []
+  },
+  {
+   "id": 146458,
+   "ato": "Ato Declaratório Executivo DRF/SOR nº 1164, de 16/09/2025",
+   "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/146458/visao/vigente",
+   "sha256": "7bdc4ee1df452aa966c7962b222969f592d826d28448e66aa39d4fdc2a37286d",
+   "publicacao": "Publicado(a) no DOU de 17/09/2025, seção 1, página 50",
+   "inicio_cadastral": "2025-09-17",
+   "anexos_id_hash_base64": [],
+   "segmentos": 7,
+   "sha256_local": "e44247fb2350c444e500fe3e0959a50d7241bef5ea02a523f5afa9a2e5f736d3",
+   "corpo_igual": true,
+   "anexos_iguais": true,
+   "vinculos": [
+    [
+     155538,
+     "[Revogado(a) pelo(a) Ato Declaratório Executivo DRF/SOR nº 1925, de 29 de dezembro de 2026]",
+     "30/12/2026"
+    ]
+   ],
+   "campos_distintos": [
+    "ancorasNoAto",
+    "epigrafe",
+    "outrosSegmentos",
+    "vigente"
+   ],
+   "sha256_acervo": "e44247fb2350c444e500fe3e0959a50d7241bef5ea02a523f5afa9a2e5f736d3",
+   "alfanumerico_igual": true,
+   "referencias_virada": []
+  },
+  {
+   "id": 146461,
+   "ato": "Ato Declaratório Executivo DRF/SOR nº 1162, de 16/09/2025",
+   "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/146461/visao/vigente",
+   "sha256": "d493e13d4f395caf0ef8f9121e35fef434b1b70f46fcb24c23e7cd1363063f8a",
+   "publicacao": "Publicado(a) no DOU de 17/09/2025, seção 1, página 50",
+   "inicio_cadastral": "2025-09-17",
+   "anexos_id_hash_base64": [],
+   "segmentos": 7,
+   "sha256_local": "773adf581580ca2705dd7dce89ae098a57cfdb85676b0d80dee62a1349e28812",
+   "corpo_igual": true,
+   "anexos_iguais": true,
+   "vinculos": [
+    [
+     155537,
+     "[Revogado(a) pelo(a) Ato Declaratório Executivo DRF/SOR nº 1924, de 29 de dezembro de 2026]",
+     "30/12/2026"
+    ]
+   ],
+   "campos_distintos": [
+    "ancorasNoAto",
+    "epigrafe",
+    "outrosSegmentos",
+    "vigente"
+   ],
+   "sha256_acervo": "773adf581580ca2705dd7dce89ae098a57cfdb85676b0d80dee62a1349e28812",
+   "alfanumerico_igual": true,
+   "referencias_virada": []
+  },
+  {
+   "id": 150653,
+   "ato": "Resolução CGSN nº 186, de 09/04/2026",
+   "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/150653/visao/vigente",
+   "sha256": "78a0d6de2664da087a84069609cc0bd598c7f3da711d942ee5a08f4bce9ddf7f",
+   "publicacao": "Publicado(a) no DOU de 17/04/2026, seção 1, página 63",
+   "inicio_cadastral": "2026-04-17",
+   "anexos_id_hash_base64": [],
+   "segmentos": 26,
+   "sha256_local": "f570c978b7af5733e155df010e46713aaf24c691446ab76a5a2bcde0b10feaf4",
+   "corpo_igual": true,
+   "anexos_iguais": true,
+   "vinculos": [
+    [
+     155520,
+     "[Vide o(a) Resolução CGSN nº 200, de 28 de dezembro de 2026]",
+     "29/12/2026"
+    ]
+   ],
+   "novos_vinculos": [
+    155520
+   ],
+   "campos_distintos": [
+    "ancorasNoAto",
+    "historico"
+   ],
+   "sha256_acervo": "f570c978b7af5733e155df010e46713aaf24c691446ab76a5a2bcde0b10feaf4",
+   "alfanumerico_igual": true,
+   "referencias_virada": [
+    2693771,
+    2693771,
+    2693777,
+    2693777,
+    2693779,
+    2737829,
+    2737830
+   ]
+  },
+  {
+   "id": 152832,
+   "ato": "Resolução CGSN nº 190, de 04/08/2026",
+   "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/152832/visao/vigente",
+   "sha256": "240d53cd0f228eb024b3da71d93ebbdfe87a43e61ad2a584d2e99b6b7a75e91d",
+   "publicacao": "Publicado(a) no DOU de 10/08/2026, seção 1-A, página 1",
+   "inicio_cadastral": "2026-08-10",
+   "anexos_id_hash_base64": [
+    [
+     85769,
+     null
+    ],
+    [
+     85770,
+     null
+    ],
+    [
+     85771,
+     null
+    ],
+    [
+     85775,
+     null
+    ],
+    [
+     85773,
+     null
+    ],
+    [
+     85784,
+     null
+    ]
+   ],
+   "segmentos": 367,
+   "sha256_local": "edef1d8b544426c98d8f7859e5fde66fa6cc746dbc6373e002bb026a3977aeee",
+   "corpo_igual": true,
+   "anexos_iguais": true,
+   "vinculos": [
+    [
+     155520,
+     "[Vide o(a) Resolução CGSN nº 200, de 28 de dezembro de 2026]",
+     "29/12/2026"
+    ]
+   ],
+   "novos_vinculos": [
+    155520
+   ],
+   "campos_distintos": [
+    "ancorasNoAto",
+    "historico"
+   ],
+   "sha256_acervo": "edef1d8b544426c98d8f7859e5fde66fa6cc746dbc6373e002bb026a3977aeee",
+   "alfanumerico_igual": true,
+   "referencias_virada": [
+    2723667,
+    2723670,
+    2723671,
+    2723736,
+    2750688
+   ]
+  },
+  {
+   "id": 152862,
+   "ato": "Ato Conjunto RFB / CGIBS nº 5, de 12/08/2026",
+   "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/152862/visao/vigente",
+   "sha256": "37a44547ccb7cf1cd8aece9604f5c2ed7300a0224e26227c6bacd2d13c9acac1",
+   "publicacao": "Publicado(a) no DOU de 13/08/2026, seção 1-A, página 2",
+   "inicio_cadastral": "2026-08-13",
+   "anexos_id_hash_base64": [],
+   "segmentos": 19,
+   "sha256_local": "f8f4c9947987ba12af62555db44198257d62f571284becf89facebaa2e25dc7e",
+   "corpo_igual": true,
+   "anexos_iguais": true,
+   "novos_vinculos": [],
+   "campos_distintos": [
+    "epigrafe"
+   ],
+   "sha256_acervo": "f8f4c9947987ba12af62555db44198257d62f571284becf89facebaa2e25dc7e",
+   "alfanumerico_igual": true,
+   "referencias_virada": [
+    2724264
+   ]
+  },
+  {
+   "id": 154694,
+   "ato": "Resolução CGSN nº 196, de 16/11/2026",
+   "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/154694/visao/vigente",
+   "sha256": "6a04c486a507da8367979494d53f466e7cc6501d4acd158fcfa5a6fa6e506f92",
+   "publicacao": "Publicado(a) no DOU de 24/11/2026, seção 1, página 38",
+   "inicio_cadastral": "2026-11-24",
+   "anexos_id_hash_base64": [
+    [
+     87477,
+     null
+    ],
+    [
+     87478,
+     null
+    ],
+    [
+     87479,
+     null
+    ],
+    [
+     87480,
+     null
+    ],
+    [
+     87481,
+     null
+    ]
+   ],
+   "segmentos": 163,
+   "sha256_local": "27da222ad9bce989456a01ce72d9613500e905f9e902aa15aedfb16f1edc01e7",
+   "corpo_igual": true,
+   "anexos_iguais": true,
+   "vinculos": [
+    [
+     155520,
+     "[Vide o(a) Resolução CGSN nº 200, de 28 de dezembro de 2026]",
+     "29/12/2026"
+    ]
+   ],
+   "novos_vinculos": [
+    155520
+   ],
+   "campos_distintos": [
+    "ancorasNoAto",
+    "historico"
+   ],
+   "sha256_acervo": "27da222ad9bce989456a01ce72d9613500e905f9e902aa15aedfb16f1edc01e7",
+   "alfanumerico_igual": true,
+   "referencias_virada": [
+    2750276,
+    2750278,
+    2750404,
+    2750424
+   ]
+  },
+  {
+   "id": 155072,
+   "ato": "Ato Conjunto RFB / CGIBS nº 11, de 09/12/2026",
+   "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/155072/visao/vigente",
+   "sha256": "0c0db9f1eae40bf6513ad80de3c71d71b49ef735e002899922bbad63debb1ddc",
+   "publicacao": "Publicado(a) no DOU de 11/12/2026, seção 1, página 117",
+   "inicio_cadastral": "2026-12-11",
+   "anexos_id_hash_base64": [],
+   "segmentos": 80,
+   "sha256_local": "99b490d271323942cf0d2fd31628dad8a394456c37b7d97f258c6f865117807a",
+   "corpo_igual": false,
+   "anexos_iguais": true,
+   "campos_distintos": [
+    "epigrafe",
+    "historico",
+    "outrosSegmentos"
+   ],
+   "sha256_acervo": "99b490d271323942cf0d2fd31628dad8a394456c37b7d97f258c6f865117807a",
+   "alfanumerico_igual": false,
+   "referencias_virada": [
+    2755728,
+    2755729,
+    2755735,
+    2755740,
+    2755741,
+    2755744,
+    2755752,
+    2755761,
+    2755762,
+    2755762,
+    2755765,
+    2755766,
+    2755767,
+    2755779,
+    2755792
+   ]
+  },
+  {
+   "id": 155105,
+   "ato": "Ato Conjunto RFB / CGIBS nº 11, de 09/12/2026",
+   "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/155105/visao/vigente",
+   "sha256": "ccf962955ab23bcec69fb16819242e2b8302edff93527fc970a0adf32506a827",
+   "publicacao": "Publicado(a) no DOU de 14/12/2026, seção 1, página 78",
+   "inicio_cadastral": "2026-12-14",
+   "anexos_id_hash_base64": [],
+   "segmentos": 11,
+   "sha256_local": "40a2e8766de7067fb5ebc0204366080f88a9b699d3d146adb508a46d570354bf",
+   "corpo_igual": true,
+   "anexos_iguais": true,
+   "campos_distintos": [
+    "epigrafe"
+   ],
+   "sha256_acervo": "40a2e8766de7067fb5ebc0204366080f88a9b699d3d146adb508a46d570354bf",
+   "alfanumerico_igual": true,
+   "referencias_virada": []
+  },
+  {
+   "id": 155274,
+   "ato": "Ato Conjunto RFB / CGIBS nº 22, de 18/12/2026",
+   "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/155274/visao/vigente",
+   "sha256": "00e51756989c0e3694bc6fc8f3d3070000db8048e6c779ac3c9ad6e3da368409",
+   "publicacao": "Publicado(a) no DOU de 21/12/2026, seção 1-A, página 2",
+   "inicio_cadastral": "2026-12-21",
+   "anexos_id_hash_base64": [],
+   "segmentos": 34,
+   "sha256_local": "f6d39adc4197e924d292de7314a55eecdb9432de087fdd61ec2db33b69d6b3ba",
+   "corpo_igual": false,
+   "anexos_iguais": true,
+   "campos_distintos": [
+    "dadosPublicacao",
+    "ementas",
+    "epigrafe",
+    "epigrafeCompleta",
+    "epigrafeSimplificada",
+    "epigrafeUrl",
+    "outrosSegmentos"
+   ],
+   "sha256_acervo": "f6d39adc4197e924d292de7314a55eecdb9432de087fdd61ec2db33b69d6b3ba",
+   "alfanumerico_igual": true,
+   "referencias_virada": [
+    2764455
+   ]
+  },
+  {
+   "id": 155277,
+   "ato": "Ato Conjunto RFB / CGIBS nº 23, de 18/12/2026",
+   "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/155277/visao/vigente",
+   "sha256": "8f1c5eeeaffdfc63d6af7f84a09ea706c2dd272911874bbee23462e109704254",
+   "publicacao": "Publicado(a) no DOU de 21/12/2026, seção 1-A, página 3",
+   "inicio_cadastral": "2026-12-21",
+   "anexos_id_hash_base64": [],
+   "segmentos": 10,
+   "sha256_local": "3838be6e11598a977f60eb549990e9e6ee5cdac9052b8c709b85eeae77264d07",
+   "corpo_igual": false,
+   "anexos_iguais": true,
+   "campos_distintos": [
+    "dadosPublicacao",
+    "ementas",
+    "epigrafe",
+    "epigrafeCompleta",
+    "epigrafeSimplificada",
+    "epigrafeUrl",
+    "outrosSegmentos"
+   ],
+   "sha256_acervo": "3838be6e11598a977f60eb549990e9e6ee5cdac9052b8c709b85eeae77264d07",
+   "alfanumerico_igual": true,
+   "referencias_virada": [
+    2764507
+   ]
+  },
+  {
+   "id": 155279,
+   "ato": "Ato Conjunto RFB / CGIBS nº 21, de 18/12/2026",
+   "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/155279/visao/vigente",
+   "sha256": "f6fcded66f3b83d60c997d7b94785cfd868029fb4f1d65ccf9d935b610528a93",
+   "publicacao": "Publicado(a) no DOU de 21/12/2026, seção 1-A, página 1",
+   "inicio_cadastral": "2026-12-21",
+   "anexos_id_hash_base64": [],
+   "segmentos": 55,
+   "sha256_local": "764eea84f8a7bc33dd45d26cf2a62978d803b62e17c2dd44b25467e9af95e16b",
+   "corpo_igual": false,
+   "anexos_iguais": true,
+   "campos_distintos": [
+    "dadosPublicacao",
+    "ementas",
+    "epigrafe",
+    "epigrafeCompleta",
+    "epigrafeSimplificada",
+    "epigrafeUrl",
+    "outrosSegmentos"
+   ],
+   "sha256_acervo": "764eea84f8a7bc33dd45d26cf2a62978d803b62e17c2dd44b25467e9af95e16b",
+   "alfanumerico_igual": true,
+   "referencias_virada": [
+    2764542,
+    2764543
+   ]
+  },
+  {
+   "id": 155314,
+   "ato": "Resolução CGSN nº 199, de 18/12/2026",
+   "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/155314/visao/vigente",
+   "sha256": "8a3e0abf2c4cf4ad374f89aa5b2c7ff06f75c19c0ea400728fab0c9d0a7fdbd4",
+   "publicacao": "Publicado(a) no DOU de 22/12/2026, seção 1-C, página 6",
+   "inicio_cadastral": "2026-12-22",
+   "anexos_id_hash_base64": [
+    [
+     87860,
+     "dc32f7f18c490cd27824fc3f188bcaf6d44c6fdc15c33a92875ea987392d6d87"
+    ],
+    [
+     87878,
+     null
+    ]
+   ],
+   "segmentos": 27,
+   "sha256_local": "2f1fad606ced2276dbd655e81c164096fdbe7c4f7d56dfb2694f687e405324a1",
+   "corpo_igual": true,
+   "anexos_iguais": true,
+   "vinculos": [
+    [
+     155520,
+     "[Vide o(a) Resolução CGSN nº 200, de 28 de dezembro de 2026]",
+     "29/12/2026"
+    ]
+   ],
+   "novos_vinculos": [
+    155520
+   ],
+   "campos_distintos": [
+    "ancorasNoAto",
+    "historico"
+   ],
+   "sha256_acervo": "2f1fad606ced2276dbd655e81c164096fdbe7c4f7d56dfb2694f687e405324a1",
+   "alfanumerico_igual": true,
+   "referencias_virada": [
+    2765021,
+    2765062
+   ]
+  },
+  {
+   "id": 155519,
+   "ato": "Portaria RFB nº 775, de 22/12/2026",
+   "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/155519/visao/vigente",
+   "sha256": "239695bcfc9ae171ccda7b16fe4493569d826414410f982509b759e63727bff2",
+   "publicacao": "Publicado(a) no DOU de 29/12/2026, seção 1-B, página 21",
+   "inicio_cadastral": "2026-12-29",
+   "anexos_id_hash_base64": [
+    [
+     87915,
+     null
+    ],
+    [
+     87916,
+     null
+    ],
+    [
+     87917,
+     null
+    ],
+    [
+     87918,
+     null
+    ]
+   ],
+   "segmentos": 36,
+   "sha256_local": "8665abcd4bcf375f3a036b8499b982d3e5dd1647948481e7f250f28db79f10ac",
+   "corpo_igual": false,
+   "anexos_iguais": false,
+   "campos_distintos": [
+    "dadosPublicacao",
+    "ementas",
+    "epigrafe",
+    "outrosSegmentos",
+    "tiposSegmento"
+   ],
+   "sha256_acervo": "8665abcd4bcf375f3a036b8499b982d3e5dd1647948481e7f250f28db79f10ac",
+   "alfanumerico_igual": false,
+   "temporais": [
+    [
+     2767927,
+     "Art. 10. Esta Portaria entra em vigor na data de sua publicação no Diário Oficial da União."
+    ]
+   ],
+   "paginas": [
+    "dou29_601_21",
+    "dou29_601_22",
+    "dou29_601_23"
+   ],
+   "nao_localizados": []
+  },
+  {
+   "id": 155520,
+   "ato": "Resolução CGSN nº 200, de 28/12/2026",
+   "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/155520/visao/vigente",
+   "sha256": "8cef6b4665ccf74109882b831eaf6af558970067f28fa7c90fb860f1be58034f",
+   "publicacao": "Publicado(a) no DOU de 29/12/2026, seção 1-B, página 19",
+   "inicio_cadastral": "2026-12-29",
+   "anexos_id_hash_base64": [],
+   "segmentos": 18,
+   "sha256_local": "f6cb3aa304483d5b77db2cdaae98b49dde029125ba61e991257357089b9aebe1",
+   "corpo_igual": false,
+   "anexos_iguais": true,
+   "campos_distintos": [
+    "dadosPublicacao",
+    "ementas",
+    "outrosSegmentos"
+   ],
+   "sha256_acervo": "f6cb3aa304483d5b77db2cdaae98b49dde029125ba61e991257357089b9aebe1",
+   "alfanumerico_igual": true,
+   "temporais": [
+    [
+     2767981,
+     "Art. 2º Esta Resolução entra em vigor na data de sua publicação no Diário Oficial da União."
+    ]
+   ],
+   "paginas": [
+    "dou29_601_19",
+    "dou29_601_20",
+    "dou29_601_21"
+   ],
+   "nao_localizados": [
+    2767966
+   ]
+  },
+  {
+   "id": 155521,
+   "ato": "Ato Conjunto RFB / CGIBS nº 29, de 29/12/2026",
+   "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/155521/visao/vigente",
+   "sha256": "0baa0d50c0d1f92c390517d5d1afad780af4ed84c5a359a0406e4d25eed11cf6",
+   "publicacao": "Publicado(a) no DOU de 29/12/2026, seção 1-B, página 20",
+   "inicio_cadastral": "2026-12-29",
+   "anexos_id_hash_base64": [],
+   "segmentos": 39,
+   "sha256_local": "5d861a1d5b29d8e9881e746a13f540629a4d58bab3b6dcd172756c96a7887fe6",
+   "corpo_igual": false,
+   "anexos_iguais": true,
+   "campos_distintos": [
+    "dadosPublicacao",
+    "ementas",
+    "epigrafe",
+    "epigrafeCompleta",
+    "epigrafeSimplificada",
+    "epigrafeUrl",
+    "outrosSegmentos"
+   ],
+   "sha256_acervo": "5d861a1d5b29d8e9881e746a13f540629a4d58bab3b6dcd172756c96a7887fe6",
+   "alfanumerico_igual": true,
+   "temporais": [
+    [
+     2768021,
+     "Art. 8º Este Ato Conjunto entra em vigor na data de sua publicação no Diário Oficial da União e no sítio eletrônico do Comitê Gestor do Imposto sobre Bens e Serviços, produzindo efeitos em relação aos fatos geradores que ocorrerem de 1º de janeiro a 31 de dezembro de 2027."
+    ]
+   ],
+   "paginas": [
+    "dou29_601_20",
+    "dou29_601_21",
+    "dou29_601_22"
+   ],
+   "nao_localizados": []
+  },
+  {
+   "id": 155522,
+   "ato": "Instrução Normativa RFB nº 2357, de 23/12/2026",
+   "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/155522/visao/vigente",
+   "sha256": "fc07c994f80b2855ad4ee56c693cfb84d30f553c28933e0fe44a97edc4fe5f15",
+   "publicacao": "Publicado(a) no DOU de 29/12/2026, seção 1-B, página 22",
+   "inicio_cadastral": "2026-12-29",
+   "anexos_id_hash_base64": [
+    [
+     87921,
+     null
+    ]
+   ],
+   "segmentos": 40,
+   "sha256_local": "a7fa51900908f510c6294ce6e477541fb9a726f63cef7fb65c849b54ef5956f3",
+   "corpo_igual": false,
+   "anexos_iguais": false,
+   "campos_distintos": [
+    "dadosPublicacao",
+    "ementas",
+    "epigrafe",
+    "outrosSegmentos",
+    "tiposSegmento"
+   ],
+   "sha256_acervo": "a7fa51900908f510c6294ce6e477541fb9a726f63cef7fb65c849b54ef5956f3",
+   "alfanumerico_igual": false,
+   "temporais": [
+    [
+     2768063,
+     "Art. 4º Esta Instrução Normativa entra em vigor na data de sua publicação no Diário Oficial da União."
+    ]
+   ],
+   "paginas": [
+    "dou29_601_22",
+    "dou29_601_23"
+   ],
+   "nao_localizados": []
+  },
+  {
+   "id": 155523,
+   "ato": "Ato Declaratório Executivo Cofis nº 21, de 28/12/2026",
+   "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/155523/visao/vigente",
+   "sha256": "7052c150af0496ecde20d1eb8f1801d45f90fdc33b433097a8745120f472c02d",
+   "publicacao": "Publicado(a) no DOU de 29/12/2026, seção 1-B, página 22",
+   "inicio_cadastral": "2026-12-29",
+   "anexos_id_hash_base64": [],
+   "segmentos": 6,
+   "sha256_local": "58c64457667a0121f84a15a4346ae5402e80099cf7827eed126bbf4831536224",
+   "corpo_igual": false,
+   "anexos_iguais": true,
+   "campos_distintos": [
+    "dadosPublicacao",
+    "ementas",
+    "epigrafe",
+    "outrosSegmentos"
+   ],
+   "sha256_acervo": "58c64457667a0121f84a15a4346ae5402e80099cf7827eed126bbf4831536224",
+   "alfanumerico_igual": true,
+   "temporais": [
+    [
+     2768080,
+     "Art. 3° Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União."
+    ]
+   ],
+   "paginas": [
+    "dou29_601_22",
+    "dou29_601_23"
+   ],
+   "nao_localizados": []
+  },
+  {
+   "id": 155524,
+   "ato": "Ato Conjunto RFB / CGIBS nº 28, de 29/12/2026",
+   "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/155524/visao/vigente",
+   "sha256": "15d8d7e445098c027dbfa78299e624e2613f294b903142301da7e5768d951062",
+   "publicacao": "Publicado(a) no DOU de 29/12/2026, seção 1-B, página 20",
+   "inicio_cadastral": "2026-12-29",
+   "anexos_id_hash_base64": [],
+   "segmentos": 6,
+   "sha256_local": "d6e2225c26c3c6532376bb52ca103d4dc220e4630650d85487fb05bfdb6b321d",
+   "corpo_igual": false,
+   "anexos_iguais": true,
+   "campos_distintos": [
+    "dadosPublicacao",
+    "ementas",
+    "epigrafe",
+    "epigrafeCompleta",
+    "epigrafeSimplificada",
+    "epigrafeUrl",
+    "outrosSegmentos"
+   ],
+   "sha256_acervo": "d6e2225c26c3c6532376bb52ca103d4dc220e4630650d85487fb05bfdb6b321d",
+   "alfanumerico_igual": true,
+   "temporais": [
+    [
+     2768086,
+     "Art. 3º Este Ato Conjunto entra em vigor na data de sua publicação no Diário Oficial da União e no sítio eletrônico do Comitê Gestor do Imposto sobre Bens e Serviços - CGIBS."
+    ]
+   ],
+   "paginas": [
+    "dou29_601_20",
+    "dou29_601_21",
+    "dou29_601_22"
+   ],
+   "nao_localizados": []
+  },
+  {
+   "id": 155525,
+   "ato": "Ato Declaratório Executivo SRRF08 nº 75, de 21/12/2026",
+   "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/155525/visao/vigente",
+   "sha256": "f3c3ac21116f285b330e837f6751ce8f5ba28d8be9ada1107f71d1e64e1a1856",
+   "publicacao": "Publicado(a) no DOU de 30/12/2026, seção 1, página 40",
+   "inicio_cadastral": "2026-12-30",
+   "anexos_id_hash_base64": [
+    [
+     87907,
+     "a0e8af83a7bbae5e212190e60b02d8f16b7d19f18ac37f8ea4ebcb1624b7020b"
+    ]
+   ],
+   "segmentos": 10,
+   "sha256_local": "9b6fb721eb290c9dcb58c122766d999ecc1952ac4f9480e04df9a9d1d82e664a",
+   "corpo_igual": false,
+   "anexos_iguais": false,
+   "campos_distintos": [
+    "ementas",
+    "epigrafe",
+    "outrosSegmentos"
+   ],
+   "sha256_acervo": "9b6fb721eb290c9dcb58c122766d999ecc1952ac4f9480e04df9a9d1d82e664a",
+   "alfanumerico_igual": false,
+   "temporais": [
+    [
+     2768100,
+     "Art. 7º. Este ato entra em vigor na data de sua publicação no Diário Oficial da União."
+    ]
+   ],
+   "paginas": [
+    "dou30_515_40",
+    "dou30_515_41",
+    "dou30_515_42"
+   ],
+   "nao_localizados": []
+  },
+  {
+   "id": 155530,
+   "ato": "Ato Declaratório Executivo SRRF08 nº 79, de 28/12/2026",
+   "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/155530/visao/vigente",
+   "sha256": "bd0f966c0eb573fcf06b6ace4cfd1aeee3eba3451cd92670aff731a5d390f108",
+   "publicacao": "Publicado(a) no DOU de 30/12/2026, seção 1, página 43",
+   "inicio_cadastral": "2026-12-30",
+   "anexos_id_hash_base64": [],
+   "segmentos": 9,
+   "sha256_local": "d110c51d63c1c6393d730571045e6a8152af884f2e65c731f72a4b4d043d7103",
+   "corpo_igual": true,
+   "anexos_iguais": true,
+   "campos_distintos": [
+    "epigrafe",
+    "outrosSegmentos"
+   ],
+   "sha256_acervo": "d110c51d63c1c6393d730571045e6a8152af884f2e65c731f72a4b4d043d7103",
+   "alfanumerico_igual": true,
+   "temporais": [
+    [
+     2768146,
+     "Art. 7º. Este ato entra em vigor na data de sua publicação no Diário Oficial da União."
+    ]
+   ],
+   "dou": "fac-símile pendente"
+  },
+  {
+   "id": 155534,
+   "ato": "Ato Declaratório Executivo DRF/SOR nº 1931, de 29/12/2026",
+   "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/155534/visao/vigente",
+   "sha256": "09a2532578a0c00855b0e77d8e7eecd9fdd8b4e1f720c99058b7ff318f02a7a2",
+   "publicacao": "Publicado(a) no DOU de 30/12/2026, seção 1, página 44",
+   "inicio_cadastral": "2026-12-30",
+   "anexos_id_hash_base64": [],
+   "segmentos": 5,
+   "sha256_local": "fcf59eb2aa04800ae6d5b1afcc7ae7e2f0383c4e52a9eb5c1cffd8cc879f090f",
+   "corpo_igual": true,
+   "anexos_iguais": true,
+   "campos_distintos": [
+    "epigrafe",
+    "outrosSegmentos"
+   ],
+   "sha256_acervo": "fcf59eb2aa04800ae6d5b1afcc7ae7e2f0383c4e52a9eb5c1cffd8cc879f090f",
+   "alfanumerico_igual": true,
+   "temporais": [
+    [
+     2768172,
+     "Art. 3º Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União - DOU."
+    ]
+   ],
+   "dou": "fac-símile pendente"
+  },
+  {
+   "id": 155536,
+   "ato": "Ato Declaratório Executivo DRF/SOR nº 1923, de 29/12/2026",
+   "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/155536/visao/vigente",
+   "sha256": "092b060ec69aebe456ebd8649aa0acc12b55c15dd262cc349aa53056a8906864",
+   "publicacao": "Publicado(a) no DOU de 30/12/2026, seção 1, página 43",
+   "inicio_cadastral": "2026-12-30",
+   "anexos_id_hash_base64": [],
+   "segmentos": 5,
+   "sha256_local": "9b4b6f4632393f2f7579cf69bc67721a808f9fa8d52f840691a3432d0a42d047",
+   "corpo_igual": true,
+   "anexos_iguais": true,
+   "campos_distintos": [
+    "epigrafe",
+    "outrosSegmentos"
+   ],
+   "sha256_acervo": "9b4b6f4632393f2f7579cf69bc67721a808f9fa8d52f840691a3432d0a42d047",
+   "alfanumerico_igual": true,
+   "temporais": [
+    [
+     2768183,
+     "Art. 3º Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União - DOU."
+    ]
+   ],
+   "dou": "fac-símile pendente"
+  },
+  {
+   "id": 155537,
+   "ato": "Ato Declaratório Executivo DRF/SOR nº 1924, de 29/12/2026",
+   "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/155537/visao/vigente",
+   "sha256": "4432860aea96658fbfb1f11a1bc2d4e8f40af9845c3b032311cc2f50c65f8145",
+   "publicacao": "Publicado(a) no DOU de 30/12/2026, seção 1, página 43",
+   "inicio_cadastral": "2026-12-30",
+   "anexos_id_hash_base64": [],
+   "segmentos": 5,
+   "sha256_local": "327300bfdb3aeb19d32c53952bfdba3a7bad1e73f3a6f853d9e9489088e04f6e",
+   "corpo_igual": true,
+   "anexos_iguais": true,
+   "campos_distintos": [
+    "epigrafe",
+    "outrosSegmentos"
+   ],
+   "sha256_acervo": "327300bfdb3aeb19d32c53952bfdba3a7bad1e73f3a6f853d9e9489088e04f6e",
+   "alfanumerico_igual": true,
+   "temporais": [
+    [
+     2768189,
+     "Art. 3º Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União - DOU."
+    ]
+   ],
+   "dou": "fac-símile pendente"
+  },
+  {
+   "id": 155538,
+   "ato": "Ato Declaratório Executivo DRF/SOR nº 1925, de 29/12/2026",
+   "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/155538/visao/vigente",
+   "sha256": "2616f029e1b4f3f7312f71ef454773af7325a629d22f92193be14c14f1170e28",
+   "publicacao": "Publicado(a) no DOU de 30/12/2026, seção 1, página 43",
+   "inicio_cadastral": "2026-12-30",
+   "anexos_id_hash_base64": [],
+   "segmentos": 5,
+   "sha256_local": "b056cad61f8f1c5c6e081bed69a1d2585ec87c83b8a3c937d70ee99b4b9e27d8",
+   "corpo_igual": true,
+   "anexos_iguais": true,
+   "campos_distintos": [
+    "epigrafe",
+    "outrosSegmentos"
+   ],
+   "sha256_acervo": "b056cad61f8f1c5c6e081bed69a1d2585ec87c83b8a3c937d70ee99b4b9e27d8",
+   "alfanumerico_igual": true,
+   "temporais": [
+    [
+     2768195,
+     "Art. 3º Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União - DOU."
+    ]
+   ],
+   "dou": "fac-símile pendente"
+  },
+  {
+   "id": 155541,
+   "ato": "Ato Declaratório Executivo SRRF08 nº 77, de 21/12/2026",
+   "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/155541/visao/vigente",
+   "sha256": "bf9e7e7f105b87c59fffe7f8ee06363bc4055c29011be6fc7d82870fda02920a",
+   "publicacao": "Publicado(a) no DOU de 30/12/2026, seção 1, página 42",
+   "inicio_cadastral": "2026-12-30",
+   "anexos_id_hash_base64": [
+    [
+     87905,
+     "e23e39b55b72901efe02e21a17202a4aa8a5350d13375a3b6791d6425efe7868"
+    ]
+   ],
+   "segmentos": 10,
+   "sha256_local": "de01e07edd692ba85212576f494ed4fa668fa78c04528db30568b998087ba7a7",
+   "corpo_igual": false,
+   "anexos_iguais": false,
+   "campos_distintos": [
+    "ementas",
+    "epigrafe",
+    "outrosSegmentos"
+   ],
+   "sha256_acervo": "de01e07edd692ba85212576f494ed4fa668fa78c04528db30568b998087ba7a7",
+   "alfanumerico_igual": false,
+   "temporais": [
+    [
+     2768221,
+     "Art. 7º. Este ato entra em vigor na data de sua publicação no Diário Oficial da União."
+    ]
+   ],
+   "paginas": [
+    "dou30_515_42"
+   ],
+   "nao_localizados": []
+  },
+  {
+   "id": 155542,
+   "ato": "Ato Declaratório Executivo SRRF08 nº 76, de 21/12/2026",
+   "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/155542/visao/vigente",
+   "sha256": "7318af0535611ba83b962bb14c675d63218adf23e55844d858f92256d5142582",
+   "publicacao": "Publicado(a) no DOU de 30/12/2026, seção 1, página 42",
+   "inicio_cadastral": "2026-12-30",
+   "anexos_id_hash_base64": [
+    [
+     87903,
+     "0a0b9a3c45bcd398b35f5f902d5b38de89d00332d750d28b17bddeba64854e78"
+    ]
+   ],
+   "segmentos": 10,
+   "sha256_local": "424928191d918b547a5f1af25fc59f6162e8b9ab4051a9081906d9eaabb43661",
+   "corpo_igual": false,
+   "anexos_iguais": false,
+   "campos_distintos": [
+    "ementas",
+    "epigrafe",
+    "outrosSegmentos"
+   ],
+   "sha256_acervo": "424928191d918b547a5f1af25fc59f6162e8b9ab4051a9081906d9eaabb43661",
+   "alfanumerico_igual": false,
+   "temporais": [
+    [
+     2768232,
+     "Art. 7º. Este ato entra em vigor na data de sua publicação no Diário Oficial da União."
+    ]
+   ],
+   "paginas": [
+    "dou30_515_42"
+   ],
+   "nao_localizados": []
+  },
+  {
+   "id": 155546,
+   "ato": "Portaria RFB nº 780, de 29/12/2026",
+   "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/155546/visao/vigente",
+   "sha256": "bb8a06a57faa5a0cb5a4a3df9b12192530677540f19ab419666bfa12baceb03e",
+   "publicacao": "Publicado(a) no DOU de 30/12/2026, seção 1-C, página 18",
+   "inicio_cadastral": "2026-12-30",
+   "anexos_id_hash_base64": [
+    [
+     87940,
+     "f37b79133fa970151a0deb5239c1efa6c9beb3e8c049902a9726c11347d3da8a"
+    ],
+    [
+     87938,
+     "c51de3ee23bb46b6d096457f035d8f03d36578548a8cdaf2ace91e3bcd574bb8"
+    ]
+   ],
+   "segmentos": 19,
+   "sha256_local": "cdf9f48f700a436bfb6a9d7257cf81a02f5233b6fe4d746c2e1a4022ced157a3",
+   "corpo_igual": false,
+   "anexos_iguais": false,
+   "campos_distintos": [
+    "dadosPublicacao",
+    "ementas",
+    "epigrafe",
+    "outrosSegmentos",
+    "tiposSegmento"
+   ],
+   "sha256_acervo": "cdf9f48f700a436bfb6a9d7257cf81a02f5233b6fe4d746c2e1a4022ced157a3",
+   "alfanumerico_igual": false,
+   "temporais": [
+    [
+     2768648,
+     "Art. 7º Esta Portaria será publicada no Diário Oficial da União e entrará em vigor em 30 de dezembro de 2026."
+    ]
+   ],
+   "dou": "fac-símile pendente"
+  },
+  {
+   "id": 155547,
+   "ato": "Resolução CHAT nº 1, de 28/12/2026",
+   "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/155547/visao/vigente",
+   "sha256": "9a000b8dd529fe17f97af9130f0a985e1615d1ddfeb79b5f681f0c8beda3f650",
+   "publicacao": "Publicado(a) no DOU de 30/12/2026, seção 1-C, página 20",
+   "inicio_cadastral": "2026-12-30",
+   "anexos_id_hash_base64": [],
+   "segmentos": 153,
+   "sha256_local": "21be297454d20e20dab378db2ef1973360780ba34466e192c0719ea37680afd4",
+   "corpo_igual": false,
+   "anexos_iguais": true,
+   "campos_distintos": [
+    "dadosPublicacao",
+    "ementas",
+    "epigrafe",
+    "epigrafeCompleta",
+    "epigrafeSimplificada",
+    "epigrafeUrl",
+    "outrosSegmentos",
+    "tiposSegmento"
+   ],
+   "sha256_acervo": "21be297454d20e20dab378db2ef1973360780ba34466e192c0719ea37680afd4",
+   "alfanumerico_igual": true,
+   "temporais": [
+    [
+     2768682,
+     "Art. 5º Esta Resolução entra em vigor na data de sua publicação no Diário Oficial da União e no sítio eletrônico do CGIBS."
+    ]
+   ],
+   "dou": "fac-símile pendente"
+  },
+  {
+   "id": 155548,
+   "ato": "Instrução Normativa RFB nº 2349, de 10/11/2026",
+   "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/155548/visao/vigente",
+   "sha256": "95a65b1c317a19495bb732ec0113d9860264181b8296e1a64b6ab7a2b1ede69e",
+   "publicacao": "Publicado(a) no DOU de 30/12/2026, seção 1-C, página 20",
+   "inicio_cadastral": "2027-01-01",
+   "anexos_id_hash_base64": [],
+   "segmentos": 8,
+   "sha256_local": "9774d42a84b416acd866f3c66dfee8408d94e220236bbf1cd506abfae78845d5",
+   "corpo_igual": true,
+   "anexos_iguais": true,
+   "campos_distintos": [
+    "dadosPublicacao",
+    "dataVigenciaInicio",
+    "ementas",
+    "epigrafe",
+    "outrosSegmentos"
+   ],
+   "sha256_acervo": "9774d42a84b416acd866f3c66dfee8408d94e220236bbf1cd506abfae78845d5",
+   "alfanumerico_igual": true,
+   "temporais": [
+    [
+     2768816,
+     "Art. 3º Esta Instrução Normativa será publicada no Diário Oficial da União e entrará em vigor em 1º de janeiro de 2027."
+    ]
+   ],
+   "dou": "fac-símile pendente"
+  },
+  {
+   "id": 155549,
+   "ato": "Portaria RFB nº 779, de 29/12/2026",
+   "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/155549/visao/vigente",
+   "sha256": "d6ad0b03ddffd53aa986ff902a38b3b9c5ce608b33f29ede96641ecfe57f478d",
+   "publicacao": "Publicado(a) no DOU de 30/12/2026, seção 1-C, página 17",
+   "inicio_cadastral": "2026-12-30",
+   "anexos_id_hash_base64": [
+    [
+     87935,
+     "17ca4bb80f03daa064b87f1675c85066242f4b0a64279209383ca6e9b7e4b06b"
+    ]
+   ],
+   "segmentos": 15,
+   "sha256_local": "cfa1a9fdc06c55eb8f9004d5ea5238e189aa8a48566a41495dab3274b772824a",
+   "corpo_igual": false,
+   "anexos_iguais": false,
+   "campos_distintos": [
+    "dadosPublicacao",
+    "ementas",
+    "epigrafe",
+    "outrosSegmentos",
+    "tiposSegmento"
+   ],
+   "sha256_acervo": "cfa1a9fdc06c55eb8f9004d5ea5238e189aa8a48566a41495dab3274b772824a",
+   "alfanumerico_igual": false,
+   "temporais": [
+    [
+     2768830,
+     "Art. 6º Esta Portaria será publicada no Diário Oficial da União e entrará em vigor em 30 de dezembro de 2026."
+    ]
+   ],
+   "dou": "fac-símile pendente"
+  },
+  {
+   "id": 155550,
+   "ato": "Ato Técnico Conjunto Sufis / CGIBS nº 18, de 23/12/2026",
+   "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/155550/visao/vigente",
+   "sha256": "4290c7eb16b4e709709111a8fe44638da6955474858d31d0d4a0508fbf119c64",
+   "publicacao": "Publicado(a) no DOU de 30/12/2026, seção 1-C, página 21",
+   "inicio_cadastral": "2026-12-30",
+   "anexos_id_hash_base64": [],
+   "segmentos": 11,
+   "sha256_local": "96423ee5fb4282aead98ded3ecbf0ca636f9490386060d5ae388b80d34fc6e31",
+   "corpo_igual": false,
+   "anexos_iguais": true,
+   "campos_distintos": [
+    "dadosPublicacao",
+    "ementas",
+    "epigrafe",
+    "epigrafeCompleta",
+    "epigrafeSimplificada",
+    "epigrafeUrl",
+    "outrosSegmentos"
+   ],
+   "sha256_acervo": "96423ee5fb4282aead98ded3ecbf0ca636f9490386060d5ae388b80d34fc6e31",
+   "alfanumerico_igual": true,
+   "temporais": [
+    [
+     2769105,
+     "Art. 2º Este Ato Técnico Conjunto entra em vigor e produz efeitos na data de sua publicação no Diário Oficial da União e no sítio eletrônico do Comitê Gestor do Imposto sobre Bens e Serviços - CGIBS."
+    ]
+   ],
+   "dou": "fac-símile pendente"
+  },
+  {
+   "id": 155551,
+   "ato": "Portaria Codar nº 405, de 29/12/2026",
+   "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/155551/visao/vigente",
+   "sha256": "fe5cfe39c90f5b2a8cb7c2335dfd4b0a769ee06a76bc2be40be01cf340e1b347",
+   "publicacao": "Publicado(a) no DOU de 30/12/2026, seção 1-C, página 21",
+   "inicio_cadastral": "2027-01-01",
+   "anexos_id_hash_base64": [],
+   "segmentos": 4,
+   "sha256_local": "b9aa077675e9df5607403d7e69cf67a13aacf28421705775936adbfa7fadd79f",
+   "corpo_igual": true,
+   "anexos_iguais": true,
+   "campos_distintos": [
+    "dadosPublicacao",
+    "dataVigenciaInicio",
+    "ementas",
+    "epigrafe",
+    "outrosSegmentos"
+   ],
+   "sha256_acervo": "b9aa077675e9df5607403d7e69cf67a13aacf28421705775936adbfa7fadd79f",
+   "alfanumerico_igual": true,
+   "temporais": [
+    [
+     2768854,
+     "Art. 2º Esta Portaria será publicada no Diário Oficial da União e entrará em vigor em 1º de janeiro de 2027."
+    ]
+   ],
+   "dou": "fac-símile pendente"
+  },
+  {
+   "id": 155552,
+   "ato": "Portaria RFB nº 778, de 29/12/2026",
+   "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/155552/visao/vigente",
+   "sha256": "561d967c80c6343001b4775c3907ef0c82390d2db3fedafb9fd9e2bcedc2da6a",
+   "publicacao": "Publicado(a) no DOU de 30/12/2026, seção 1-C, página 17",
+   "inicio_cadastral": "2026-12-30",
+   "anexos_id_hash_base64": [
+    [
+     87934,
+     "98090fc7f9eff7c9121e5bd1b9b959ef7112a9ec47d15339babbeaa6b34770e7"
+    ]
+   ],
+   "segmentos": 8,
+   "sha256_local": "4e1f944b30fc3a07e7a0d0ea8fcb2b7b0cd1dc7b2ea59c9bf1fad2618f60d58d",
+   "corpo_igual": false,
+   "anexos_iguais": false,
+   "campos_distintos": [
+    "dadosPublicacao",
+    "ementas",
+    "epigrafe",
+    "outrosSegmentos",
+    "tiposSegmento"
+   ],
+   "sha256_acervo": "4e1f944b30fc3a07e7a0d0ea8fcb2b7b0cd1dc7b2ea59c9bf1fad2618f60d58d",
+   "alfanumerico_igual": false,
+   "temporais": [
+    [
+     2768861,
+     "Art. 4º Esta Portaria entra em vigor na data de sua publicação no Diário Oficial da União."
+    ]
+   ],
+   "dou": "fac-símile pendente"
+  },
+  {
+   "id": 155553,
+   "ato": "Portaria ALF/SPO nº 62, de 29/12/2026",
+   "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/155553/visao/vigente",
+   "sha256": "49291dc82fc684834b2b2071a19118d44df47ffb50a0556789973c2b82d1a733",
+   "publicacao": "Publicado(a) no DOU de 31/12/2026, seção 1, página 288",
+   "inicio_cadastral": "2026-12-31",
+   "anexos_id_hash_base64": [],
+   "segmentos": 4,
+   "sha256_local": "49291dc82fc684834b2b2071a19118d44df47ffb50a0556789973c2b82d1a733",
+   "corpo_igual": true,
+   "anexos_iguais": true,
+   "temporais": [
+    [
+     2768867,
+     "Art. 2º Esta Portaria entra em vigor na data de sua publicação no Diário Oficial da União."
+    ]
+   ],
+   "paginas": [
+    "dou31_515_288",
+    "dou31_515_289",
+    "dou31_515_290"
+   ],
+   "nao_localizados": []
+  },
+  {
+   "id": 155554,
+   "ato": "Portaria SRRF01 nº 1105, de 30/12/2026",
+   "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/155554/visao/vigente",
+   "sha256": "36c759390c8e965f452adb446a607c6c100589cdf7781d3cca98cd9a3239616f",
+   "publicacao": "Publicado(a) no DOU de 31/12/2026, seção 1, página 287",
+   "inicio_cadastral": "2026-12-31",
+   "anexos_id_hash_base64": [],
+   "segmentos": 14,
+   "sha256_local": "36c759390c8e965f452adb446a607c6c100589cdf7781d3cca98cd9a3239616f",
+   "corpo_igual": true,
+   "anexos_iguais": true,
+   "temporais": [
+    [
+     2768882,
+     "Art. 5º Esta Portaria entra em vigor na data de sua publicação no Diário Oficial da União, com efeitos retroativos a 30 de dezembro de 2026."
+    ]
+   ],
+   "paginas": [
+    "dou31_515_287",
+    "dou31_515_288",
+    "dou31_515_289"
+   ],
+   "nao_localizados": []
+  },
+  {
+   "id": 155555,
+   "ato": "Portaria DRF/CBA nº 127, de 30/12/2026",
+   "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/155555/visao/vigente",
+   "sha256": "42a932fa10a2c9ffb5ee65821724306d6024ebef63a067ef118cf20adc6d3fe9",
+   "publicacao": "Publicado(a) no DOU de 31/12/2026, seção 1, página 287",
+   "inicio_cadastral": "2026-12-31",
+   "anexos_id_hash_base64": [],
+   "segmentos": 48,
+   "sha256_local": "42a932fa10a2c9ffb5ee65821724306d6024ebef63a067ef118cf20adc6d3fe9",
+   "corpo_igual": true,
+   "anexos_iguais": true,
+   "temporais": [
+    [
+     2768931,
+     "Art. 12. Esta Portaria entra em vigor na data de sua publicação no Diário Oficial da União, com efeitos retroativos a 30 de dezembro de 2026."
+    ]
+   ],
+   "paginas": [
+    "dou31_515_287",
+    "dou31_515_288",
+    "dou31_515_289"
+   ],
+   "nao_localizados": []
+  },
+  {
+   "id": 155556,
+   "ato": "Ato Declaratório Executivo SRRF09 nº 45, de 30/12/2026",
+   "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/155556/visao/vigente",
+   "sha256": "1a6f91a19b46d8d30c3bc31648f02694c5c7452f39d6ed9e3dea362c55a529ab",
+   "publicacao": "Publicado(a) no DOU de 31/12/2026, seção 1, página 289",
+   "inicio_cadastral": "2026-12-31",
+   "anexos_id_hash_base64": [],
+   "segmentos": 5,
+   "sha256_local": "1a6f91a19b46d8d30c3bc31648f02694c5c7452f39d6ed9e3dea362c55a529ab",
+   "corpo_igual": true,
+   "anexos_iguais": true,
+   "temporais": [
+    [
+     2768937,
+     "Art. 2º Este ato entrará em vigor na data de sua publicação no Diário Oficial da União."
+    ]
+   ],
+   "paginas": [
+    "dou31_515_289",
+    "dou31_515_290"
+   ],
+   "nao_localizados": []
+  },
+  {
+   "id": 155557,
+   "ato": "Ato Declaratório Executivo ALF/MNS nº 132, de 30/12/2026",
+   "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/155557/visao/vigente",
+   "sha256": "218cac23ee3dc0e021295a8f1293da6fd51e3191244b4fbcf99534b23b4d1670",
+   "publicacao": "Publicado(a) no DOU de 31/12/2026, seção 1, página 288",
+   "inicio_cadastral": "2026-12-31",
+   "anexos_id_hash_base64": [],
+   "segmentos": 5,
+   "sha256_local": "218cac23ee3dc0e021295a8f1293da6fd51e3191244b4fbcf99534b23b4d1670",
+   "corpo_igual": true,
+   "anexos_iguais": true,
+   "temporais": [
+    [
+     2768943,
+     "Art. 3º Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União."
+    ]
+   ],
+   "paginas": [
+    "dou31_515_288",
+    "dou31_515_289",
+    "dou31_515_290"
+   ],
+   "nao_localizados": []
+  },
+  {
+   "id": 155558,
+   "ato": "Portaria RFB nº 776, de 28/12/2026",
+   "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/155558/visao/vigente",
+   "sha256": "bbc6b5109f7a2de88932d19b13d9921b8b041f296d6040c93e80ad6bdc8e8b96",
+   "publicacao": "Publicado(a) no DOU de 31/12/2026, seção 1, página 258",
+   "inicio_cadastral": "2026-12-30",
+   "anexos_id_hash_base64": [
+    [
+     87928,
+     null
+    ],
+    [
+     87929,
+     null
+    ],
+    [
+     87930,
+     null
+    ]
+   ],
+   "segmentos": 42,
+   "sha256_local": "bbc6b5109f7a2de88932d19b13d9921b8b041f296d6040c93e80ad6bdc8e8b96",
+   "corpo_igual": true,
+   "anexos_iguais": true,
+   "temporais": [
+    [
+     2768980,
+     "Art. 11. Esta Portaria será publicada no Diário Oficial da União e entrará em vigor no dia 30 de dezembro de 2026."
+    ]
+   ],
+   "paginas": [
+    "dou31_515_258",
+    "dou31_515_259"
+   ],
+   "nao_localizados": [
+    2769068,
+    2769070,
+    2769072
+   ]
+  },
+  {
+   "id": 155559,
+   "ato": "Ato Declaratório Executivo SRRF09 nº 44, de 29/12/2026",
+   "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/155559/visao/vigente",
+   "sha256": "c51001dbb3b0af6f1dc1d38487721c1592c29da6be3451c22dfb7e9c039dc6d4",
+   "publicacao": "Publicado(a) no DOU de 31/12/2026, seção 1, página 289",
+   "inicio_cadastral": "2026-12-31",
+   "anexos_id_hash_base64": [],
+   "segmentos": 10,
+   "sha256_local": "c51001dbb3b0af6f1dc1d38487721c1592c29da6be3451c22dfb7e9c039dc6d4",
+   "corpo_igual": true,
+   "anexos_iguais": true,
+   "temporais": [
+    [
+     2768991,
+     "Art. 8º Este ato entra em vigor na data de sua publicação no Diário Oficial da União, produzindo efeitos a partir de 1º de janeiro de 2027."
+    ]
+   ],
+   "paginas": [
+    "dou31_515_289",
+    "dou31_515_290"
+   ],
+   "nao_localizados": []
+  },
+  {
+   "id": 155560,
+   "ato": "Ato Declaratório Executivo ALF/CTA nº 128, de 30/12/2026",
+   "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/155560/visao/vigente",
+   "sha256": "5410ded276351d767bd54f2a8ff6de6324c745ab43e54689749fd30062cc5f35",
+   "publicacao": "Publicado(a) no DOU de 31/12/2026, seção 1, página 289",
+   "inicio_cadastral": "2026-12-31",
+   "anexos_id_hash_base64": [],
+   "segmentos": 7,
+   "sha256_local": "5410ded276351d767bd54f2a8ff6de6324c745ab43e54689749fd30062cc5f35",
+   "corpo_igual": true,
+   "anexos_iguais": true,
+   "temporais": [
+    [
+     2768999,
+     "Art. 3º Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da união."
+    ]
+   ],
+   "paginas": [
+    "dou31_515_289",
+    "dou31_515_290"
+   ],
+   "nao_localizados": []
+  },
+  {
+   "id": 155561,
+   "ato": "Portaria SRRF01 nº 1107, de 30/12/2026",
+   "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/155561/visao/vigente",
+   "sha256": "212aa2fc771c15d2f7995a2dd007db2f76ddd14c86266bee014980bf32c36f78",
+   "publicacao": "Publicado(a) no DOU de 31/12/2026, seção 1, página 287",
+   "inicio_cadastral": "2026-12-31",
+   "anexos_id_hash_base64": [],
+   "segmentos": 5,
+   "sha256_local": "212aa2fc771c15d2f7995a2dd007db2f76ddd14c86266bee014980bf32c36f78",
+   "corpo_igual": true,
+   "anexos_iguais": true,
+   "temporais": [
+    [
+     2769005,
+     "Art. 2º Esta Portaria entra em vigor na data de sua publicação no Diário Oficial da União."
+    ]
+   ],
+   "paginas": [
+    "dou31_515_287",
+    "dou31_515_288",
+    "dou31_515_289"
+   ],
+   "nao_localizados": []
+  },
+  {
+   "id": 155562,
+   "ato": "Portaria SRRF01 nº 1106, de 30/12/2026",
+   "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/155562/visao/vigente",
+   "sha256": "9ca15a6ae7c4c9490cc307a58c1f4e9beef6dbb56c3a1c0214465d7728fd12d3",
+   "publicacao": "Publicado(a) no DOU de 31/12/2026, seção 1, página 287",
+   "inicio_cadastral": "2026-12-31",
+   "anexos_id_hash_base64": [],
+   "segmentos": 8,
+   "sha256_local": "9ca15a6ae7c4c9490cc307a58c1f4e9beef6dbb56c3a1c0214465d7728fd12d3",
+   "corpo_igual": true,
+   "anexos_iguais": true,
+   "temporais": [
+    [
+     2769014,
+     "Art. 4º Esta Portaria entra em vigor na data de sua publicação no Diário Oficial da União, com efeitos retroativos a 30 de dezembro de 2026."
+    ]
+   ],
+   "paginas": [
+    "dou31_515_287",
+    "dou31_515_288",
+    "dou31_515_289"
+   ],
+   "nao_localizados": []
+  },
+  {
+   "id": 155563,
+   "ato": "Portaria ALF/GIG nº 56, de 30/12/2026",
+   "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/155563/visao/vigente",
+   "sha256": "b1cc948ac2cfa37ca8e9eeac26e8b06ad21af754027479e2cf7b2b54623dbf22",
+   "publicacao": "Publicado(a) no DOU de 31/12/2026, seção 1, página 288",
+   "inicio_cadastral": "2026-12-31",
+   "anexos_id_hash_base64": [],
+   "segmentos": 22,
+   "sha256_local": "b1cc948ac2cfa37ca8e9eeac26e8b06ad21af754027479e2cf7b2b54623dbf22",
+   "corpo_igual": true,
+   "anexos_iguais": true,
+   "temporais": [
+    [
+     2769037,
+     "Art. 5. Esta Portaria entra em vigor na data de sua publicação no Diário Oficial da União."
+    ]
+   ],
+   "paginas": [
+    "dou31_515_288",
+    "dou31_515_289",
+    "dou31_515_290"
+   ],
+   "nao_localizados": []
+  },
+  {
+   "id": 155564,
+   "ato": "Ato Declaratório Executivo DRF/SOR nº 1933, de 30/12/2026",
+   "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/155564/visao/vigente",
+   "sha256": "175242e831212765ee2842cd6bcbbd1cad47f2b7a1014fd5984eaac4757096a8",
+   "publicacao": "Publicado(a) no DOU de 31/12/2026, seção 1, página 288",
+   "inicio_cadastral": "2026-12-31",
+   "anexos_id_hash_base64": [],
+   "segmentos": 7,
+   "sha256_local": "175242e831212765ee2842cd6bcbbd1cad47f2b7a1014fd5984eaac4757096a8",
+   "corpo_igual": true,
+   "anexos_iguais": true,
+   "temporais": [
+    [
+     2769045,
+     "Art. 5º Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União - DOU."
+    ]
+   ],
+   "paginas": [
+    "dou31_515_288",
+    "dou31_515_289",
+    "dou31_515_290"
+   ],
+   "nao_localizados": []
+  },
+  {
+   "id": 155565,
+   "ato": "Solução de Consulta Disit/SRRF07 nº 7017, de 15/10/2026",
+   "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/155565/visao/vigente",
+   "sha256": "bfb2f0c30e8be7ab5b5d117b5b460940436d5b876ef69339198a4e7b63deafa3",
+   "publicacao": "Publicado(a) no DOU de 31/12/2026, seção 1, página 288",
+   "inicio_cadastral": "2026-12-31",
+   "anexos_id_hash_base64": [],
+   "segmentos": 1,
+   "sha256_local": "bfb2f0c30e8be7ab5b5d117b5b460940436d5b876ef69339198a4e7b63deafa3",
+   "corpo_igual": true,
+   "anexos_iguais": true,
+   "temporais": [],
+   "paginas": [
+    "dou31_515_288",
+    "dou31_515_289",
+    "dou31_515_290"
+   ],
+   "nao_localizados": []
+  },
+  {
+   "id": 155566,
+   "ato": "Ato Declaratório Executivo Cosit nº 58, de 30/12/2026",
+   "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/155566/visao/vigente",
+   "sha256": "6fac2c3dad20d637afddc2d02ae5dace46412ce850d0ded390afeb0c24275188",
+   "publicacao": "Publicado(a) no DOU de 31/12/2026, seção 1, página 287",
+   "inicio_cadastral": "2026-12-31",
+   "anexos_id_hash_base64": [],
+   "segmentos": 7,
+   "sha256_local": "6fac2c3dad20d637afddc2d02ae5dace46412ce850d0ded390afeb0c24275188",
+   "corpo_igual": true,
+   "anexos_iguais": true,
+   "temporais": [
+    [
+     2769066,
+     "Art. 3º Este Ato Declaratório Executivo entra em vigor na data de sua publicação no Diário Oficial da União."
+    ]
+   ],
+   "paginas": [
+    "dou31_515_287",
+    "dou31_515_288",
+    "dou31_515_289"
+   ],
+   "nao_localizados": []
+  },
+  {
+   "id": 155567,
+   "ato": "Portaria Carf nº 3847, de 28/12/2026",
+   "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/155567/visao/vigente",
+   "sha256": "4ca05fac065d7f04836d4f39364b1b4a1b84b0288ee6d7aac65da5ee8bb70fb5",
+   "publicacao": "Publicado(a) no DOU de 30/12/2026, seção 1-C, página 16",
+   "inicio_cadastral": "2026-12-30",
+   "anexos_id_hash_base64": [
+    [
+     87932,
+     "748841b7ba586628d77cf578b35b7e28f3c9906bff4105a6f70608714bf8962f"
+    ]
+   ],
+   "segmentos": 22,
+   "sha256_local": "4ca05fac065d7f04836d4f39364b1b4a1b84b0288ee6d7aac65da5ee8bb70fb5",
+   "corpo_igual": true,
+   "anexos_iguais": true,
+   "temporais": [
+    [
+     2769094,
+     "Art. 4º Esta Portaria entra em vigor na data de sua publicação."
+    ]
+   ],
+   "dou": "fac-símile pendente"
+  },
+  {
+   "id": 92278,
+   "ato": "Resolução CGSN nº 140, de 22/05/2018",
+   "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/92278/visao/vigente",
+   "sha256": "d4871ae02e7478c375ba7f70c701ae867959706ad8083cb1a4f62da0ae29a4bb",
+   "publicacao": "Publicado(a) no DOU de 24/05/2018, seção 1, página 20",
+   "inicio_cadastral": "2018-05-24",
+   "anexos_id_hash_base64": [
+    [
+     48430,
+     null
+    ],
+    [
+     48431,
+     null
+    ],
+    [
+     48432,
+     null
+    ],
+    [
+     48433,
+     null
+    ],
+    [
+     48446,
+     null
+    ],
+    [
+     48458,
+     null
+    ],
+    [
+     50966,
+     null
+    ],
+    [
+     48436,
+     null
+    ],
+    [
+     50967,
+     null
+    ],
+    [
+     54769,
+     null
+    ],
+    [
+     58338,
+     null
+    ],
+    [
+     48459,
+     null
+    ],
+    [
+     48460,
+     null
+    ],
+    [
+     48439,
+     null
+    ],
+    [
+     48461,
+     null
+    ],
+    [
+     52778,
+     null
+    ],
+    [
+     54307,
+     null
+    ],
+    [
+     54308,
+     null
+    ],
+    [
+     54995,
+     null
+    ],
+    [
+     59531,
+     null
+    ],
+    [
+     64455,
+     null
+    ],
+    [
+     77593,
+     null
+    ],
+    [
+     81177,
+     null
+    ],
+    [
+     58339,
+     null
+    ]
+   ],
+   "segmentos": 2108,
+   "sha256_local": "d4871ae02e7478c375ba7f70c701ae867959706ad8083cb1a4f62da0ae29a4bb",
+   "corpo_igual": true,
+   "anexos_iguais": true,
+   "novos_vinculos": [],
+   "referencias_virada": [
+    2750689,
+    2750691,
+    2723848,
+    2723851,
+    2723852
+   ]
+  }
+ ],
+ "paginas": {
+  "dou29_601_19": [
+   "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=601&pagina=19&data=29/12/2026&captchafield=firstAccess",
+   "e535583f0b6abf1a02105403d384806dc348bf3dd2e3552b65d154c969562410"
+  ],
+  "dou29_601_20": [
+   "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=601&pagina=20&data=29/12/2026&captchafield=firstAccess",
+   "69ce31dea0d5e60940f06fe866f6bc9bbc77c181f62def74882f65eecae79e1c"
+  ],
+  "dou29_601_21": [
+   "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=601&pagina=21&data=29/12/2026&captchafield=firstAccess",
+   "8ae0a328b40bfe18cdf05b424de694f711298d93b8a0d3adf82741bbc6a31102"
+  ],
+  "dou29_601_22": [
+   "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=601&pagina=22&data=29/12/2026&captchafield=firstAccess",
+   "a7b88c93345a3f17f2a9d8d9942529b401397249c6aac4dfc0b70fe0a05e6259"
+  ],
+  "dou29_601_23": [
+   "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=601&pagina=23&data=29/12/2026&captchafield=firstAccess",
+   "9dee78ebc3e22bed6f46acd2565a878d4128648c725eb8b78b7105954c7fd019"
+  ],
+  "dou30_515_40": [
+   "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=40&data=30/12/2026&captchafield=firstAccess",
+   "f66e37a50fc7a2278738612ab41851797fe275f860e59a507ad7eb814055613d"
+  ],
+  "dou30_515_41": [
+   "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=41&data=30/12/2026&captchafield=firstAccess",
+   "86e7b13d16c8eb2afacdb7a29a80f1e5b08284cf95b53b958d44b83ac77c9751"
+  ],
+  "dou30_515_42": [
+   "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=42&data=30/12/2026&captchafield=firstAccess",
+   "faffbcf08f5e00d1962494e708d34332be78352258e24971bdcdc02a0229cd27"
+  ],
+  "dou31_515_256": [
+   "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=256&data=31/12/2026&captchafield=firstAccess",
+   "e9a0927b0a3eff401e7886c9c4fbd1870a049b275eb48569b4d25c4b40295867"
+  ],
+  "dou31_515_257": [
+   "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=257&data=31/12/2026&captchafield=firstAccess",
+   "39b864b2e9af1c6876ff0c062cac73ccc48905cd07610fb3bc610c4885794372"
+  ],
+  "dou31_515_258": [
+   "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=258&data=31/12/2026&captchafield=firstAccess",
+   "0ac6aa1ac88b4013fd099570e993d12219b8dd2ced8c5e63c9e714085c8c2c01"
+  ],
+  "dou31_515_259": [
+   "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=259&data=31/12/2026&captchafield=firstAccess",
+   "44140df48d7a1a1f7148a5aa2398c33b8a84fe75424ce100a6bde6a9ec1add1c"
+  ],
+  "dou31_515_287": [
+   "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=287&data=31/12/2026&captchafield=firstAccess",
+   "78d56546058a3115d24f1ee09da074c15d449792c6570207529aff018f02dca5"
+  ],
+  "dou31_515_288": [
+   "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=288&data=31/12/2026&captchafield=firstAccess",
+   "e77e5f8492f4f20559b8313330bffdee7eb6f7264ddfbdeb5443058c263ebb14"
+  ],
+  "dou31_515_289": [
+   "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=289&data=31/12/2026&captchafield=firstAccess",
+   "6209e268ebe328c04a7cc7cc59eea83809ac80e53cba53e82ea5229c59021b26"
+  ],
+  "dou31_515_290": [
+   "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=290&data=31/12/2026&captchafield=firstAccess",
+   "31782ebc9a2573e304d44e2054ec76fc6375b940f5854fb06610e527d9359a96"
+  ]
+ },
+ "cgibs": [
+  {
+   "numero": 28,
+   "fonte": "https://www.cgibs.gov.br/upload/arquivos/202612/29230731-ato-conjunto-rfb-cgibs-28-29-12-dou.pdf",
+   "sha256_pdf": "bb3566f200753e251119cb0eb0a519fe4c87b5826b30fbbac0ad853cd165644a",
+   "sha256_extracao": "a7ecec6f69c43dbd8ca4ff6fe6593075e7d06e1163a9d32fc1f1e55416c3bdb3",
+   "arquivo": "auditoria/efeitos/2026-12-31/ato-conjunto-28.txt",
+   "disponibilizacao_cgibs": "2026-12-29",
+   "dou": "29/12/2026, edição extra B, p. 20"
+  },
+  {
+   "numero": 29,
+   "fonte": "https://www.cgibs.gov.br/upload/arquivos/202612/29230730-ato-conjunto-rfb-cgibs-29-29-12-dou.pdf",
+   "sha256_pdf": "d4cd95924465bbd3b34b834c5cc10b6192087bf9b96a0f55fd4766ad2413ed95",
+   "sha256_extracao": "87489d931df7773b605cf30be347e2a242e8ab06b97f1412cd8be46bc0907eb4",
+   "arquivo": "auditoria/efeitos/2026-12-31/ato-conjunto-29.txt",
+   "disponibilizacao_cgibs": "2026-12-29",
+   "dou": "29/12/2026, edição extra B, p. 20"
+  },
+  {
+   "numero": 30,
+   "fonte": "https://www.cgibs.gov.br/upload/arquivos/202612/31111003-ato-conjunto-rfb-cgibs-30-30-12-261231-110537.pdf",
+   "sha256_pdf": "a4c8eca1a9a7c5e79ed47044929e4f4567ca847fc8684e73c6081d05e4631195",
+   "sha256_extracao": "a7993ef93185c9c28e8a1171a207328fb1415b082ef57d0385e0e42913a5c6b4",
+   "arquivo": "auditoria/efeitos/2026-12-31/ato-conjunto-30.txt",
+   "disponibilizacao_cgibs": "2026-12-31",
+   "dou": "pendente de confirmação"
+  },
+  {
+   "numero": 31,
+   "fonte": "https://www.cgibs.gov.br/upload/arquivos/202612/31111005-ato-conjunto-rfb-cgibs-31-30-12-261231-110524.pdf",
+   "sha256_pdf": "518afbd94e71ee8628b3bbb70a7f20905da28e2ef91621721540384d80eaf4d7",
+   "sha256_extracao": "b91bf83ac39fbe06373785e873754eb2fc14ce4d3687e8a0819dee7dd4601cc6",
+   "arquivo": "auditoria/efeitos/2026-12-31/ato-conjunto-31.txt",
+   "disponibilizacao_cgibs": "2026-12-31",
+   "dou": "pendente de confirmação"
+  }
+ ],
+ "fonte_cgibs": "https://www.cgibs.gov.br/atos-conjuntos",
+ "indice": "419f6bc3",
+ "efeitos": {
+  "28": "Ato 5 (152862), prorrogação até 28/02/2027 condicionada aos efeitos do acordo nas ADIs 8053 e 8071.",
+  "29": "Art. 8º, efeitos para fatos geradores de 2027.",
+  "30": "Pendente DOU (art. 9º). Art. 2º substitui 31/12/26 e 01/01/27 por 28/02 e 01/03/27 nos Atos 11, 21, 22 e 23. Art. 3º excepciona art. 8º I a e §1º do Ato 11. Art. 4º operações imobiliárias de 01/09/26 a 28/02/27. Arts. 5º e 6º preservam obrigações acessórias com ressalva para CNPJ de pessoa física em 01/03/27. Art. 7º verificar Decreto 12955 art. 465 e Resolução CGIBS 6 art. 466. Art. 8º depende da continuidade dos efeitos do acordo nas ADIs 8053 e 8071.",
+  "31": "Pendente DOU. Art. 10 prevê efeitos para fatos geradores desde 01/01/2027, observar parágrafo único e fatores do anexo único.",
+  "CGSN 200 (155520)": "DOU 29/12 extra B pp. 19-20. Art. 2º vigência na publicação. Art. 1º suspende de 01/01 a 28/02/2027 a eficácia dos dispositivos de alteração dos regimes em decorrência da cobrança do IBS/CBS nas Resoluções 186, 190, 196 e 199 e respectivos efeitos revogatórios. Preserva sistemática de 31/12/2026. Conferir parágrafos para aplicação individual.",
+  "RFB 776 (155558)": "Conferir data de 30/12 do art. 11 frente à publicação informada de 31/12 e anexos. Pendente."
+ }
+}
