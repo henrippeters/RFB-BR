@@ -42,8 +42,12 @@ jobs:
           git add indice cobertura.json
           if ! git diff --cached --quiet; then
             git commit -m "Atualizar índice oficial e contagem de cobertura"
-            git pull --rebase origin main
-            git push origin HEAD:main
+            for tentativa in 1 2 3 4; do
+              git pull --rebase origin main || exit 1
+              if git push origin HEAD:main; then break; fi
+              if (( tentativa == 4 )); then exit 1; fi
+              sleep $((10 * tentativa))
+            done
           fi
       - name: Coletar e publicar lotes com gravação incremental
         shell: bash
@@ -63,8 +67,12 @@ jobs:
             if test -d textos; then git add textos; fi
             if ! git diff --cached --quiet; then
               git commit -m "Registrar coleta SIJUT e pendências do lote $lote"
-              git pull --rebase origin main
-              git push origin HEAD:main
+              for tentativa in 1 2 3 4; do
+                git pull --rebase origin main || exit 1
+                if git push origin HEAD:main; then break; fi
+                if (( tentativa == 4 )); then exit 1; fi
+                sleep $((10 * tentativa))
+              done
             else
               if [[ "$status" != 0 ]]; then exit "$status"; fi
               break
