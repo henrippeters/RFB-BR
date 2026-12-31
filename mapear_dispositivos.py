@@ -228,6 +228,8 @@ def main():
         raise ValueError("Segmentos ausentes ou duplicados na revisão")
     ligados = set()
     diferencas = []
+    prova_datas = "auditoria/efeitos/2026-12-31/pares-33.json"
+    pares_datas = json.loads(Path(prova_datas).read_bytes())["pares"]
     controle = Counter()
     leituras, marcas = Counter(), Counter()
     pares = json.loads(Path("auditoria/efeitos/pares-sijut-151.json").read_bytes())["pares"]
@@ -301,7 +303,10 @@ def main():
                             ressalvas=sorted(set(check["motivos"]) - {"outra_clausula_temporal"}))
                         campos = {k:[r[k],v] for k,v in atuais.items()
                                   if (sorted(r[k]) if k=="ressalvas" else r[k]) != v}
-                        if campos:
+                        if (set(campos) == {"sha256"} and pares_datas.get(ident) == campos["sha256"]):
+                            seg["equivalencia_documental"] = prova_datas
+                            controle["alteracao_exclusiva_prioridade_orgao"] += 1
+                        elif campos:
                             diferencas.append(dict(id=int(ident),posicao=seg["posicao"],
                                 fonte=row.get("urlVisualizacao"),campos=campos,
                                 segmento_inalterado=r["sha256_segmento"]==atuais["sha256_segmento"]))
