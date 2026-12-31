@@ -1,5 +1,7 @@
 """Coleta textos da consulta externa do SIJUT. Execute depois de atualizar_indice.py."""
 import argparse
+import os
+import subprocess
 import datetime as dt
 import gzip
 import hashlib
@@ -28,8 +30,24 @@ class AttachmentOnly(ValueError):
 
 def fetch_document(ident, view):
     url = f"{BASE}/{ident}/visao/{view}"
-    with urllib.request.urlopen(url, timeout=30) as response:
-        raw = response.read()
+    if os.getenv("GITHUB_ACTIONS") == "true" and __name__ == "__main__":
+        # Limite global, inclusive se o DNS retornar vários endereços.
+        try:
+            req = subprocess.run(["curl","-q","--silent","--show-error","--proto","=https",
+                                  "--connect-timeout","12","--max-time","45","-w","%{http_code}",url],
+                                 capture_output=True,timeout=50)
+        except subprocess.TimeoutExpired as exc:
+            raise TimeoutError("SIJUT timed out") from exc
+        if req.returncode == 28:
+            raise TimeoutError("SIJUT timed out")
+        if req.returncode:
+            raise OSError("SIJUT curl "+str(req.returncode))
+        raw, code = req.stdout[:-3], int(req.stdout[-3:])
+        if code != 200:
+            raise urllib.error.HTTPError(url,code,"SIJUT",{},None)
+    else:
+        with urllib.request.urlopen(url, timeout=30) as response:
+            raw = response.read()
     doc = json.loads(raw)
     if doc.get("idAto") != ident or not doc.get("internet") or not doc.get("publicado"):
         raise ValueError("Identidade ou disponibilidade publica divergente")
@@ -215,7 +233,10 @@ def main():
         keys = list(dict.fromkeys(new[:max(1, args.limite // 10)] + recovery))[:args.limite]
     else:
         keys = intercalar_reconsultas(eligible, retries, args.limite)
-    keys = list(dict.fromkeys([*priority_docs, *keys]))[:args.limite]
+    reabrir = [k for k in rows if state.get(k,{}).get("tentativa")==TODAY
+               and "timed out" in state[k].get("erro","").lower()
+               and state[k].get("reteste_timeout")!=TODAY]
+    keys = list(dict.fromkeys([*priority_docs, *reabrir[:12], *keys]))[:args.limite]
     recovery_keys = set(recovery)
     if not keys:
         print("Fila do dia concluída.")
@@ -243,6 +264,8 @@ def main():
                 record, err = task.result()
                 processed.add(key)
                 meta = state.setdefault(key, {})
+                if key in reabrir:
+                    meta["reteste_timeout"] = TODAY
                 if key in recovery_keys:
                     meta["recuperacao_v2"] = TODAY
                     if meta.get("erro") == "Anexo exige conferência de formato":
@@ -256,6 +279,8 @@ def main():
                     meta["erro"] = str(err)
                     if getattr(err, "code", None) in (403, 429, 503):
                         blocked = str(err)
+            if not ok and len(processed)>=8 and all("timed out" in state[k].get("erro","").lower() for k in processed):
+                blocked = "Oito ou mais consultas consecutivas sem conexão com o SIJUT"
             if not blocked:
                 for _ in finished:
                     submit_next()
