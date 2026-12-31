@@ -111,6 +111,9 @@ def main():
     for x in refs['fichas']:
         if x['resultado'] in ('original_confirmado','hash_local_coincidente'):
             continue
+        if x['resultado']=='somente_prioridade_orgao':
+            prioridades.append(x['id'])
+            continue
         par = equivalencias.get(str(x['destino']))
         if (x['resultado']=='revisar_destino' and par and
             x.get('sha256_original_esperado') == par['anterior'] and

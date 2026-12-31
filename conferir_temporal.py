@@ -1,6 +1,7 @@
 """Inventaria evidência temporal por ID no índice público do SIJUT."""
 import datetime as dt
 import gzip
+import re
 import faulthandler
 import hashlib
 import json
@@ -106,6 +107,7 @@ def conferir_ficha(ident, rec, row):
 def verificar_remissoes(state):
     # Comparar original com original. Preservar em separado a versão local.
     lote = json.loads(Path("auditoria/2026-12-17/integridade-202.json").read_bytes())
+    prioridades = json.loads(Path("auditoria/efeitos/prioridade-orgao-2026-12-22.json").read_bytes())["destinos"]
     def verificar(item):
         dest = item["id_para_consulta"]
         ref = next(x for x in item["referencias"] if x["id"] == dest)
@@ -123,6 +125,27 @@ def verificar_remissoes(state):
             sha = hashlib.sha256(raw).hexdigest()
             ok = (doc.get("idAto") == dest and doc.get("internet") and doc.get("publicado")
                   and doc.get("outrosSegmentos") and sha == ref["sha256"])
+            # Comparar em memória com o valor cadastral documentado. Nunca alterar a fonte.
+            par = prioridades.get(str(dest))
+            if (not ok and par and par["anterior"] == ref["sha256"] and doc.get("idAto")==dest
+                    and doc.get("internet") and doc.get("publicado") and doc.get("outrosSegmentos")):
+                orgaos = (doc.get("epigrafe") or {}).get("orgaos") or []
+                valor = orgaos[0].get("prioridadeOrgao") if orgaos else None
+                pattern = rb'("prioridadeOrgao"\s*:\s*)([0-9]+)(?=\s*[,}])'
+                if type(valor) is int and type(par["de"]) is int:
+                    for match in re.finditer(pattern,raw):
+                        if int(match[2]) != valor:
+                            continue
+                        anterior = raw[:match.start(2)]+str(par["de"]).encode()+raw[match.end(2):]
+                        if hashlib.sha256(anterior).hexdigest()!=ref["sha256"]:
+                            continue
+                        esperado = json.loads(anterior)
+                        if esperado["epigrafe"]["orgaos"][0]["prioridadeOrgao"] != par["de"]:
+                            continue
+                        esperado["epigrafe"]["orgaos"][0]["prioridadeOrgao"] = valor
+                        if esperado == doc:
+                            return dict(rec, sha256_reconsulta=sha, resultado="somente_prioridade_orgao",
+                                        campo="/epigrafe/orgaos/0/prioridadeOrgao", antes=par["de"], agora=valor)
             return dict(rec, sha256_reconsulta=sha, resultado="original_confirmado" if ok else "revisar_destino")
         except (OSError, ValueError, AttributeError) as exc:
             return dict(rec, resultado="falha_consulta", erro=str(exc))
