@@ -1,12 +1,168 @@
 {
+  "distribuicao": {
+    "series": {
+      "ADN": {
+        "segmentado": 366
+      },
+      "Port.": {
+        "segmentado": 11332,
+        "sem_texto_sijut": 1
+      },
+      "Parec. Norm.": {
+        "segmentado": 332,
+        "somente_anexo_sijut": 17
+      },
+      "IN": {
+        "segmentado": 5729,
+        "somente_anexo_sijut": 1,
+        "sem_texto_sijut": 10
+      },
+      "Parec.": {
+        "segmentado": 69,
+        "somente_anexo_sijut": 4
+      },
+      "AD": {
+        "segmentado": 2682
+      },
+      "IN Conj.": {
+        "segmentado": 51
+      },
+      "NE Conj.": {
+        "segmentado": 13
+      },
+      "PIM": {
+        "segmentado": 36
+      },
+      "ADE": {
+        "segmentado": 77970,
+        "somente_anexo_sijut": 2,
+        "sem_texto_sijut": 1
+      },
+      "ADE Conj.": {
+        "segmentado": 127
+      },
+      "ADI": {
+        "segmentado": 305
+      },
+      "Port. Conj.": {
+        "segmentado": 377
+      },
+      "Recom.": {
+        "segmentado": 9
+      },
+      "Resol.": {
+        "segmentado": 411
+      },
+      "SC": {
+        "somente_anexo_sijut": 3047,
+        "segmentado": 12939,
+        "sem_texto_sijut": 13
+      },
+      "SD": {
+        "somente_anexo_sijut": 115,
+        "segmentado": 259
+      },
+      "SCI": {
+        "somente_anexo_sijut": 164,
+        "segmentado": 98
+      },
+      "Nota": {
+        "segmentado": 30,
+        "somente_anexo_sijut": 20
+      },
+      "Desp.": {
+        "segmentado": 69,
+        "somente_anexo_sijut": 8
+      },
+      "NE": {
+        "segmentado": 31
+      },
+      "NT": {
+        "somente_anexo_sijut": 3,
+        "segmentado": 9
+      },
+      "OS": {
+        "segmentado": 43
+      },
+      "Port. Pes.": {
+        "segmentado": 18
+      },
+      "TESN": {
+        "segmentado": 8
+      },
+      "ETA": {
+        "segmentado": 15
+      },
+      "Decis.": {
+        "segmentado": 120,
+        "somente_anexo_sijut": 24
+      },
+      "Port. Norm.": {
+        "segmentado": 15
+      },
+      "ET": {
+        "segmentado": 5
+      },
+      "Ato Conj.": {
+        "segmentado": 35
+      },
+      "Desp. Decis.": {
+        "segmentado": 10,
+        "somente_anexo_sijut": 1
+      },
+      "ON": {
+        "segmentado": 1
+      },
+      "AT Conj.": {
+        "segmentado": 18
+      },
+      "CP": {
+        "segmentado": 3
+      },
+      "OS Conj.": {
+        "segmentado": 2
+      },
+      "Ed. Intim.": {
+        "segmentado": 2
+      }
+    },
+    "temas_por_ementa": {
+      "IRPJ": {
+        "segmentado": 3040,
+        "somente_anexo_sijut": 433
+      },
+      "IRPF": {
+        "segmentado": 870,
+        "somente_anexo_sijut": 203
+      },
+      "CSLL": {
+        "segmentado": 1583,
+        "somente_anexo_sijut": 335
+      },
+      "IS": {
+        "somente_anexo_sijut": 5,
+        "segmentado": 63
+      },
+      "CBS": {
+        "segmentado": 35
+      },
+      "IBS": {
+        "segmentado": 51
+      },
+      "split payment": {
+        "segmentado": 5
+      }
+    },
+    "criterio": "Temas por ementa podem se sobrepor. Para p\u00e1ginas DOU e pend\u00eancias efetivas consultar auditoria/temporal/integridade.json."
+  },
   "recuperacoes_pendentes_v2": 0,
   "originais_com_visao_preferida_vigente": 902,
   "sem_segmentos_com_pdf_oficial_arquivado": 3403,
   "sem_segmentos_apenas_com_doc_arquivado": 1,
   "sem_segmentos_apenas_com_html_arquivado": 2,
-  "consulta": "2026-12-31",
-  "atos_no_indice": 116963,
-  "respostas_com_segmentos_e_hash": 113532,
+  "consulta": "2027-01-01",
+  "atos_no_indice": 116970,
+  "respostas_com_segmentos_e_hash": 113539,
   "sem_resposta_arquivada": 3431,
   "ultima_tentativa_com_erro": 25,
   "interrupcao_da_fonte": null
