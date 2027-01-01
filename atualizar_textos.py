@@ -1,5 +1,7 @@
 """Coleta textos da consulta externa do SIJUT. Execute depois de atualizar_indice.py."""
 import argparse
+import re
+from collections import Counter, defaultdict
 import os
 import subprocess
 import datetime as dt
@@ -136,6 +138,33 @@ def collect(row, previous):
     return dict(consulta=TODAY, fonte=url, sha256=hashlib.sha256(raw).hexdigest(),
                 integridade_informada=doc.get("integro"), visao=view, visao_preferida=preferred)
 
+TEMAS = {
+    "IRPF": r"\birpf\b|imposto sobre a renda (?:da|das) pessoas? físicas?",
+    "IRPJ": r"\birpj\b|imposto sobre a renda (?:da|das) pessoas? jurídicas?",
+    "CSLL": r"\bcsll\b|contribuição social sobre o lucro líquido",
+    "IBS": r"\bibs\b|imposto sobre bens e serviços",
+    "CBS": r"\bcbs\b|contribuição sobre bens e serviços",
+    "IS": r"imposto seletivo|\bIS\b(?=\s*[,;.)])",
+    "split payment": r"split payment|recolhimento na liquidação financeira",
+}
+
+def temas(row):
+    texto = row.get("ementa") or ""
+    return [nome for nome,regex in TEMAS.items() if re.search(regex,texto,re.I)]
+
+def cobertura_series(rows, state):
+    series,topicos = defaultdict(Counter),defaultdict(Counter)
+    for ident,row in rows.items():
+        meta = state.get(ident,{})
+        classe = ("segmentado" if meta.get("sha256") else "somente_anexo_sijut"
+                  if any(meta.get("anexos_"+ext) for ext in ("pdf","doc","html")) else "sem_texto_sijut")
+        series[row["tipoAto"]["siglaTipoAto"] or "sem_sigla"][classe] += 1
+        for tema in temas(row):
+            topicos[tema][classe] += 1
+    assert sum(sum(v.values()) for v in series.values()) == len(rows)
+    return dict(series=series, temas_por_ementa=topicos,
+                criterio="Temas por ementa podem se sobrepor. Para páginas DOU e pendências efetivas consultar auditoria/temporal/integridade.json.")
+
 def intercalar_reconsultas(fila, reconsultas, limite):
     """Reserva até 5% do lote para pendências elegíveis, sem repetir itens."""
     if limite <= 0:
@@ -204,7 +233,7 @@ def main():
         meta = state.get(key, {})
         row = rows[key]
         text = (row["ementa"] or "").casefold()
-        topic = any(term in text for term in ("split payment", "liquidação financeira", "irpf", "irpj", "csll", "ibs", "cbs", "imposto sobre a renda", "imposto seletivo", "contribuição sobre bens e serviços", "reforma tributária"))
+        topic = bool(temas(row)) or "reforma tributária" in text or "imposto sobre a renda" in text
         code = row["tipoAto"]["siglaTipoAto"]
         return (meta.get("tentativa", ""), key not in ("57670","81268"), not topic, code not in ("IN","Ato Conj.","Res."), -int(row["anoAto"] or 0), -int(key))
     ok = 0
@@ -236,7 +265,10 @@ def main():
     reabrir = [k for k in rows if state.get(k,{}).get("tentativa")==TODAY
                and "timed out" in state[k].get("erro","").lower()
                and state[k].get("reteste_timeout")!=TODAY]
-    keys = list(dict.fromkeys([*priority_docs, *reabrir[:12], *keys]))[:args.limite]
+    # Preservar espaço para reconsultas antigas e antecipar até 10% para ementas prioritárias.
+    foco = [k for k in eligible if state.get(k,{}).get("sha256") and temas(rows[k])][:args.limite//10]
+    novos = [k for k in eligible if k not in state]
+    keys = list(dict.fromkeys([*novos, *priority_docs, *reabrir[:12], *foco, *keys]))[:args.limite]
     recovery_keys = set(recovery)
     if not keys:
         print("Fila do dia concluída.")
@@ -288,6 +320,7 @@ def main():
     active = [state.get(key, {}) for key in rows]
     with_hash = sum(bool(item.get("sha256")) for item in active)
     coverage = {
+        "distribuicao": cobertura_series(rows, state),
         "recuperacoes_pendentes_v2": sum(bool(i.get("erro")) and not i.get("sha256") and not i.get("recuperacao_v2") for i in active),
         "originais_com_visao_preferida_vigente": sum(i.get("visao") == "original" and i.get("visao_preferida") == "vigente" for i in active),
         "sem_segmentos_com_pdf_oficial_arquivado": sum(bool(i.get("anexos_pdf")) and not i.get("sha256") for i in active),
