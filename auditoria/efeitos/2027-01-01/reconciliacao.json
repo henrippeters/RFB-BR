@@ -1,0 +1,236 @@
+{
+  "consulta": "2027-01-01",
+  "janela": [
+    "2026-12-24",
+    "2027-01-01"
+  ],
+  "sijut": 223,
+  "base": "fca3ddc1488aa4ebb4bee16bf779db559f66fd12613043f01f0bd19e798ac935",
+  "metodo": "Publicações em visão original. Índices de segmentos não omitidos sem correspondência por inclusão alfanumérica NFKD no DOU ou extração indicada, base zero. Não verifica diagramação ou anexos. Atos anteriores em visão vigente, corpo_igual compara sequências sem HTML e espaços excedentes, sha256_acervo sobre JSON descompactado. Ficha isolada não determina vigência. Datas dos efeitos em 2026/2027 sujeitas às condições registradas.",
+  "publicacoes": [
+    {
+      "id": 155553,
+      "ato": "Portaria ALF/SPO nº 62, de 29 de dezembro de 2026",
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/155553/visao/original",
+      "sha256": "258d51edbcdec25fb88f03754965b8dfc9942b26111358f08f48c3eb727bd708",
+      "publicacao": "Publicado(a) no DOU de 31/12/2026, seção 1, página 288",
+      "consulta": "2027-01-01",
+      "url_dou": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=288&data=31/12/2026&captchafield=firstAccess",
+      "sha256_dou": "e77e5f8492f4f20559b8313330bffdee7eb6f7264ddfbdeb5443058c263ebb14",
+      "segmentos": 4,
+      "sem_correspondencia": [],
+      "efeitos": "Alfândega de São Paulo. Revoga 118746 na publicação de 31/12/2026. Alcance local."
+    },
+    {
+      "id": 155568,
+      "ato": "Ato Conjunto RFB / CGIBS nº 30, de 30 de dezembro de 2026",
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/155568/visao/original",
+      "sha256": "ae93a7dadeda98434b67e8b54ca2a1d56bdca7ea623b2492d8da9e2ced4ae075",
+      "publicacao": "Publicado(a) no DOU de 30/12/2026, seção 1-E, página 6",
+      "consulta": "2027-01-01",
+      "efeitos": "Art. 9º, dupla publicação documentada. Art. 2º substitui 31/12/26 e 01/01/27 por 28/02 e 01/03/27 nos Atos 11, 21, 22 e 23. Art. 3º excepciona art. 8º I a e §1º do Ato 11. Art. 4º operações imobiliárias de 01/09/26 a 28/02/27. Arts. 5º e 6º preservam obrigações acessórias com ressalva para CNPJ de pessoa física em 01/03/27. Art. 7º verificar Decreto 12955 art. 465 e Resolução CGIBS 6 art. 466. Art. 8º depende da continuidade dos efeitos do acordo nas ADIs 8053 e 8071.",
+      "prova_anterior": {
+        "numero": 30,
+        "fonte": "https://www.cgibs.gov.br/upload/arquivos/202612/31111003-ato-conjunto-rfb-cgibs-30-30-12-261231-110537.pdf",
+        "sha256_pdf": "a4c8eca1a9a7c5e79ed47044929e4f4567ca847fc8684e73c6081d05e4631195",
+        "sha256_extracao": "a7993ef93185c9c28e8a1171a207328fb1415b082ef57d0385e0e42913a5c6b4",
+        "arquivo": "auditoria/efeitos/2026-12-31/ato-conjunto-30.txt",
+        "disponibilizacao_cgibs": "2026-12-31",
+        "dou": "30/12/2026, edição 245-E, seção 1 extra E, página 6",
+        "url_dou": "https://www.in.gov.br/en/web/dou/-/ato-conjunto-rfb/cgibs-n-30-de-30-de-dezembro-de-2026-753415551",
+        "sha256_html_dou": "8c97825dde22d8f102b0cefaeff24b22b4bb8eb1cfc92a3c4b630921e21a634e",
+        "sha256_alfanumerico_comum": "66c6f5232e587ddb1c7a63ed6eec387bbd5bb6ad85d0511b13ed22bfd01788a0",
+        "confronto": "DOU e PDF CGIBS coincidem do título ao final usando NFKD, minúsculas, a-z e 0-9, sem paginação e rótulos de assinatura digital. 9 artigos. HTML integral pode mudar por elementos do portal.",
+        "vigencia_documentada": "2026-12-31",
+        "criterio": "Último requisito observado: disponibilização CGIBS em 31/12 após DOU de 30/12. Preservar eventuais evidências de publicação anterior."
+      },
+      "segmentos": 17,
+      "sem_correspondencia": [],
+      "comparacao": "Extração CGIBS arquivada em 2026-12-31 e já confrontada com DOU"
+    },
+    {
+      "id": 155569,
+      "ato": "Instrução Normativa RFB nº 2359, de 30 de dezembro de 2026",
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/155569/visao/original",
+      "sha256": "67311e2229d8e04942d31270e0fd0cf8c641afce09a7561a9b0ae77ab30b34aa",
+      "publicacao": "Publicado(a) no DOU de 30/12/2026, seção 1-E, página 6",
+      "consulta": "2027-01-01",
+      "sha256_dou": "7a8379f184ecc93e517f21ea7a75e9d6d40e425fc22f2ff26084442bc75f1da0",
+      "segmentos": 5,
+      "sem_correspondencia": [],
+      "efeitos": "Art. 2º na publicação em 30/12/2026. Substitui art. 147 da IN 2356 (155214), com vigência desta em 01/03/2027.",
+      "url_dou": "https://www.in.gov.br/en/web/dou/-/instrucao-normativa-rfb-n-2.359-de-30-de-dezembro-de-2026-753415409"
+    },
+    {
+      "id": 155570,
+      "ato": "Ato Conjunto RFB / CGIBS nº 32, de 30 de dezembro de 2026",
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/155570/visao/original",
+      "sha256": "1fcc4848bb1ba4c41cc9b855d540f131effc0838709198dcb405575ff49ef45a",
+      "publicacao": "Publicado(a) no DOU de 30/12/2026, seção 1-E, página 7",
+      "consulta": "2027-01-01",
+      "cgibs": "https://www.cgibs.gov.br/upload/arquivos/202612/31111009-ato-conjunto-rfb-cgibs-32-30-12-doupdf-261231-110511.pdf",
+      "sha256_cgibs": "e5f3a5cb70a87a90fc984a814f19c1dae6f9166cee160890ac34dcc2462e0f6b",
+      "efeitos": "Art. 9º, dupla publicação. Diferimento OEA na importação de 01/01 a 31/12/2027. Pendente confronto direto DOU e PDF CGIBS."
+    },
+    {
+      "id": 155571,
+      "ato": "Instrução Normativa RFB nº 2358, de 30 de dezembro de 2026",
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/155571/visao/original",
+      "sha256": "96ea47bd3d1076b1eab1eaa871c482186f14f20f8405d81893e43ca9dba8dad9",
+      "publicacao": "Publicado(a) no DOU de 30/12/2026, seção 1-E, página 1",
+      "consulta": "2027-01-01",
+      "sha256_dou": "9a53360a93ab024e8006abc9295b638f8b0e5176f806ee14262c229a8b90a04f",
+      "segmentos": 48,
+      "sem_correspondencia": [],
+      "sha256_anexo": "165c25c223fdb43ebc5c1691fa43937c65c07288b2cce89cea59dcf5b71639c7",
+      "efeitos": "Art. 7º, publicação em 30/12. Arts. 1º, 3º e 5º para exercícios fiscais iniciados a partir de 01/01/2027. IN 2228 (140884), anexo GloBE pendente de revisão integral. IN 1520 (59074), art. 4º interpretativo sobre art. 11-A, revogação do § 2º do art. 30. Demais efeitos imediatos.",
+      "url_dou": "https://www.in.gov.br/en/web/dou/-/instrucao-normativa-rfb-n-2.358-de-30-de-dezembro-de-2026-753415681"
+    },
+    {
+      "id": 155572,
+      "ato": "Ato Conjunto RFB / CGIBS nº 31, de 30 de dezembro de 2026",
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/155572/visao/original",
+      "sha256": "8202006d03fe4a5fa2f21bfb859c878561eaf20ab10daaf1a332b49b8ad010e3",
+      "publicacao": "Publicado(a) no DOU de 30/12/2026, seção 1-E, página 6",
+      "consulta": "2027-01-01",
+      "efeitos": "Art. 10, dupla publicação documentada. Efeitos para fatos geradores desde 01/01/2027. Parágrafo único: no IBS, base de cálculo a partir da vigência das alíquotas específicas sobre combustíveis. Até então, quantidades usadas no cálculo de 2027 e 2028. Art. 9º remete aos fatores do Anexo Único.",
+      "prova_anterior": {
+        "numero": 31,
+        "fonte": "https://www.cgibs.gov.br/upload/arquivos/202612/31111005-ato-conjunto-rfb-cgibs-31-30-12-261231-110524.pdf",
+        "sha256_pdf": "518afbd94e71ee8628b3bbb70a7f20905da28e2ef91621721540384d80eaf4d7",
+        "sha256_extracao": "b91bf83ac39fbe06373785e873754eb2fc14ce4d3687e8a0819dee7dd4601cc6",
+        "arquivo": "auditoria/efeitos/2026-12-31/ato-conjunto-31.txt",
+        "disponibilizacao_cgibs": "2026-12-31",
+        "dou": "30/12/2026, edição 245-E, seção 1 extra E, página 6",
+        "url_dou": "https://www.in.gov.br/en/web/dou/-/ato-conjunto-rfb/cgibs-n-31-de-30-de-dezembro-de-2026-753415635",
+        "sha256_html_dou": "d58cf66141bec9904b8b3f68077b0ae2abf97d5d9ff8764f790d2314fd670e38",
+        "sha256_alfanumerico_comum": "0638f30cbbd6f8f72e4de2580325d78a3e9348601420dab91819b49192936c52",
+        "confronto": "DOU e PDF CGIBS coincidem do título ao final usando NFKD, minúsculas, a-z e 0-9, sem paginação e rótulos de assinatura digital. 10 artigos. As 27 linhas do Anexo Único coincidem inclusive nas vírgulas decimais. HTML integral pode mudar por elementos do portal.",
+        "vigencia_documentada": "2026-12-31",
+        "criterio": "Último requisito observado: disponibilização CGIBS em 31/12 após DOU de 30/12. Preservar eventuais evidências de publicação anterior."
+      },
+      "segmentos": 61,
+      "sem_correspondencia": [],
+      "comparacao": "Extração CGIBS arquivada em 2026-12-31 e já confrontada com DOU"
+    },
+    {
+      "id": 155573,
+      "ato": "Ato Conjunto RFB / CGIBS nº 33, de 30 de dezembro de 2026",
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/155573/visao/original",
+      "sha256": "e87f0722ccdca58192193dedd2ce9a0f8382a1b740ada7dc87373269f7410e8c",
+      "publicacao": "Publicado(a) no DOU de 30/12/2026, seção 1-E, página 7",
+      "consulta": "2027-01-01",
+      "sha256_dou": "fa31b1618b30e2c496ec336cd9196c9c34cb01adfedcfd2c73d37b917948a4e3",
+      "segmentos": 42,
+      "sem_correspondencia": [],
+      "cgibs": "https://www.cgibs.gov.br/upload/arquivos/202612/31111013-ato-conjunto-rfb-cgibs-33-30-12-261231-110456.pdf",
+      "sha256_cgibs": "a02e780ca2bd2f88635a96cf68d47c6bbacdba08a17c5acc85dd0404ef61fa93",
+      "efeitos": "Art. 7º, dupla publicação. Remessas postais e expressas, IBS e CBS. Conferir PDF CGIBS para fixar último marco.",
+      "url_dou": "https://www.in.gov.br/en/web/dou/-/ato-conjunto-rfb/cgibs-n-33-de-30-de-dezembro-de-2026-753415268"
+    },
+    {
+      "id": 155579,
+      "ato": "Instrução Normativa RFB nº 2360, de 30 de dezembro de 2026",
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/155579/visao/original",
+      "sha256": "0cec7b4a07c35c1532570e697acaa4f65d92cc9fba494c859f517af74016ccea",
+      "publicacao": "Publicado(a) no DOU de 31/12/2026, seção 1E, página 60",
+      "consulta": "2027-01-01",
+      "efeitos": "Art. 5º, publicação de 31/12 segundo SIJUT. Efeitos em 01/03/2027 para tributos sujeitos aos arts. 150 III c ou 195 § 6º da CF, demais em 01/01/2027. Altera 148694 e substitui anexo, revoga 149398. Pendente DOU direto e anexo."
+    }
+  ],
+  "atos": [
+    {
+      "id": 118746,
+      "ato": "Portaria ALF/SPO nº 21, de 28 de junho de 2021",
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/118746/visao/vigente",
+      "sha256": "820fbe4ebdbda650c119cf4643a74cd2d33ddfe2c7bbad4db043896790c69c77",
+      "sha256_acervo": "09eb2109c01fef0accd3657076ec5b0ee78c1b729cf687b314c8a910c901c522",
+      "campos_distintos": [
+        "vigente",
+        "ancorasNoAto",
+        "outrosSegmentos",
+        "epigrafe"
+      ],
+      "corpo_igual": true,
+      "vigente_ficha": false
+    },
+    {
+      "id": 140884,
+      "ato": "Instrução Normativa RFB nº 2228, de 3 de outubro de 2024",
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/140884/visao/vigente",
+      "sha256": "b04195abf6de23456ef5fa84718c9f2d805722098a2b5e1ed16c268754a233b4",
+      "sha256_acervo": "3a16f3ad2caad26f6c523e062c4cc89f6d534585194fbb9154a5eae117fe9eaa",
+      "campos_distintos": [
+        "historico",
+        "tiposSegmento",
+        "outrosSegmentos",
+        "epigrafe"
+      ],
+      "corpo_igual": false,
+      "vigente_ficha": true
+    },
+    {
+      "id": 148694,
+      "ato": "Instrução Normativa RFB nº 2305, de 31 de dezembro de 2025",
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/148694/visao/vigente",
+      "sha256": "a0ae012487151509358259cf14af386c9fc90cb19a013be5b4a3d6028f7d97e2",
+      "sha256_acervo": "af54805ad51dadecca5f5b1ce1efaab55b50e1bc87408cc17d2e7815fc55e744",
+      "campos_distintos": [
+        "epigrafe"
+      ],
+      "corpo_igual": true,
+      "vigente_ficha": true
+    },
+    {
+      "id": 149398,
+      "ato": "Instrução Normativa RFB nº 2307, de 20 de fevereiro de 2026",
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/149398/visao/vigente",
+      "sha256": "a1bc67caf5a4296ffa28ca6b928676342288bdd840f3cb963da42647e2cadea4",
+      "sha256_acervo": "1c5b57678c794cf15c8fbd907436959d96c28c0db168c17f78ab3c6d82b076ca",
+      "campos_distintos": [
+        "epigrafe"
+      ],
+      "corpo_igual": true,
+      "vigente_ficha": true
+    },
+    {
+      "id": 155214,
+      "ato": "Instrução Normativa RFB nº 2356, de 15 de dezembro de 2026",
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/155214/visao/vigente",
+      "sha256": "54166b519725157aa492170c15cb4c2e10aae6d965465115f81914dbbf7ead1c",
+      "sha256_acervo": "f583816c965ff26dc5033ee3ad5aefc1ca5dd3f0c7ebd18720160ef3148260db",
+      "campos_distintos": [
+        "historico",
+        "outrosSegmentos",
+        "dataVigenciaInicio",
+        "epigrafe"
+      ],
+      "corpo_igual": false,
+      "vigente_ficha": true
+    },
+    {
+      "id": 59074,
+      "ato": "Instrução Normativa RFB nº 1520, de 4 de dezembro de 2014",
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/59074/visao/vigente",
+      "sha256": "ecfdd68bdf9b7e3cfbcb006dcca811a0d2ecdda46641065649606cae1935cb96",
+      "sha256_acervo": "4fcaa5a16fdf4ac56841949c3d8da29df1b393f35f06ad4b3033627cb98bca65",
+      "campos_distintos": [
+        "historico",
+        "outrosSegmentos",
+        "epigrafe"
+      ],
+      "corpo_igual": false,
+      "vigente_ficha": true
+    },
+    {
+      "id": 155571,
+      "anexos_externos": [
+        {
+          "url": "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/155571/anexo/87944",
+          "id": 87944,
+          "sha256": "165c25c223fdb43ebc5c1691fa43937c65c07288b2cce89cea59dcf5b71639c7"
+        }
+      ]
+    }
+  ]
+}
