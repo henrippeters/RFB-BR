@@ -25,18 +25,18 @@
     "outras_datas": 258
   },
   "revisao_datas": {
-    "divergentes": 7,
+    "divergentes": 10,
     "alteracao_exclusiva_prioridade_orgao": 33,
-    "vinculados": 641,
-    "sem_vinculo_na_base": 7
+    "vinculados": 638,
+    "sem_vinculo_na_base": 10
   },
   "analise_adicional": {
     "atos_com_segmentos_adicionais": 18523,
-    "segmentos_prazo_ou_marco": 23069,
+    "segmentos_prazo_ou_marco": 23068,
     "atos_sem_segmento_adicional_sinalizado": 2210,
     "segmentos_efeito_sem_padrao_de_data_unica": 5624,
     "segmentos_transicao_ou_ressalva": 2569,
-    "segmentos_segmento_inseguro": 1734,
+    "segmentos_segmento_inseguro": 1735,
     "segmentos_data_expressa_revisar_contexto": 648,
     "segmentos_data_expressa_em_artigo": 10,
     "atos_com_data_expressa_em_artigo": 10
@@ -44,16 +44,16 @@
   "motivos_sobrepostos": {
     "outra_clausula_temporal": 18523,
     "referencia_dou_inconclusiva": 214,
-    "revisar_historico_ou_integridade": 5310,
+    "revisar_historico_ou_integridade": 5311,
     "datas_divergentes": 21,
     "segmento_vinculado_ou_inseguro": 5
   },
   "grupos_exclusivos": {
     "outra_clausula_temporal + referencia_dou_inconclusiva": 135,
     "outra_clausula_temporal + referencia_dou_inconclusiva + revisar_historico_ou_integridade": 9,
-    "outra_clausula_temporal + revisar_historico_ou_integridade": 3149,
+    "outra_clausula_temporal + revisar_historico_ou_integridade": 3150,
     "revisar_historico_ou_integridade": 2134,
-    "outra_clausula_temporal": 15213,
+    "outra_clausula_temporal": 15212,
     "referencia_dou_inconclusiva": 61,
     "referencia_dou_inconclusiva + revisar_historico_ou_integridade": 6,
     "datas_divergentes + revisar_historico_ou_integridade": 3,
@@ -70,13 +70,13 @@
     "revisar_com_evidencia_parcial": 74,
     "fora_do_indice": 0
   },
-  "corte_indice": "2027-01-01",
-  "indexados": 116970,
+  "corte_indice": "2027-01-02",
+  "indexados": 116973,
   "totais": {
-    "redacoes_examinadas": 113539,
+    "redacoes_examinadas": 113542,
     "sem_sinal_textual": 23132,
-    "atos_com_sinais": 90407,
-    "segmentos_sinalizados": 212345,
+    "atos_com_sinais": 90410,
+    "segmentos_sinalizados": 212350,
     "segmentos_tachados": 5,
     "sem_redacao_segmentada": 3431,
     "revisar": 20733,
@@ -84,8 +84,8 @@
   },
   "sinais_sobrepostos": {
     "revogacao": 12190,
-    "vigencia": 91212,
-    "prazo": 88658,
+    "vigencia": 91216,
+    "prazo": 88659,
     "efeitos": 35321,
     "transicao": 11013
   },

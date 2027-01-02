@@ -1,9 +1,45 @@
 {
   "criterio": "Pares anterior e atual. Mesmo segmento não basta para validar efeito do ato.",
   "campos": {
-    "sha256": 7
+    "sha256": 10
   },
   "divergencias": [
+    {
+      "id": 128759,
+      "posicao": 2,
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/128759",
+      "campos": {
+        "sha256": [
+          "148007044169fb1a5d086c2ab758309f9f1a7da92a5efa21b97dc7e9365cae91",
+          "fdcf0c5b9f98f0ab387ab2a4d79d28b841b2cc1faa997ea4ff0af2374ff45297"
+        ]
+      },
+      "segmento_inalterado": true
+    },
+    {
+      "id": 129530,
+      "posicao": 2,
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/129530",
+      "campos": {
+        "sha256": [
+          "6fbf8847a82551c7a654b01c74dc11b93592ac56fc5f3d18acef3d1b2c7aaa96",
+          "13c7a44f4cce2991907c5dd3cfcb8f3f4fd3d49737e800a3ee1983f6a450b910"
+        ]
+      },
+      "segmento_inalterado": true
+    },
+    {
+      "id": 130426,
+      "posicao": 2,
+      "fonte": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/130426",
+      "campos": {
+        "sha256": [
+          "d6dc961f49098b4b5e7c32919955e9183e838d3c0ee626695a627499e0c21187",
+          "8722b9f81499cf7707fdbd47da1d5ba48f096d9528baf087611b54962c252a83"
+        ]
+      },
+      "segmento_inalterado": true
+    },
     {
       "id": 130636,
       "posicao": 2,
