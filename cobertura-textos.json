@@ -1,114 +1,104 @@
 {
   "distribuicao": {
     "series": {
-      "AD": {
-        "segmentado": 2682
+      "ADN": {
+        "segmentado": 366
       },
       "Port.": {
         "segmentado": 11333,
         "sem_texto_sijut": 1
       },
-      "ADN": {
-        "segmentado": 366
-      },
-      "Desp.": {
-        "segmentado": 69,
-        "somente_anexo_sijut": 8
-      },
-      "IN": {
-        "segmentado": 5729,
-        "sem_texto_sijut": 10,
-        "somente_anexo_sijut": 1
-      },
-      "Port. Conj.": {
-        "segmentado": 379
-      },
       "Parec. Norm.": {
         "segmentado": 332,
         "somente_anexo_sijut": 17
+      },
+      "IN": {
+        "segmentado": 5729,
+        "somente_anexo_sijut": 1,
+        "sem_texto_sijut": 10
       },
       "Parec.": {
         "segmentado": 69,
         "somente_anexo_sijut": 4
       },
-      "Nota": {
-        "segmentado": 30,
-        "somente_anexo_sijut": 20
-      },
-      "ADE": {
-        "segmentado": 77970,
-        "sem_texto_sijut": 1,
-        "somente_anexo_sijut": 2
-      },
-      "SC": {
-        "segmentado": 12939,
-        "somente_anexo_sijut": 3047,
-        "sem_texto_sijut": 13
-      },
-      "Port. Pes.": {
-        "segmentado": 18
-      },
-      "SCI": {
-        "segmentado": 98,
-        "somente_anexo_sijut": 164
-      },
-      "SD": {
-        "segmentado": 259,
-        "somente_anexo_sijut": 115
-      },
-      "Resol.": {
-        "segmentado": 411
-      },
-      "Port. Norm.": {
-        "segmentado": 15
-      },
-      "ADI": {
-        "segmentado": 305
-      },
-      "ADE Conj.": {
-        "segmentado": 127
-      },
-      "Decis.": {
-        "segmentado": 120,
-        "somente_anexo_sijut": 24
-      },
-      "Desp. Decis.": {
-        "segmentado": 10,
-        "somente_anexo_sijut": 1
-      },
-      "PIM": {
-        "segmentado": 36
-      },
-      "ETA": {
-        "segmentado": 15
+      "AD": {
+        "segmentado": 2682
       },
       "IN Conj.": {
         "segmentado": 51
       },
-      "TESN": {
-        "segmentado": 8
+      "NE Conj.": {
+        "segmentado": 13
       },
-      "OS": {
-        "segmentado": 43
+      "PIM": {
+        "segmentado": 36
+      },
+      "ADE": {
+        "segmentado": 77970,
+        "somente_anexo_sijut": 2,
+        "sem_texto_sijut": 1
+      },
+      "ADE Conj.": {
+        "segmentado": 127
+      },
+      "ADI": {
+        "segmentado": 305
+      },
+      "Port. Conj.": {
+        "segmentado": 379
       },
       "Recom.": {
         "segmentado": 9
+      },
+      "Resol.": {
+        "segmentado": 411
+      },
+      "SC": {
+        "somente_anexo_sijut": 3047,
+        "segmentado": 12939,
+        "sem_texto_sijut": 13
+      },
+      "SD": {
+        "somente_anexo_sijut": 115,
+        "segmentado": 259
+      },
+      "SCI": {
+        "somente_anexo_sijut": 164,
+        "segmentado": 98
+      },
+      "Nota": {
+        "segmentado": 30,
+        "somente_anexo_sijut": 20
+      },
+      "Desp.": {
+        "segmentado": 69,
+        "somente_anexo_sijut": 8
+      },
+      "NE": {
+        "segmentado": 31
       },
       "NT": {
         "somente_anexo_sijut": 3,
         "segmentado": 9
       },
-      "Ed. Intim.": {
-        "segmentado": 2
+      "OS": {
+        "segmentado": 43
       },
-      "NE": {
-        "segmentado": 31
+      "Port. Pes.": {
+        "segmentado": 18
       },
-      "OS Conj.": {
-        "segmentado": 2
+      "TESN": {
+        "segmentado": 8
       },
-      "NE Conj.": {
-        "segmentado": 13
+      "ETA": {
+        "segmentado": 15
+      },
+      "Decis.": {
+        "segmentado": 120,
+        "somente_anexo_sijut": 24
+      },
+      "Port. Norm.": {
+        "segmentado": 15
       },
       "ET": {
         "segmentado": 5
@@ -116,14 +106,24 @@
       "Ato Conj.": {
         "segmentado": 35
       },
-      "CP": {
-        "segmentado": 3
+      "Desp. Decis.": {
+        "segmentado": 10,
+        "somente_anexo_sijut": 1
       },
       "ON": {
         "segmentado": 1
       },
       "AT Conj.": {
         "segmentado": 18
+      },
+      "CP": {
+        "segmentado": 3
+      },
+      "OS Conj.": {
+        "segmentado": 2
+      },
+      "Ed. Intim.": {
+        "segmentado": 2
       }
     },
     "temas_por_ementa": {
@@ -140,8 +140,8 @@
         "somente_anexo_sijut": 335
       },
       "IS": {
-        "segmentado": 63,
-        "somente_anexo_sijut": 5
+        "somente_anexo_sijut": 5,
+        "segmentado": 63
       },
       "CBS": {
         "segmentado": 37
